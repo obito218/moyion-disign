@@ -490,3 +490,8 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Mise en ligne avec l'accord de l'utilisateur : les 4 fichiers reportés sur le thème en ligne « MURELLE – 27 nov » (md5 identiques à la copie testée), puis publiés. Contrôle sur le site public sans aperçu (Éden, Terre Graphique, accueil) : 101 contrôles, 0 échec. La copie « MURELLE – FAQ produit (brouillon) » peut être supprimée.
 - Reste à faire côté boutique : créer la politique de remboursement Shopify (la FAQ y renverra automatiquement), saisir le délai réel (Paramètres du thème > Panier MURELLE), vérifier dans DSers que l'e-mail d'expédition Shopify est envoyé au client avec le suivi, publier un guide de pose et l'article « Comment mesurer son mur » si souhaité.
 - Fichiers : `sections/murelle-faq.liquid`, `assets/murelle-faq.js` (copies exactes, md5 vérifiés), `assets/murelle-faq.extrait.css`, `templates/product.faq.extrait.json`.
+
+## 54. Google Search Console (29 novembre 2026)
+- Propriété de type « Domaine » `murelle.fr` validée par l'utilisateur (méthode : fournisseur de nom de domaine).
+- Enregistrement TXT `google-site-verification=…` ajouté dans la zone DNS OVH de murelle.fr (sous-domaine @, TTL par défaut), visible chez Google DNS et Cloudflare au contrôle. Ne pas le supprimer : la validation en dépend. Les autres entrées TXT (SPF `v=spf1 include:mx.ovh.com -all`, redirection OVH) sont intactes.
+- Sitemap disponible : `https://murelle.fr/sitemap.xml` (200, déclaré dans robots.txt). Étapes suivantes : envoyer le sitemap, demander l'indexation de 3 ou 4 URL clés au plus tous les 2 jours, surveiller Performances et Indexation (404, « explorée, non indexée »).
