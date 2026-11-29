@@ -542,3 +542,16 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - E-mail de la boutique = contact@murelle.fr ; la politique de confidentialité (automatique) affiche désormais contact@murelle.fr, plus aucune adresse personnelle.
 - Contrôle croisé (accueil, fiche Éden, FAQ, Livraison, Mentions légales, Contact, CGV, retour, confidentialité) : seul délai présent « 5 à 15 jours », aucun « 30 jours », aucune adresse Gmail, tarifs 4,90 € / offerte dès 50 € identiques.
 - Reste avant Merchant Center : commande test réelle (mesure du délai), publication de « Notre histoire », règles de retour Shopify, nom légal et téléphone dans l'adresse de la boutique (secondaire), médiateur (obligation légale), autorisation écrite du fournisseur pour les motifs.
+
+## 63. Page « Notre histoire » : gabarit éditorial (29 novembre 2026)
+- Brief : page premium inspirée de la maquette de l'utilisateur (hero immersif, 3 sections image et texte alternées, engagements, signature de marque), DA MURELLE, footer et autres pages intacts.
+- Fait sur le thème en ligne « MURELLE – 27 nov » (fichiers nouveaux uniquement, plus un bloc CSS ajouté en fin de `assets/murelle.css`, classes `.m-story-*`), enregistré, publication en attente de l'accord :
+  - `sections/murelle-story-hero.liquid` (image plein cadre, voile crème à gauche, surtitre « Notre histoire », h1, texte ; texte sous l'image < 750 px) ;
+  - `sections/murelle-story-split.liquid` (image gauche/droite, rectangle ou arche, format, cadrage, zoom pour montrer un détail de motif sans modifier le fichier, fond crème ou sable) ;
+  - `sections/murelle-story-pillars.liquid` (4 engagements, icônes fines, 4 colonnes / 2 × 2) ;
+  - `sections/murelle-story-signature.liquid` (paysage en fond, voile crème réglable, « MURELLE », signature ; emblème facultatif, à défaut filet terracotta — aucun dessin imitant le logo) ;
+  - `snippets/murelle-story-caption.liquid` (légende « Visualisation · motif X » ou « Détail du motif X », liée à la fiche) ;
+  - `templates/page.notre-histoire.json` (textes du brief).
+- Images : photos MURELLE existantes (aucune image générée, aucun fichier modifié) : hero Clairière d'Automne salon ; vision : détail Élégance Botanique ; pouvoir : hall Toile Sauvage (arche) ; intérieur : détail Brume d'autrefois ; signature : L'Écho des Forêts (forêt brumeuse). Toutes remplaçables dans l'éditeur.
+- Vérifié par capture (ordinateur et mobile, via /pages/livraison?view=notre-histoire) : correction de la légende du hero (pastille translucide), icônes agrandies, titres des engagements réduits sur mobile.
+- Reste : publication du thème, rattachement du gabarit à la page (templateSuffix « notre-histoire ») et publication de la page ; lien vers la page à décider (le footer n'a pas été modifié, comme demandé).
