@@ -1,0 +1,40 @@
+/* Extrait de assets/murelle.css (thème Shopify), ajouté en fin de fichier : FAQ fiche produit.
+   Les styles communs .m-faq (accueil) restent ceux du bloc « Murelle : commun » de murelle.css. */
+/* ---------- FAQ fiche produit : « Vos questions, nos réponses » (sections/murelle-faq.liquid, présentation « product ») ---------- */
+.m-faq--product { padding-block: clamp(56px, 6vw, 96px); }
+.m-faq--product .m-faq__grid { align-items: start; }
+@media screen and (min-width: 990px) {
+  .m-faq--product .m-faq__grid { grid-template-columns: 4fr 8fr; gap: clamp(40px, 5vw, 88px); }
+  .m-faq--product .m-faq__head { position: sticky; top: calc(var(--header-height, 80px) + 32px); }
+}
+@media screen and (max-width: 989px) {
+  .m-faq--product .m-faq__grid { grid-template-columns: 1fr; gap: 28px; }
+}
+.m-faq--product .m-faq__title { font-size: clamp(28px, 2.6vw, 38px); line-height: 1.08; letter-spacing: -0.015em; }
+.m-faq--product .m-faq__text { margin-top: 14px; font-size: 15.5px; line-height: 1.6; max-width: 34ch; opacity: 0.82; }
+.m-faq--product .m-faq__list { border-top: 0; }
+.m-faq__group {
+  margin: 44px 0 0; padding: 0 0 12px; border-bottom: 1px solid var(--color-foreground);
+  font-family: var(--font-accent--family, var(--font-body--family)); font-size: 11.5px; font-weight: 500;
+  line-height: 1.3; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-foreground);
+}
+.m-faq__group:first-child { margin-top: 0; }
+.m-faq--product .m-faq__item summary { padding: 18px 0; font-size: clamp(17px, 1.25vw, 19px); line-height: 1.3; transition: opacity 160ms ease; }
+.m-faq--product .m-faq__item summary:hover { opacity: 0.72; }
+.m-faq--product .m-faq__sign { flex: 0 0 12px; height: 12px; }
+.m-faq__item.is-closing .m-faq__sign::after { transform: rotate(90deg); }
+.m-faq--product .m-faq__answer { padding: 0 0 22px; font-size: 15.5px; line-height: 1.65; max-width: 60ch; }
+.m-faq--product .m-faq__answer p + p { margin-top: 10px; }
+.m-faq--product .m-faq__answer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.m-faq__answer .m-faq__more { margin-top: 12px; }
+.m-faq__link {
+  display: inline; padding: 0; border: 0; background: none; color: inherit; cursor: pointer;
+  font: inherit; font-size: 14.5px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px;
+}
+.m-faq__link:hover { opacity: 0.72; }
+.m-faq__link:focus-visible { outline: 2px solid var(--color-foreground); outline-offset: 3px; }
+@media screen and (max-width: 749px) {
+  .m-faq--product .m-faq__group { margin-top: 36px; }
+  .m-faq--product .m-faq__item summary { padding: 17px 0; font-size: 17px; }
+  .m-faq--product .m-faq__answer { font-size: 15px; }
+}

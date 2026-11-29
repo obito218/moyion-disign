@@ -1,0 +1,148 @@
+{% comment %}
+  Section contract.
+  Questions fréquentes Murelle : titre à gauche, questions dépliables à droite
+  (blocs « Question »), séparées par des filets. Blocs « Catégorie » facultatifs.
+  Présentation « Fiche produit » : titre compact, catégories, une seule question ouverte
+  à la fois avec ouverture douce (assets/murelle-faq.js).
+  Réponses dynamiques (réglage « Information automatique » d'une question) :
+  - measure : bouton qui ouvre l'aide « Comment mesurer mon mur ? » du configurateur (fiche produit) ;
+  - delay : délai du réglage Panier MURELLE > Délai de livraison, sinon le texte de repli ;
+  - returns : politique de remboursement Shopify si elle existe, sinon la page « Questions fréquentes ».
+  @example
+  <!-- Accueil > Questions : un bloc par question -->
+{% endcomment %}
+{%- assign ss = section.settings -%}
+{%- assign m_product = false -%}
+{%- if ss.layout == 'product' -%}{%- assign m_product = true -%}{%- endif -%}
+<div class="section-background color-{{ ss.color_scheme }}"></div>
+<div
+  class="section section--page-width color-{{ ss.color_scheme }} m-faq{% if m_product %} m-faq--product{% endif %}"
+  {% if ss.single_open or m_product %}data-m-faq{% endif %}
+  {% if ss.single_open %}data-m-faq-single{% endif %}
+>
+  <div class="m-faq__grid" data-reveal>
+    <div class="m-faq__head">
+      {%- if ss.heading != blank -%}<h2 class="m-faq__title">{{ ss.heading | escape }}</h2>{%- endif -%}
+      {%- if ss.text != blank -%}<div class="m-faq__text">{{ ss.text }}</div>{%- endif -%}
+    </div>
+    <div class="m-faq__list">
+      {%- for block in section.blocks -%}
+        {%- assign bs = block.settings -%}
+        {%- case block.type -%}
+          {%- when 'category' -%}
+            {%- if bs.title != blank -%}<h3 class="m-faq__group" {{ block.shopify_attributes }}>{{ bs.title | escape }}</h3>{%- endif -%}
+          {%- when 'question' -%}
+            <details class="m-faq__item"{% if ss.single_open %} name="m-faq-{{ section.id }}"{% endif %} {{ block.shopify_attributes }}>
+              <summary><span>{{ bs.question | escape }}</span><span class="m-faq__sign" aria-hidden="true"></span></summary>
+              <div class="m-faq__answer">
+                {{- bs.answer -}}
+                {%- case bs.dynamic -%}
+                  {%- when 'measure' -%}
+                    <p class="m-faq__more" data-m-faq-measure-wrap hidden>
+                      <button type="button" class="m-faq__link" data-m-faq-measure>{{ bs.link_label | default: 'Ouvrir le guide de mesure' | escape }}</button>
+                    </p>
+                  {%- when 'delay' -%}
+                    {%- if settings.cart_shipping_delay != blank -%}
+                      <p class="m-faq__more">{{ settings.cart_shipping_delay | escape }}</p>
+                    {%- else -%}
+                      {{- bs.fallback -}}
+                    {%- endif -%}
+                  {%- when 'returns' -%}
+                    {%- if shop.refund_policy != blank -%}
+                      <p class="m-faq__more"><a class="m-faq__link" href="{{ shop.refund_policy.url }}">{{ bs.link_label | default: 'Consulter notre politique de retour' | escape }}</a></p>
+                    {%- elsif pages['faq'] != empty -%}
+                      <p class="m-faq__more"><a class="m-faq__link" href="{{ pages['faq'].url }}">{{ bs.link_label | default: 'Consulter nos conditions de retour' | escape }}</a></p>
+                    {%- endif -%}
+                  {%- else -%}
+                    {%- if bs.link != blank and bs.link_label != blank -%}
+                      <p class="m-faq__more"><a class="m-faq__link" href="{{ bs.link }}">{{ bs.link_label | escape }}</a></p>
+                    {%- endif -%}
+                {%- endcase -%}
+              </div>
+            </details>
+        {%- endcase -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+{%- if ss.single_open or m_product -%}
+  <script src="{{ 'murelle-faq.js' | asset_url }}" defer></script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Questions Murelle",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Titre", "default": "Avant de commander" },
+    { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Une autre question ? Écrivez-nous depuis la page contact, nous répondons sous un jour ouvré.</p>" },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Présentation",
+      "options": [
+        { "value": "home", "label": "Page d'accueil" },
+        { "value": "product", "label": "Fiche produit (compacte, avec catégories)" }
+      ],
+      "default": "home"
+    },
+    {
+      "type": "checkbox",
+      "id": "single_open",
+      "label": "Une seule question ouverte à la fois",
+      "info": "Ouvrir une question referme la précédente, avec une ouverture douce.",
+      "default": false
+    },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Palette", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Catégorie",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Nom de la catégorie", "default": "Dimensions et personnalisation" }
+      ]
+    },
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Question", "default": "Comment mesurer mon mur ?" },
+        { "type": "richtext", "id": "answer", "label": "Réponse", "default": "<p>Réponse.</p>" },
+        {
+          "type": "select",
+          "id": "dynamic",
+          "label": "Information automatique",
+          "options": [
+            { "value": "none", "label": "Aucune" },
+            { "value": "measure", "label": "Bouton : guide de mesure du configurateur" },
+            { "value": "delay", "label": "Délai de livraison (réglage Panier MURELLE)" },
+            { "value": "returns", "label": "Lien : politique de retour" }
+          ],
+          "default": "none",
+          "info": "Délai : affiche le « Délai de livraison » saisi dans Paramètres du thème > Panier MURELLE ; vide, la réponse de repli s'affiche. Retour : renvoie vers la politique de remboursement Shopify quand elle existe, sinon vers la page Questions fréquentes."
+        },
+        {
+          "type": "richtext",
+          "id": "fallback",
+          "label": "Réponse si aucun délai n'est renseigné",
+          "default": "<p>Pour connaître le délai estimé avant de commander, écrivez-nous depuis notre <a href=\"/pages/contact\">page Contact</a>.</p>",
+          "visible_if": "{{ block.settings.dynamic == 'delay' }}"
+        },
+        { "type": "url", "id": "link", "label": "Lien (facultatif)", "visible_if": "{{ block.settings.dynamic == 'none' }}" },
+        { "type": "text", "id": "link_label", "label": "Texte du lien ou du bouton (facultatif)" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Questions Murelle",
+      "blocks": [
+        { "type": "question", "settings": { "question": "Comment mesurer mon mur ?", "answer": "<p>Mesurez la largeur et la hauteur à plusieurs endroits et gardez la plus grande valeur. Saisissez les dimensions réelles : la surface est arrondie au m² supérieur.</p>" } },
+        { "type": "question", "settings": { "question": "Quels sont les délais ?", "answer": "<p>Chaque commande est imprimée à la demande. Pour connaître le délai avant de commander, écrivez-nous depuis la page contact.</p>" } },
+        { "type": "question", "settings": { "question": "Quelles gammes proposez-vous ?", "answer": "<p>Deux finitions : Signature, finition mate, notre recommandation ; Adhésive, à dos adhésif, pour une pose sans colle à préparer.</p>" } },
+        { "type": "question", "settings": { "question": "Puis-je retourner ma commande ?", "answer": "<p>Le papier est imprimé à vos dimensions : il n'est ni repris ni échangé, sauf défaut de fabrication. Vérifiez vos mesures avant de valider.</p>" } }
+      ]
+    }
+  ]
+}
+{% endschema %}
