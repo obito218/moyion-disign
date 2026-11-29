@@ -501,3 +501,8 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Rédigée (sur mesure : exclusion du droit de rétractation art. L221-28 3° ; modification ou annulation au cas par cas avant fabrication ; colis endommagé : remplacement ou remboursement ; garantie légale de conformité 2 ans et vices cachés ; procédure avec photos ; retour éventuel aux frais de MURELLE ; remboursement sous 14 jours ; contact). Création par l'API refusée (portée `write_legal_policies` absente) → l'utilisateur l'a collée dans Paramètres > Politiques (politique automatisée désactivée).
 - En ligne : https://murelle.fr/policies/refund-policy (200). Liens : FAQ des fiches produit (« Consulter notre politique de retour », bascule automatique vérifiée), pied de page (liste « Conditions générales et politiques » + menu « Informations légales » : élément « Politique de retour et de remboursement » ajouté par menuUpdate), et le paiement Shopify.
 - Reste : médiateur de la consommation à désigner et à mentionner dans les CGV ; règles de retour Shopify (Paramètres > Politiques > Règles) à aligner ; même politique à déclarer plus tard dans Google Merchant Center.
+
+## 56. Livraison : un seul tarif par panier (29 novembre 2026)
+- Avant : France, deux tarifs « Standard » actifs, gratuit dès 50 € et 4,90 € dès 0 € (sans plafond) → au-delà de 50 €, les deux s'affichaient au paiement.
+- Correction (deliveryProfileUpdate, Profil général, zone France) : condition ajoutée au tarif 4,90 € : sous-total ≤ 49,99 €.
+- Vérifié (draftOrderCalculate, adresse Paris) : 1 m² Signature (45 €) → une seule option, Standard 4,90 € ; 2 m² (90 €) → une seule option, Standard 0 €. Cohérent avec la FAQ (« offerte dès 50 €, 4,90 € en dessous »).
