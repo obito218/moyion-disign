@@ -70,6 +70,7 @@ if (!customElements.get('murelle-configurator')) {
       const pStrips = this.querySelector('[data-p-strips]');
       const pBilled = this.querySelector('[data-p-billed]');
       let qty = this.minBilled;
+      this.classList.toggle('is-valid', valid);
       if (valid) {
         const strips = Math.ceil((W + this.margin) / this.strip);
         qty = Math.max(this.minBilled, Math.ceil((W * H) / 10000 - 1e-9));
@@ -90,7 +91,7 @@ if (!customElements.get('murelle-configurator')) {
         this.drawPlan(320, 250, Math.ceil((320 + this.margin) / this.strip), true);
       }
       const scope = this.closest('.shopify-section') || document;
-      const cardLabel = this.dataset.labelCardTotal ? this.dataset.labelCardTotal + ' : ' : '';
+      const cardLabel = this.dataset.labelCardTotal ? this.dataset.labelCardTotal + ' : ' : '';
       scope.querySelectorAll('[data-gamme-total]').forEach((el) => {
         const c = this.prices[el.dataset.variant];
         el.textContent = valid && c != null ? cardLabel + this.money.format((qty * c) / 100) : '';
@@ -103,28 +104,37 @@ if (!customElements.get('murelle-configurator')) {
         q.dispatchEvent(new Event('change', { bubbles: true }));
       }
     }
+    /* Schéma coté du mur (viewBox 360 × 168) : mur à l'échelle, lés en pointillés,
+       cotes horizontale et verticale à l'architecte (traits d'attache, tirets obliques). */
     drawPlan(W, H, strips, ghost) {
       const g = this.querySelector('[data-plan-wall]');
-      const maxW = 330, maxH = 170;
+      if (!g) return;
+      const L = 46, R = 30, T = 12, B = 44, VW = 360, VH = 168;
+      const maxW = VW - L - R, maxH = VH - T - B;
       const s = Math.min(maxW / W, maxH / H);
       const w = W * s, h = H * s;
-      const x = 40 + (maxW - w) / 2, y = 20 + (maxH - h) / 2;
+      const x = L + (maxW - w) / 2, y = T + (maxH - h) / 2;
       const stripPx = this.strip * s;
       let lines = '';
       for (let i = 1; i < strips; i++) {
         const lx = x + i * stripPx;
-        if (lx < x + w) lines += `<line x1="${lx}" y1="${y}" x2="${lx}" y2="${y + h}" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="3 3"/>`;
+        if (lx < x + w - 0.5) lines += `<line class="m-plan__strip" x1="${lx}" y1="${y}" x2="${lx}" y2="${y + h}"/>`;
       }
-      const op = ghost ? '.35' : '1';
-      const tick = (x1, y1, x2, y2) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="currentColor"/>`;
+      const dy = y + h + 16;
+      const dx = x - 16;
+      const slash = (cx, cy) => `<line class="m-plan__tick" x1="${cx - 4}" y1="${cy + 4}" x2="${cx + 4}" y2="${cy - 4}"/>`;
+      const line = (cls, x1, y1, x2, y2) => `<line class="${cls}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+      const cy = y + h / 2;
       g.innerHTML = `
-        <g opacity="${op}">
-          <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#9CAF88" fill-opacity=".28" stroke="currentColor"/>
+        <g class="m-plan${ghost ? ' is-ghost' : ''}">
+          <rect class="m-plan__wall" x="${x}" y="${y}" width="${w}" height="${h}"/>
           ${lines}
-          ${tick(x, y + h + 14, x + w, y + h + 14)}${tick(x, y + h + 9, x, y + h + 19)}${tick(x + w, y + h + 9, x + w, y + h + 19)}
-          <text x="${x + w / 2}" y="${y + h + 32}" text-anchor="middle">${this.num.format(W)} cm</text>
-          ${tick(x - 14, y, x - 14, y + h)}${tick(x - 19, y, x - 9, y)}${tick(x - 19, y + h, x - 9, y + h)}
-          <text x="${x - 20}" y="${y + h / 2}" text-anchor="end" dominant-baseline="middle">${this.num.format(H)}</text>
+          ${line('m-plan__ext', x, y + h + 4, x, dy + 5)}${line('m-plan__ext', x + w, y + h + 4, x + w, dy + 5)}
+          ${line('m-plan__dim', x, dy, x + w, dy)}${slash(x, dy)}${slash(x + w, dy)}
+          <text class="m-plan__label" x="${x + w / 2}" y="${dy + 19}" text-anchor="middle">${this.num.format(W)} cm</text>
+          ${line('m-plan__ext', x - 4, y, dx - 5, y)}${line('m-plan__ext', x - 4, y + h, dx - 5, y + h)}
+          ${line('m-plan__dim', dx, y, dx, y + h)}${slash(dx, y)}${slash(dx, y + h)}
+          <text class="m-plan__label" x="${dx - 9}" y="${cy}" text-anchor="middle" transform="rotate(-90 ${dx - 9} ${cy})">${this.num.format(H)} cm</text>
         </g>`;
     }
   }
