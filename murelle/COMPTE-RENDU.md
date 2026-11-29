@@ -531,3 +531,8 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - À coller par l'utilisateur (`write_legal_policies` absent) : politique d'expédition (zone, délai, frais, suivi, adresse, retard, colis endommagé, contact) et article 7 des CGV (délai 5 à 15 jours au lieu du délai légal par défaut). Fichier préparé sur son Mac : Téléchargements/MURELLE-livraison.html.
 - Thème publié avec l'accord de l'utilisateur ; contrôle en ligne : fiche produit (note du configurateur + FAQ produit), accueil (FAQ) et page FAQ affichent « 5 à 15 jours », plus aucun « Pour connaître le délai… écrivez-nous ». Politique d'expédition et article 7 des CGV : pas encore collés (vérifié via l'API).
 - Merchant Center (plus tard) : délai de traitement + délai de transport à saisir pour un total de 5 à 15 jours.
+
+## 61. Page « Livraison » (29 novembre 2026)
+- La politique d'expédition Shopify n'étant pas collée (lien /policies/shipping-policy = 404), page Shopify « Livraison » créée à la place (pageCreate, publiée) : https://murelle.fr/pages/livraison — zone France, délai 5 à 15 jours fabrication comprise, frais 4,90 € / offerte dès 50 €, suivi, adresse, retard (L216-1 et suivants), colis endommagé (renvoi politique de retour), contact. Même texte que le fichier préparé pour la politique d'expédition.
+- Menu « Informations légales » : Mentions légales, CGV, Livraison, Retour et remboursement, Confidentialité. Rendu mobile vérifié.
+- Reste côté utilisateur : article 7 des CGV (encore « 30 jours »), identité Shopify (e-mail, nom, téléphone), e-mail personnel dans la politique de confidentialité.
