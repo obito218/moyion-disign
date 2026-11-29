@@ -521,3 +521,12 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 ## 59. TVA affichée et marque des produits (29 novembre 2026)
 - TVA : Shopify ne collecte aucune taxe (franchise en base), mais `taxesIncluded` = vrai faisait afficher « TVA incluse » (configurateur) et « Taxes incluses » (panier). Corrigé sur le thème en ligne, publié avec l'accord de l'utilisateur : réglage `label_taxes` du bloc configurateur dans `templates/product.json` = « TVA non applicable, art. 293 B du CGI » (code du configurateur inchangé) ; `locales/fr.json` : `taxes_included` et les 4 variantes « Taxes incluses. … » → « TVA non applicable, art. 293 B du CGI. … ». Capture mobile vérifiée.
 - Marque : « Ma boutique » (valeur Shopify par défaut, reprise par les données structurées et le futur flux Google) → « MURELLE » sur les 15 produits actifs et le produit modèle (brouillon) ; produits archivés non modifiés.
+
+## 60. Délai de livraison : 5 à 15 jours, fabrication comprise (29 novembre 2026)
+- Délai donné par l'utilisateur (fournisseur) : 5 à 15 jours au total, de la commande à la livraison, impression comprise. À confirmer sur une commande test réelle.
+- Fait directement :
+  - thème en ligne (enregistré, publication en attente de l'accord) : défaut du réglage `cart_shipping_delay` (« Livraison en 5 à 15 jours après votre commande, fabrication comprise. ») → panier et FAQ des fiches produit (information automatique « délai ») ; note du configurateur « Imprimé à vos dimensions après votre commande, livré en 5 à 15 jours. » (réglage du bloc, code inchangé) ; FAQ de l'accueil (« Quels sont les délais ? ») ;
+  - page Questions fréquentes : réponse « Quel est le délai de livraison ? » + lien vers la politique de retour ;
+  - tarifs Shopify (France, Standard 0 € et 4,90 €) : description « Livraison en 5 à 15 jours, fabrication comprise » (affichée au paiement).
+- À coller par l'utilisateur (`write_legal_policies` absent) : politique d'expédition (zone, délai, frais, suivi, adresse, retard, colis endommagé, contact) et article 7 des CGV (délai 5 à 15 jours au lieu du délai légal par défaut). Fichier préparé sur son Mac : Téléchargements/MURELLE-livraison.html.
+- Merchant Center (plus tard) : délai de traitement + délai de transport à saisir pour un total de 5 à 15 jours.
