@@ -536,3 +536,9 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - La politique d'expédition Shopify n'étant pas collée (lien /policies/shipping-policy = 404), page Shopify « Livraison » créée à la place (pageCreate, publiée) : https://murelle.fr/pages/livraison — zone France, délai 5 à 15 jours fabrication comprise, frais 4,90 € / offerte dès 50 €, suivi, adresse, retard (L216-1 et suivants), colis endommagé (renvoi politique de retour), contact. Même texte que le fichier préparé pour la politique d'expédition.
 - Menu « Informations légales » : Mentions légales, CGV, Livraison, Retour et remboursement, Confidentialité. Rendu mobile vérifié.
 - Reste côté utilisateur : article 7 des CGV (encore « 30 jours »), identité Shopify (e-mail, nom, téléphone), e-mail personnel dans la politique de confidentialité.
+
+## 62. Cohérence vérifiée avant Merchant Center (29 novembre 2026)
+- CGV recollées en entier par l'utilisateur (article 7 : « 5 à 15 jours à compter de la commande, fabrication comprise ») : 14 articles, plus de « 30 jours », pas d'encadré d'aide copié.
+- E-mail de la boutique = contact@murelle.fr ; la politique de confidentialité (automatique) affiche désormais contact@murelle.fr, plus aucune adresse personnelle.
+- Contrôle croisé (accueil, fiche Éden, FAQ, Livraison, Mentions légales, Contact, CGV, retour, confidentialité) : seul délai présent « 5 à 15 jours », aucun « 30 jours », aucune adresse Gmail, tarifs 4,90 € / offerte dès 50 € identiques.
+- Reste avant Merchant Center : commande test réelle (mesure du délai), publication de « Notre histoire », règles de retour Shopify, nom légal et téléphone dans l'adresse de la boutique (secondaire), médiateur (obligation légale), autorisation écrite du fournisseur pour les motifs.
