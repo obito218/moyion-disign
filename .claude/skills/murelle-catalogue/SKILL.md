@@ -16,7 +16,7 @@ Outils : connecteur Shopify (`graphql_query`, `graphql_mutation`, `theme_screens
 - Toujours demander : nom, collection, ordre des images, si ce n'est pas précisé.
 
 ## Références (au 25/11/2026 — revérifier par requête avant usage)
-- Produit modèle (brouillon) : `gid://shopify/Product/15992522768724` ; option « Gamme » : Essentielle / Signature / Adhésive (prix au m² : 37 / 45 / 53 € TTC à ce jour ; noms techniques retirés le 26/11/2026).
+- Produit modèle (brouillon) : `gid://shopify/Product/15992522768724` ; option « Gamme » : Signature / Adhésive (prix au m² : 45 / 53 € TTC à ce jour). Essentielle (37 €) a été supprimée de tous les produits le 29/11/2026 : ne jamais la recréer.
 - Collections : `design-et-inspiration` 737673871700 · `foret-et-sous-bois` 737673773396 · `tropical-et-jungle` 737673806164 · `nos-motifs-du-moment` 737709064532 · `frontpage` (Page d'accueil) 696826429780 — la duplication y ajoute le produit : l'en retirer. (`chambre-enfant-et-bebe` supprimée le 27/11/2026.)
 - Sélecteur « Choisissez votre motif » (bloc `murelle-motifs`) : automatique par catégorie. Une catégorie = une collection dont le métachamp `murelle.categorie_motifs` (booléen) est vrai : `foret-et-sous-bois`, `tropical-et-jungle`, `design-et-inspiration`. Tous les motifs de la collection y figurent, dans l'ordre de la collection. Un motif ne doit être que dans **une** catégorie (sinon la première est prise ; avertissement dans l'éditeur). L'ancien métaobjet `famille_motifs` n'est plus lu (données gardées).
 - Miniature du sélecteur : métachamp produit `murelle.miniature_motif` (file_reference, image) = le motif à plat (le fichier peut rester hors galerie). Sans miniature : carré pris en haut au centre de la photo principale.
@@ -45,8 +45,8 @@ Outils : connecteur Shopify (`graphql_query`, `graphql_mutation`, `theme_screens
 9. **Sélecteur** : rien à coder ni à déclarer ; l'ajout à la collection-catégorie (étape 4) suffit.
 10. **SEO (obligatoire : le modèle n'a ni titre SEO ni texte propre)** : `productUpdate` avec
     - `seo.title` : « Papier Peint Panoramique <thème éventuel> <Nom> | MURELLE » (≤ 70 caractères) ;
-    - `seo.description` : 145–160 caractères, ce qu'on voit + « Imprimé à vos dimensions, dès 37 €/m². » (prix revérifié sur les variantes) ;
-    - `descriptionHtml` unique, même plan que les 7 motifs du 27/11/2026 : 3 paragraphes descriptifs (« papier peint panoramique » en `<strong>` dans le 1er) → `<h2>` de recherche → les 3 gammes et la règle de prix → liens vers 1–2 motifs proches et la collection → `<h2>` « Où poser… / Quelle pièce… » → 2 paragraphes d'usage → « Fabriqué selon vos dimensions, ce papier peint n'est ni repris ni échangé, sauf défaut. » Rien d'inventé (matière, délai, certification) ; décrire uniquement ce que montrent les images.
+    - `seo.description` : 145–160 caractères, ce qu'on voit + « Imprimé à vos dimensions, dès 45 €/m². » (prix revérifié sur les variantes) ;
+    - `descriptionHtml` unique, même plan que les 7 motifs du 27/11/2026 : 3 paragraphes descriptifs (« papier peint panoramique » en `<strong>` dans le 1er) → `<h2>` de recherche → la règle de prix et les deux finitions (« Deux finitions sont proposées : Signature, à finition mate, notre recommandation, qui se pose avec une colle pour papier peint ; Adhésive, à dos adhésif, qui se pose sans colle. ») → liens vers 1–2 motifs proches et la collection → `<h2>` « Où poser… / Quelle pièce… » → 2 paragraphes d'usage → « Fabriqué selon vos dimensions, ce papier peint n'est ni repris ni échangé, sauf défaut. » Rien d'inventé (matière, délai, certification) ; décrire uniquement ce que montrent les images.
     - Demander si le motif va aussi dans « Nos motifs du moment » (`nos-motifs-du-moment` 737709064532, mise en avant de l'accueil).
 
 ## Procédure : remplacer une image
