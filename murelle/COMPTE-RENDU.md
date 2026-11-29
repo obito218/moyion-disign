@@ -517,3 +517,7 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - En ligne : https://murelle.fr/policies/terms-of-service (200, 14 articles, titre Shopify « Conditions d'utilisation »). Lien « Conditions générales de vente » ajouté au menu « Informations légales » (ordre : Mentions légales, CGV, Retour et remboursement, Confidentialité).
 - Contrôle de la TVA : Shopify n'en collecte pas (draftOrderCalculate 90 € → 0 taxe) mais `taxesIncluded` = vrai → le configurateur affiche « TVA incluse » : à remplacer par « TVA non applicable, art. 293 B du CGI ».
 - Reste : médiateur à ajouter (article 13 + mentions légales) ; délai réel de livraison à préciser (article 7, fiche, panier, FAQ, politique d'expédition).
+
+## 59. TVA affichée et marque des produits (29 novembre 2026)
+- TVA : Shopify ne collecte aucune taxe (franchise en base), mais `taxesIncluded` = vrai faisait afficher « TVA incluse » (configurateur) et « Taxes incluses » (panier). Corrigé sur le thème en ligne, publié avec l'accord de l'utilisateur : réglage `label_taxes` du bloc configurateur dans `templates/product.json` = « TVA non applicable, art. 293 B du CGI » (code du configurateur inchangé) ; `locales/fr.json` : `taxes_included` et les 4 variantes « Taxes incluses. … » → « TVA non applicable, art. 293 B du CGI. … ». Capture mobile vérifiée.
+- Marque : « Ma boutique » (valeur Shopify par défaut, reprise par les données structurées et le futur flux Google) → « MURELLE » sur les 15 produits actifs et le produit modèle (brouillon) ; produits archivés non modifiés.
