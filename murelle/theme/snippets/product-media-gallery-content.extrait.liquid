@@ -1,0 +1,31 @@
+{%- comment -%}
+  Extrait des modifications MURELLE dans snippets/product-media-gallery-content.liquid (thème Horizon).
+  1. Juste avant « assign has_image_drop = ... » : réordonnancement d'affichage (ci-dessous).
+  2. Classe du <media-gallery> : {% if m_editorial %}media-gallery--murelle{% endif %}
+  3. Diapositives (carrousel mobile) et cases de la grille : classe « m-gallery__flat » sur le motif à plat
+     ({% if m_editorial and media.id == m_flat_id %} m-gallery__flat{% endif %}) et légende :
+     {%- if m_editorial and media.id == m_flat_id and block_settings.murelle_flat_label != blank -%}<span class="m-gallery__label">{{ block_settings.murelle_flat_label | escape }}</span>{%- endif -%}
+  Réglages ajoutés en tête du schéma de blocks/_product-media-gallery.liquid :
+  murelle_editorial (case, oui), murelle_hero (ambiance | featured), murelle_flat_label (« Motif à plat »).
+{%- endcomment -%}
+{%- liquid
+  # MURELLE : galerie éditoriale. Affichage seulement, l'ordre des médias dans Shopify ne change pas.
+  # La première mise en situation devient la grande image, le motif à plat (image principale du produit) passe en dernier.
+  assign m_editorial = false
+  assign m_flat_id = ''
+  if block_settings.murelle_editorial and media_presentation == 'grid' and sorted_media.size > 1
+    assign m_editorial = true
+    assign m_flat_id = selected_product.featured_media.id
+    assign m_flat = sorted_media | where: 'id', m_flat_id
+    if m_flat.size > 0 and block_settings.murelle_hero != 'featured'
+      assign m_rest = '' | split: ','
+      for media in sorted_media
+        if media.id != m_flat_id
+          assign m_one = sorted_media | where: 'id', media.id
+          assign m_rest = m_rest | concat: m_one
+        endif
+      endfor
+      assign sorted_media = m_rest | concat: m_flat
+    endif
+  endif
+-%}

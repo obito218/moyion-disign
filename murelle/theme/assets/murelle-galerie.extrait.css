@@ -1,0 +1,18 @@
+/* Extrait de assets/murelle.css (thème Shopify) : galerie produit éditoriale.
+   Classe posée par snippets/product-media-gallery-content.liquid quand le réglage
+   « Galerie éditoriale » du bloc Médias du produit est coché. */
+.media-gallery--murelle { --gallery-aspect-ratio: 4 / 3; --m-gallery-sand: #ECE3D3; }
+@media screen and (min-width: 750px) {
+  .media-gallery--murelle { --gallery-aspect-ratio: 3 / 2; }
+}
+/* La fenêtre de zoom garde le format d'origine de chaque image */
+.media-gallery--murelle .dialog-zoomed-gallery .product-media { --gallery-aspect-ratio: var(--ratio); }
+.media-gallery--murelle :not(.dialog-zoomed-gallery) > .product-media-container { max-height: none; background-color: var(--m-gallery-sand); }
+.media-gallery--murelle :not(.dialog-zoomed-gallery) > .product-media-container :is(img, .deferred-media__poster-image) { width: 100%; height: 100%; object-fit: cover; }
+/* Motif à plat : présenté entier, sur fond sable, comme un échantillon */
+.media-gallery--murelle :not(.dialog-zoomed-gallery) > .m-gallery__flat :is(img, .deferred-media__poster-image) { object-fit: contain; padding: 7%; background: none; filter: drop-shadow(0 6px 14px rgb(52 60 50 / 0.16)); }
+.m-gallery__label { position: absolute; top: 12px; left: 14px; z-index: 1; pointer-events: none; font-family: var(--font-accent--family); font-size: 11px; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; color: #343C32; }
+@media screen and (max-width: 749px) {
+  /* Laisse la place aux points du carrousel sous le motif à plat */
+  .media-gallery--murelle :not(.dialog-zoomed-gallery) > .m-gallery__flat :is(img, .deferred-media__poster-image) { padding-bottom: 13%; }
+}
