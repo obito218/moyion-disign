@@ -529,4 +529,5 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
   - page Questions fréquentes : réponse « Quel est le délai de livraison ? » + lien vers la politique de retour ;
   - tarifs Shopify (France, Standard 0 € et 4,90 €) : description « Livraison en 5 à 15 jours, fabrication comprise » (affichée au paiement).
 - À coller par l'utilisateur (`write_legal_policies` absent) : politique d'expédition (zone, délai, frais, suivi, adresse, retard, colis endommagé, contact) et article 7 des CGV (délai 5 à 15 jours au lieu du délai légal par défaut). Fichier préparé sur son Mac : Téléchargements/MURELLE-livraison.html.
+- Thème publié avec l'accord de l'utilisateur ; contrôle en ligne : fiche produit (note du configurateur + FAQ produit), accueil (FAQ) et page FAQ affichent « 5 à 15 jours », plus aucun « Pour connaître le délai… écrivez-nous ». Politique d'expédition et article 7 des CGV : pas encore collés (vérifié via l'API).
 - Merchant Center (plus tard) : délai de traitement + délai de transport à saisir pour un total de 5 à 15 jours.
