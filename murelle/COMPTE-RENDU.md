@@ -506,3 +506,8 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Avant : France, deux tarifs « Standard » actifs, gratuit dès 50 € et 4,90 € dès 0 € (sans plafond) → au-delà de 50 €, les deux s'affichaient au paiement.
 - Correction (deliveryProfileUpdate, Profil général, zone France) : condition ajoutée au tarif 4,90 € : sous-total ≤ 49,99 €.
 - Vérifié (draftOrderCalculate, adresse Paris) : 1 m² Signature (45 €) → une seule option, Standard 4,90 € ; 2 m² (90 €) → une seule option, Standard 0 €. Cohérent avec la FAQ (« offerte dès 50 €, 4,90 € en dessous »).
+
+## 57. Mentions légales (29 novembre 2026)
+- Page Shopify « Mentions légales » créée (pageCreate, publiée) : https://murelle.fr/pages/mentions-legales — éditeur (entrepreneur individuel, nom commercial MURELLE, SIRET, adresse, e-mail contact@murelle.fr, téléphone, TVA non applicable art. 293 B du CGI), directeur de la publication, hébergeur Shopify Inc. (coordonnées publiées par Shopify), propriété intellectuelle limitée au nom, au logo et aux textes (aucun droit revendiqué sur les motifs), renvois vers les politiques de confidentialité et de retour, contact. Données fournies par l'utilisateur ; non recopiées ici (dépôt public).
+- Pied de page, menu « Informations légales » : Mentions légales, Politique de confidentialité, Politique de retour et de remboursement. Rendu vérifié (capture).
+- Reste : aligner Paramètres > Général (nom légal, téléphone, e-mail de la boutique contact@murelle.fr) ; remplacer l'e-mail personnel dans la politique de confidentialité ; CGV avec médiateur ; délai de livraison et politique d'expédition.
