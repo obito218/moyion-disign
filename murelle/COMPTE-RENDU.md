@@ -584,3 +584,8 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Recherche de l'ancien numéro (toutes écritures) : pages, articles, fiches produit, politiques, thème en ligne et dépôt. Trouvé à 3 endroits : la page Mentions légales, les CGV (article 1) et l'adresse de la boutique (Paramètres > Général). Absent du thème, des autres pages, des articles et des fiches.
 - Mentions légales : numéro remplacé (format national, lien `tel:` au format international). Vérifié en ligne.
 - CGV et adresse de la boutique : l'API refuse l'écriture (droit `write_legal_policies` absent ; aucune mutation pour l'adresse de la boutique). Modification à faire par l'utilisateur dans l'admin.
+- Correction (même jour) : l'utilisateur précise que le 06 reste le numéro légal (CGV, mentions légales, adresse de la boutique) et que le 07 est son WhatsApp pour les clients. Mentions légales remises au 06 et vérifiées en ligne ; CGV et adresse de la boutique n'avaient pas été modifiées (toujours 06).
+- WhatsApp client (lien https://wa.me/…, numéro en espaces insécables) :
+  - page Contact : en ligne, vérifié (numéro sur une seule ligne) ;
+  - thème : pied de page « Nous contacter » (entre l'e-mail et « Page contact », sans soulignement comme « Page contact ») et réponse « contact » de la FAQ fiche produit. Enregistré sur le thème en ligne, en attente de publication.
+
