@@ -563,3 +563,8 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Non conforme ou à risque : Shopify Payments non activé (dossier bancaire Shine en cours) → seul PayPal visible, alors que les CGV citent la carte bancaire ; aucune commande test ; site très récent et pas encore indexé ; images possiblement identiques aux annonces du fournisseur (non vérifiable ici) ; règles de retour Shopify vides ; nom légal et téléphone vides dans l'adresse de la boutique ; blog vide ; 2 images principales < 1 000 px.
 - Estimation (jugement, pas une statistique) : ~50 % si soumis aujourd'hui ; ~75-80 % après Shopify Payments, commande test, 1 à 2 semaines d'indexation et petits réglages.
 - Domaine principal remis sur `murelle.fr` par l'utilisateur (30/11) : www.murelle.fr → 301 vers murelle.fr ; robots.txt, sitemap et URL canoniques en `https://murelle.fr`. Le sitemap déjà validé dans Search Console (25 pages découvertes, « Opération effectuée ») reste le bon. Merchant Center : déclarer `https://murelle.fr`.
+
+## 65. Blog « Actualités » publié (30 novembre 2026)
+- 2 articles relus (prix, arrondi au m² supérieur, dimensions 50–2 000 / 50–500 cm, non-reprise sauf défaut : exacts) ; résumé de l'article « adhésif ou à coller » corrigé (mention de l'ancienne gamme Essentielle retirée).
+- Publiés avec l'accord de l'utilisateur, avec une image existante chacun (aucune image générée ni modifiée) : « Comment mesurer son mur… » → visuel cotes Ondes Noires (MURELLE_06_dimensions_mur) ; « Papier peint adhésif ou à coller… » → hall Clairière d'Automne. Textes alternatifs renseignés (« Exemple de mesure… », « Visualisation : … »). Auteur : MURELLE.
+- Page https://murelle.fr/blogs/actualites vérifiée (ordinateur et mobile) : plus de page vide.
