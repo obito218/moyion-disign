@@ -595,3 +595,7 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Seul changement depuis la simulation 67 : le WhatsApp client (pied de page, page Contact, FAQ produit). Le 06 reste le numéro des pages légales et de l'adresse de la boutique.
 - Estimation inchangée : ~65 % aujourd'hui ; ~80-85 % après commande test, contrôle Lens, médiateur et politique « Coordonnées ».
 - Google Lens (déclaré par l'utilisateur, 30/11 au soir) : quelques images principales contrôlées, aucune correspondance signalée. Liste des motifs contrôlés non communiquée ; Terre Graphique et Toile Sauvage à confirmer en priorité.
+
+## 70. Compte bancaire (30 novembre 2026)
+- Shine a refusé l'ouverture du compte (motif cité : « conditions générales », sans détail). Mail de demande de réexamen fourni à l'utilisateur.
+- Dossier déposé chez Qonto, réponse attendue. Une fois le compte ouvert : ajouter l'IBAN dans Shopify Payments.
