@@ -589,3 +589,8 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
   - page Contact : en ligne, vérifié (numéro sur une seule ligne) ;
   - thème : pied de page « Nous contacter » (entre l'e-mail et « Page contact », sans soulignement comme « Page contact ») et réponse « contact » de la FAQ fiche produit. Publié avec l'accord de l'utilisateur et vérifié en ligne (ordinateur et mobile : lien présent, non souligné, sur une ligne, aucune erreur JavaScript, pas de défilement horizontal).
 
+
+## 69. Simulation Merchant Center n° 3 (30 novembre 2026, soir)
+- Relevé : aucune commande ; politique « Coordonnées » absente (/policies/contact-information → 404) ; aucun médiateur dans les CGV ni dans les mentions légales ; Terre Graphique et Toile Sauvage toujours < 1 000 px ; paiement par carte, PayPal et Klarna toujours affichés ; délai, tarifs, prix, marque, pages : inchangés et conformes.
+- Seul changement depuis la simulation 67 : le WhatsApp client (pied de page, page Contact, FAQ produit). Le 06 reste le numéro des pages légales et de l'adresse de la boutique.
+- Estimation inchangée : ~65 % aujourd'hui ; ~80-85 % après commande test, contrôle Lens, médiateur et politique « Coordonnées ».
