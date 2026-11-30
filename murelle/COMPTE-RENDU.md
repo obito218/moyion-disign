@@ -568,3 +568,8 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - 2 articles relus (prix, arrondi au m² supérieur, dimensions 50–2 000 / 50–500 cm, non-reprise sauf défaut : exacts) ; résumé de l'article « adhésif ou à coller » corrigé (mention de l'ancienne gamme Essentielle retirée).
 - Publiés avec l'accord de l'utilisateur, avec une image existante chacun (aucune image générée ni modifiée) : « Comment mesurer son mur… » → visuel cotes Ondes Noires (MURELLE_06_dimensions_mur) ; « Papier peint adhésif ou à coller… » → hall Clairière d'Automne. Textes alternatifs renseignés (« Exemple de mesure… », « Visualisation : … »). Auteur : MURELLE.
 - Page https://murelle.fr/blogs/actualites vérifiée (ordinateur et mobile) : plus de page vide.
+
+## 66. Lien vers le blog (30 novembre 2026)
+- Blog renommé « Actualités » → « Conseils » (titre seulement ; adresse inchangée : /blogs/actualites).
+- Menu « Navigation » du pied de page : lien « Conseils » ajouté entre « Questions fréquentes » et « Contact ». Les 7 autres liens sont inchangés.
+- Vérifié en ligne : lien présent dans le pied de page ; la page répond 200 avec le titre « Conseils – Murelle ».
