@@ -587,5 +587,5 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Correction (même jour) : l'utilisateur précise que le 06 reste le numéro légal (CGV, mentions légales, adresse de la boutique) et que le 07 est son WhatsApp pour les clients. Mentions légales remises au 06 et vérifiées en ligne ; CGV et adresse de la boutique n'avaient pas été modifiées (toujours 06).
 - WhatsApp client (lien https://wa.me/…, numéro en espaces insécables) :
   - page Contact : en ligne, vérifié (numéro sur une seule ligne) ;
-  - thème : pied de page « Nous contacter » (entre l'e-mail et « Page contact », sans soulignement comme « Page contact ») et réponse « contact » de la FAQ fiche produit. Enregistré sur le thème en ligne, en attente de publication.
+  - thème : pied de page « Nous contacter » (entre l'e-mail et « Page contact », sans soulignement comme « Page contact ») et réponse « contact » de la FAQ fiche produit. Publié avec l'accord de l'utilisateur et vérifié en ligne (ordinateur et mobile : lien présent, non souligné, sur une ligne, aucune erreur JavaScript, pas de défilement horizontal).
 
