@@ -594,3 +594,4 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Relevé : aucune commande ; politique « Coordonnées » absente (/policies/contact-information → 404) ; aucun médiateur dans les CGV ni dans les mentions légales ; Terre Graphique et Toile Sauvage toujours < 1 000 px ; paiement par carte, PayPal et Klarna toujours affichés ; délai, tarifs, prix, marque, pages : inchangés et conformes.
 - Seul changement depuis la simulation 67 : le WhatsApp client (pied de page, page Contact, FAQ produit). Le 06 reste le numéro des pages légales et de l'adresse de la boutique.
 - Estimation inchangée : ~65 % aujourd'hui ; ~80-85 % après commande test, contrôle Lens, médiateur et politique « Coordonnées ».
+- Google Lens (déclaré par l'utilisateur, 30/11 au soir) : quelques images principales contrôlées, aucune correspondance signalée. Liste des motifs contrôlés non communiquée ; Terre Graphique et Toile Sauvage à confirmer en priorité.
