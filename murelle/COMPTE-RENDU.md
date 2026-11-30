@@ -573,3 +573,9 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Blog renommé « Actualités » → « Conseils » (titre seulement ; adresse inchangée : /blogs/actualites).
 - Menu « Navigation » du pied de page : lien « Conseils » ajouté entre « Questions fréquentes » et « Contact ». Les 7 autres liens sont inchangés.
 - Vérifié en ligne : lien présent dans le pied de page ; la page répond 200 avec le titre « Conseils – Murelle ».
+
+## 67. Simulation Merchant Center n° 2 (30 novembre 2026, après-midi)
+- Nouveau depuis la simulation 64 : la page de paiement propose la carte bancaire (Visa, Mastercard, Amex, Cartes Bancaires), PayPal, Klarna et Shop Pay. Constaté sur la vraie page de paiement, sans passer commande. Le blog « Conseils » (2 articles) est en ligne et lié dans le pied de page. Le téléphone est renseigné dans l'adresse de la boutique.
+- Conforme : identité complète (mentions légales), e-mail contact@murelle.fr, 5 pages de confiance en 200 et liées dans le pied de page, délai 5 à 15 jours identique partout, tarifs 4,90 € / offert dès 50 € identiques partout, prix page = données structurées = paiement (45 € / 53 € le m²), aucun prix barré (15/15), marque MURELLE (15/15), aucune promesse invérifiable, sitemap complet.
+- Reste à faire : aucune commande réelle (délai non mesuré) ; images à contrôler avec Google Lens ; médiateur absent (CGV art. 13, mentions légales) ; la politique de confidentialité renvoie à une page « coordonnées » qui n'existe pas (/policies/contact-information → 404) ; 2 images principales < 1 000 px (Terre Graphique 762 px, Toile Sauvage 780 px) ; aucun SKU ; canal Google & YouTube non installé.
+- Estimation (jugement) : ~65 % si soumis aujourd'hui ; ~80-85 % après commande test, contrôle Lens et médiateur.
