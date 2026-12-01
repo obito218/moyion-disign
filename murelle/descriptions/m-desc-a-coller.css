@@ -1,0 +1,31 @@
+/* ---------- Fiches produit : description éditoriale (.m-desc) ----------
+   Le texte de chaque motif est dans sa description Shopify. Ces règles ne touchent que le bloc .m-desc. */
+.m-desc { --md-ink: #343C32; --md-olive: #5C6A57; --md-taupe: #8C8273; --md-line: #E2D9C8; --md-chip: #CFC5B3; --md-panel: #EDE6D8; container-type: inline-size; color: var(--md-ink); font-size: 15px; line-height: 1.7; }
+.m-desc > *, .m-desc p, .m-desc ul, .m-desc li, .m-desc h2, .m-desc h3, .m-desc h4 { margin: 0; }
+.m-desc p { font-size: inherit; line-height: inherit; }
+.m-desc > p + p { margin-top: 12px; }
+.m-desc .m-desc__kicker, .m-desc .m-desc__label { font-family: var(--font-body--family); font-size: 11px; font-weight: 500; line-height: 1.4; letter-spacing: 0.18em; text-transform: uppercase; color: var(--md-taupe); }
+.m-desc .m-desc__kicker { display: flex; align-items: center; gap: 14px; }
+.m-desc .m-desc__kicker::after { content: ""; flex: 1; border-top: 1px solid var(--md-line); }
+.m-desc .m-desc__kicker:not(:first-child) { margin-top: 48px; }
+.m-desc .m-desc__title { margin-top: 14px; font-family: var(--font-heading--family); font-weight: 400; font-size: 30px; line-height: 1.18; letter-spacing: -0.005em; color: var(--md-ink); text-wrap: balance; }
+.m-desc .m-desc__title + p { margin-top: 16px; }
+.m-desc .m-desc__label { margin-top: 36px; }
+.m-desc .m-desc__label + p { margin-top: 12px; }
+.m-desc .m-desc__details, .m-desc .m-desc__rooms, .m-desc .m-desc__finishes { list-style: none; padding: 0; }
+.m-desc .m-desc__details { margin-top: 18px; display: grid; gap: 22px; }
+.m-desc .m-desc__details li::before { content: ""; display: block; width: 28px; margin-bottom: 12px; border-top: 1px solid var(--md-olive); }
+.m-desc .m-desc__details h4 { margin-bottom: 4px; font-family: var(--font-heading--family); font-weight: 400; font-size: 19px; line-height: 1.3; color: var(--md-ink); }
+.m-desc .m-desc__details p { font-size: 14px; line-height: 1.65; color: rgb(52 60 50 / 0.8); }
+@container (min-width: 620px) { .m-desc .m-desc__details { grid-template-columns: repeat(3, 1fr); gap: 28px; } }
+.m-desc .m-desc__rooms { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+.m-desc .m-desc__rooms li { padding: 8px 14px; border: 1px solid var(--md-chip); border-radius: 999px; font-size: 11px; font-weight: 500; line-height: 1; letter-spacing: 0.12em; text-transform: uppercase; color: var(--md-ink); }
+.m-desc .m-desc__finishes { margin-top: 14px; display: grid; gap: 8px; }
+.m-desc .m-desc__finishes li { padding: 12px 16px; background: var(--md-panel); font-size: 14px; line-height: 1.55; }
+.m-desc .m-desc__finishes strong { display: block; margin-bottom: 2px; font-family: var(--font-heading--family); font-weight: 400; font-size: 17px; }
+.m-desc .m-desc__note { margin-top: 12px; font-size: 13px; color: var(--md-taupe); }
+.m-desc .m-desc__more { margin-top: 20px; font-size: 14px; }
+.m-desc a { color: var(--md-ink); text-decoration: underline; text-decoration-color: var(--md-chip); text-underline-offset: 3px; }
+.m-desc a:hover { text-decoration-color: currentColor; }
+.m-desc .m-desc__signature { margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--md-line); font-family: var(--font-heading--family); font-size: 21px; line-height: 1.4; text-align: center; color: var(--md-olive); text-wrap: balance; }
+@media screen and (max-width: 749px) { .m-desc .m-desc__title { font-size: 26px; } .m-desc .m-desc__signature { font-size: 19px; } }
