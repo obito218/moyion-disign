@@ -133,7 +133,13 @@ Le fichier `.env` contient les secrets. Il est ignoré par git et ne doit jamais
 cp .env.example .env
 ```
 
-Génère la clé `STATS_SECRET` (une seule fois, ne la change plus ensuite) :
+Le plus simple : lance l'assistant, qui te demande le token (sans l'afficher), l'Application ID et l'identifiant du serveur, vérifie que le token appartient bien à l'application, puis écrit `.env` et génère `STATS_SECRET` :
+
+```bash
+npm run setup
+```
+
+Sinon, à la main. Génère la clé `STATS_SECRET` (une seule fois, ne la change plus ensuite) :
 
 ```bash
 node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"

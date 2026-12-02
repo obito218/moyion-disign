@@ -12,6 +12,7 @@
     "start": "node src/index.js",
     "deploy": "node src/deploy-commands.js",
     "check": "node src/check-config.js",
+    "setup": "node src/setup-env.js",
     "test": "node --test \"test/**/*.test.js\""
   },
   "license": "UNLICENSED",
