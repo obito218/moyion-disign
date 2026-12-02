@@ -1,0 +1,163 @@
+{
+  "identity": {
+    "serverName": "LIGUE DES OMBRES",
+    "brandName": "FULL VALU-E"
+  },
+  "colors": {
+    "black": "#0A0A0A",
+    "white": "#FFFFFF",
+    "green": "#1FD86B"
+  },
+  "links": {
+    "inviteUrl": ""
+  },
+  "channels": {
+    "logs": "",
+    "welcome": "",
+    "resources": "",
+    "announcements": ""
+  },
+  "admins": {
+    "roleIds": []
+  },
+  "booking": {
+    "mode": "choix",
+    "generalUrl": "",
+    "team": [
+      { "key": "bruce", "name": "Bruce", "discordId": "", "bookingUrl": "" },
+      { "key": "obito", "name": "Obito", "discordId": "", "bookingUrl": "" },
+      { "key": "korp", "name": "Korp", "discordId": "", "bookingUrl": "" }
+    ]
+  },
+  "welcome": {
+    "enabled": true,
+    "resendOnRejoin": false,
+    "delayBetweenDmMs": 1500,
+    "title": "🌑 BIENVENUE DANS LA {server}",
+    "body": [
+      "Nous sommes ravis de t'accueillir parmi nous !",
+      "",
+      "Tu viens de rejoindre notre **communauté Discord gratuite**, un espace dédié à l'e-commerce, à l'entrepreneuriat, au partage de connaissances et au développement de nouvelles compétences.",
+      "",
+      "**Mais ce n'est que le début.**",
+      "",
+      "Derrière cette communauté, nous développons **{brand}**, un projet qui va bien au-delà d'une simple formation.",
+      "Nous travaillons actuellement sur une **application** ainsi qu'un **accompagnement plus complet**, conçus pour aider les entrepreneurs à acquérir de véritables compétences et à évoluer avec les transformations du marché e-commerce.",
+      "",
+      "**🚀 Tu souhaites découvrir ce qui se prépare ?**",
+      "Nous te proposons de réserver un appel avec l'un des membres de notre équipe :",
+      "**{team}**",
+      "",
+      "Pendant cet échange, tu pourras :",
+      "▸ Comprendre concrètement ce que contiendra notre application.",
+      "▸ Découvrir les fonctionnalités et les ressources proposées.",
+      "▸ Comprendre notre accompagnement.",
+      "▸ Découvrir les différentes offres actuellement disponibles.",
+      "▸ Poser toutes tes questions directement à notre équipe.",
+      "",
+      "L'objectif est de te présenter notre univers, de comprendre tes ambitions et de voir si notre accompagnement peut correspondre à tes besoins."
+    ],
+    "footer": "Bienvenue dans la {server}. 🌑  L'équipe {brand}."
+  },
+  "publicFallback": {
+    "enabled": true,
+    "deleteAfterMinutes": 15,
+    "text": [
+      "Bienvenue dans la **{server}** 🌑",
+      "Tes messages privés sont fermés : nous n'avons pas pu t'envoyer ton message d'accueil.",
+      "Clique ci-dessous pour l'afficher. Il ne sera visible que par toi."
+    ]
+  },
+  "buttons": {
+    "book": "Réserver mon appel",
+    "discover": "Découvrir {brand}",
+    "community": "Accéder à la communauté",
+    "offers": "Voir les offres",
+    "showWelcome": "Afficher mon message d'accueil"
+  },
+  "bookingMessages": {
+    "title": "🟢 Réserver mon appel",
+    "withLinks": [
+      "Choisis la personne avec qui tu veux échanger.",
+      "Pendant l'appel, l'équipe te présente le projet, l'application en préparation et les offres actuelles, et répond à tes questions."
+    ],
+    "general": [
+      "Choisis le créneau qui te convient.",
+      "Pendant l'appel, l'équipe te présente le projet, l'application en préparation et les offres actuelles, et répond à tes questions."
+    ],
+    "rotation": [
+      "Ton appel se fera avec **{coach}**.",
+      "Pendant l'appel, l'équipe te présente le projet, l'application en préparation et les offres actuelles, et répond à tes questions."
+    ],
+    "noLinks": [
+      "La réservation en ligne n'est pas encore ouverte.",
+      "Écris directement à l'un des membres de l'équipe pour convenir d'un créneau :",
+      "{contacts}"
+    ]
+  },
+  "presentation": {
+    "title": "⚫ DÉCOUVRIR {brand}",
+    "vision": "**Notre vision**\nTransmettre de véritables compétences e-commerce et permettre à nos élèves d'évoluer avec le marché.",
+    "sections": [
+      {
+        "name": "📚 La formation",
+        "items": ["Recherche de produits", "Sourcing", "Shopify", "Branding", "Copywriting", "Google Ads", "Meta Ads", "TikTok Ads", "Conversion", "Scaling", "Gestion du service client"]
+      },
+      {
+        "name": "🤖 L'intelligence artificielle",
+        "items": ["ChatGPT", "Claude", "Agents IA", "Automatisations", "Workflows", "Skills IA"]
+      },
+      {
+        "name": "🤝 L'accompagnement",
+        "items": ["Communauté", "Modules de formation", "Support des coachs", "Coaching individuel selon l'offre choisie", "Audits et corrections"]
+      }
+    ],
+    "appNotice": {
+      "name": "📱 L'application",
+      "text": "Elle est actuellement en développement. Pendant l'appel, l'équipe te présente ce qu'elle contiendra et où en est le projet."
+    }
+  },
+  "offers": {
+    "title": "LES OFFRES {brand}",
+    "intro": "Deux formules, selon le niveau d'accompagnement que tu recherches. L'équipe t'aide à choisir pendant l'appel.",
+    "items": [
+      {
+        "name": "Offre 1",
+        "price": "699 €",
+        "features": [
+          "La formation e-commerce",
+          "La communauté Discord",
+          "Les modules organisés par thématiques",
+          "Les ressources et outils",
+          "Les Skills IA"
+        ]
+      },
+      {
+        "name": "Offre 2",
+        "price": "1 299 €",
+        "features": [
+          "Tous les éléments de l'offre à 699 €",
+          "Coaching individuel 1-to-1",
+          "Appels individuels organisés selon tes besoins",
+          "Audits",
+          "Corrections",
+          "Accompagnement personnalisé"
+        ]
+      }
+    ],
+    "notice": "Les Skills IA sont incluses dans les deux offres. Aucun résultat financier n'est garanti : nous transmettons des compétences, ta progression dépend de ton implication."
+  },
+  "community": {
+    "memberTitle": "Tu fais déjà partie de la {server} 🌑",
+    "memberText": "Retrouve le serveur dans ta liste Discord. Pour bien démarrer, consulte le salon de bienvenue et les ressources disponibles.",
+    "notMemberTitle": "Rejoins la {server}",
+    "notMemberText": "Clique ci-dessous pour rejoindre le serveur.",
+    "noInviteText": "Demande un lien d'invitation à l'un des membres de l'équipe : {contacts}.",
+    "welcomeChannelLabel": "Salon de bienvenue",
+    "resourcesChannelLabel": "Ressources",
+    "inviteLabel": "Rejoindre la {server}"
+  },
+  "logs": {
+    "mentionMembers": false
+  }
+}
