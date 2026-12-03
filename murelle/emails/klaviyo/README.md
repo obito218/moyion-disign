@@ -93,3 +93,14 @@ Les images sont hébergées sur le CDN Shopify (Contenu > Fichiers), en JPEG de 
 | Variables Klaviyo avec un vrai événement | **Non fait** (pas d'accès à Klaviyo) |
 | Rendu dans Gmail, Outlook et Apple Mail | **Non fait**. Outlook sur Windows n'affichera pas Playfair ni Montserrat : repli sur Georgia et Arial, prévu dans le code. |
 | Envoi réel | Aucun, comme demandé |
+
+## 8. État réel dans Klaviyo (compte rendu Claude in Chrome, 3 décembre 2026, contrôlé le même jour)
+
+- Modèles importés : Panier 1, 2 et 3, Bienvenue, Commande confirmée (réserve), Expédition (réserve). Un modèle vide « ZZ VIDE » est à supprimer.
+- Flow « MURELLE – Abandon de panier » : **actif**, mais **pas encore vérifié sur un vrai panier** (lien, produits, surface, prix). Filtre : abonnés e-mail seulement.
+- Flow « MURELLE – Bienvenue » : **actif**. Le modèle a été complété dans Klaviyo par un bloc « code MURELLE10 » qui n'est pas dans `templates/04-bienvenue.html`. **Klaviyo fait foi.**
+- Ancien « Welcome Flow » (anglais) : passé en manuel. Ne pas le réactiver.
+- Code Shopify **MURELLE10** (vérifié par l'API) : -10 % sur tout, tous les clients, 1 fois par client, non cumulable, du 03/12/2026 au 31/03/2027, aucune utilisation à ce jour.
+- Pop-up « MURELLE – Pop-up -10 % » publié. **Sur mobile, il occupe tout l'écran** (390 × 664 px, capture du 3 décembre). Google considère ce format comme un interstitiel intrusif.
+- L'adresse de pied de page Klaviyo correspond à celle des mentions légales (vérifié).
+- Impact économique si toutes les commandes utilisent MURELLE10 (commande type de 470 €) : marge nette avant pub de 289,05 € à 249,24 €, ROAS de rentabilité de 1,63 à 1,70.
