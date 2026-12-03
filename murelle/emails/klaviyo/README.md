@@ -1,0 +1,95 @@
+# E-mails Klaviyo MURELLE — compte rendu (3 décembre 2026)
+
+## 1. Analyse de l'intégration
+
+- L'application **Klaviyo: Email Marketing & SMS** est installée sur la boutique Shopify, et le script Klaviyo est chargé sur murelle.fr (bloc d'application « klaviyo-onsite-embed »).
+- **Aucun accès au compte Klaviyo depuis la session** : je n'ai pas vu les flows ni les modèles existants. Je n'ai donc rien créé, modifié, activé ni supprimé dans Klaviyo, et aucun e-mail n'est parti.
+- La quantité d'une ligne de panier MURELLE correspond aux **m² facturés** (vérifié dans le thème, snippet `murelle-cart-line`). Les modèles affichent donc « Surface facturée : X m² ».
+
+## 2. E-mails créés (`templates/`)
+
+| N° | Fichier | Objet | Bouton | Image |
+|---|---|---|---|---|
+| 1 | `01-panier-rappel-1.html` | Votre sélection vous attend toujours 🌿 | RETROUVER MON PANIER | 02 |
+| 2 | `02-panier-rappel-2.html` | Votre projet déco est toujours là 🤍 | REPRENDRE MA COMMANDE | 03 |
+| 3 | `03-panier-rappel-3.html` | Une dernière visite avant de vous décider ? | RETROUVER MA SÉLECTION | 04 |
+| 4 | `04-bienvenue.html` | Bienvenue dans l'univers MURELLE. | DÉCOUVRIR NOS COLLECTIONS | 01 |
+| 5 | `05-commande-confirmee.html` | Votre commande MURELLE est confirmée. | aucun (contact) | 05 |
+| 6 | `06-commande-expediee.html` | Votre commande MURELLE est en route ! | SUIVRE MON COLIS (seulement si un lien de suivi existe) | 06 |
+
+Structure commune : logo, image d'ambiance pleine largeur, petit libellé, titre en Playfair Display, texte court, un seul bouton (vert forêt #343C32), bloc de réassurance beige, pied de page vert forêt avec contact, adresse de l'entreprise et lien de désinscription. Largeur 600 px, en tableaux, styles en ligne, une colonne sur mobile.
+
+Contenu volontairement absent : aucun code promo, aucune livraison gratuite, aucun délai de livraison, aucun compte à rebours, aucun avis, aucun numéro de suivi inventé. La réassurance n'utilise que des faits affichés sur le site : impression à vos dimensions, prix au m² affiché avant l'ajout au panier, paiement sécurisé Shopify.
+
+Pour régénérer après une modification : `python3 build.py`.
+
+## 3. Images utilisées
+
+Les images sont hébergées sur le CDN Shopify (Contenu > Fichiers), en JPEG de 1 200 px de large. Leur contenu n'a pas été modifié et aucun texte n'a été ajouté. Les originaux WebP sont dans `murelle/assets/murelle-email/originaux/`.
+
+| Image | Usage | URL |
+|---|---|---|
+| 01 | Bienvenue, formulaire d'inscription | https://cdn.shopify.com/s/files/1/0997/5863/7396/files/murelle-email-01-bienvenue.jpg |
+| 02 | Panier, rappel 1 | …/murelle-email-02-panier-rappel-1.jpg |
+| 03 | Panier, rappel 2 | …/murelle-email-03-panier-rappel-2.jpg |
+| 04 | Panier, rappel 3 | …/murelle-email-04-panier-rappel-3.jpg |
+| 05 | Confirmation, préparation | …/murelle-email-05-commande-preparation.jpg |
+| 06 | Expédition, suivi | …/murelle-email-06-livraison-suivi.jpg |
+
+⚠️ **Les images 02 et 03 sont le même fichier** (empreinte identique). Les rappels 1 et 2 montrent donc la même photo. Envoie une autre image pour le rappel 2 si tu veux deux visuels différents.
+
+## 4. Automatisations à configurer dans Klaviyo (en brouillon, statut « Manual » ou « Draft »)
+
+### A. Abandon de panier
+- **Déclencheur :** métrique Shopify « Started Checkout » (paiement commencé).
+- **Filtres du flow :**
+  - « Placed Order » zéro fois depuis le début du flow : c'est la condition d'arrêt après achat, vérifiée avant chaque e-mail.
+  - « Has not been in this flow in the last 7 days », pour éviter de relancer plusieurs fois la même personne.
+- **Filtre de profil :** « Can receive email marketing » (consentement marketing). Ce filtre réduit le nombre de relances. Je le recommande, mais l'usage sans consentement d'une relance de panier dépend de ton information à la collecte. Confiance moyenne : à valider selon ta politique de confidentialité.
+- **Séquence :** attente 1 h → e-mail 1 ; attente 23 h → e-mail 2 (24 h) ; attente 24 h → e-mail 3 (48 h).
+- **Réglages de chaque e-mail :** Smart Sending activé ; expéditeur « MURELLE » ; adresse de réponse `contact@murelle.fr` (l'e-mail 3 invite à répondre).
+
+### B. Bienvenue
+- **Déclencheur :** « Added to List », sur la liste où arrivent les inscrits à la newsletter. Cette liste se règle dans Klaviyo > Intégrations > Shopify > « Sync email subscribers to… », et c'est aussi la liste du formulaire Klaviyo.
+- **Filtre de profil :** « Can receive email marketing ».
+- **Séquence :** e-mail 4 envoyé immédiatement.
+- **Formulaire d'inscription (à créer dans Klaviyo > Formulaires) :** image 01, titre « La lettre MURELLE », texte « Recevez nos nouveaux motifs par e-mail. », case de consentement explicite, pas de réduction. Affichage discret : en pied de page, ou une fenêtre qui apparaît après défilement et qui sur mobile ne couvre pas le contenu. Ce point compte pour Google.
+
+### C. Post-achat (pas de doublon)
+- Shopify envoie déjà la **confirmation de commande**, qui ne peut pas être désactivée, et la **confirmation d'expédition**, à chaque expédition avec notification.
+- **Recommandation :** n'active pas les e-mails 5 et 6 dans Klaviyo, sinon le client reçoit chaque message en double. Garde les notifications Shopify, et donne-leur l'identité MURELLE dans Shopify > Paramètres > Notifications > Personnaliser les modèles d'e-mail : logo, couleur d'accent #343C32.
+- Les modèles 5 et 6 restent en réserve. Ils ne serviront que si tu choisis Klaviyo pour l'expédition (désactiver alors l'e-mail d'expédition Shopify) ou pour un message de suivi distinct, par exemple « Votre panoramique est en fabrication » envoyé 1 jour après la commande. Dans ce cas, déclencheur « Placed Order » ou « Fulfilled Order », à valider sur un événement réel avant toute activation.
+
+## 5. Variables Klaviyo utilisées (à vérifier dans l'aperçu de Klaviyo)
+
+| Variable | Où | Confiance |
+|---|---|---|
+| `{{ event.extra.checkout_url }}` | e-mails 1–3, lien de récupération du panier | bonne |
+| `{% for item in event.extra.line_items %}`, `item.product.title`, `item.product.images.0.src`, `item.variant_title`, `item.quantity`, `item.line_price` | e-mails 1–3 et 5, lignes produit | bonne |
+| `{% currency_format … %}` | prix en euros | moyenne : si le prix s'affiche mal, remplace par `{{ item.line_price|floatformat:2 }} €` |
+| `person.first_name` | salutation (repli « Bonjour, ») | bonne |
+| `{{ organization.full_address }}` | adresse du pied de page | bonne, à condition de remplir l'adresse dans Klaviyo > Paramètres > Organisation |
+| `{% unsubscribe '…' %}` | désinscription | bonne |
+| `event.extra.name` | numéro de commande (e-mail 5) | moyenne |
+| `event.extra.fulfillments.0.tracking_number`, `tracking_company`, `tracking_url` | e-mail 6 | **faible** : à contrôler avec un événement « Fulfilled Order » réel. Le bouton et le numéro sont masqués s'ils sont vides, et rien n'est inventé. |
+
+## 6. Ce qui reste à faire (dans Klaviyo)
+
+1. Klaviyo > Modèles > Créer > « HTML personnalisé » : coller chaque fichier de `templates/`.
+2. Créer les flows A et B en **brouillon** comme décrit plus haut. Ne supprimer aucun flow existant ; si un flow « Abandoned Cart » existe déjà, le laisser en brouillon pour éviter les doublons.
+3. Dans chaque e-mail, ouvrir « Aperçu et test » avec un profil et un événement réels, puis vérifier le lien du panier, les produits, les prix, l'adresse et la désinscription.
+4. Envoyer un **e-mail de test** uniquement à ta propre adresse. Ce n'est pas un envoi réel aux clients.
+5. Remplir l'adresse de l'entreprise dans Klaviyo (obligatoire pour envoyer).
+6. Activer les flows seulement après ton accord.
+
+## 7. Tests effectués
+
+| Test | Résultat |
+|---|---|
+| Génération des 6 modèles (`build.py`) | OK |
+| Aperçus avec données d'exemple : aucune balise Klaviyo restante | OK |
+| Mobile 375 px et bureau 700 px : pas de défilement horizontal | OK, 12 captures dans `preview/captures/` |
+| Les 7 URL d'images (6 visuels et logo) répondent 200 | OK |
+| Variables Klaviyo avec un vrai événement | **Non fait** (pas d'accès à Klaviyo) |
+| Rendu dans Gmail, Outlook et Apple Mail | **Non fait**. Outlook sur Windows n'affichera pas Playfair ni Montserrat : repli sur Georgia et Arial, prévu dans le code. |
+| Envoi réel | Aucun, comme demandé |
