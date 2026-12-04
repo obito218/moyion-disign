@@ -104,3 +104,13 @@ Les images sont hébergées sur le CDN Shopify (Contenu > Fichiers), en JPEG de 
 - Pop-up « MURELLE – Pop-up -10 % » publié. **Sur mobile, il occupe tout l'écran** (390 × 664 px, capture du 3 décembre). Google considère ce format comme un interstitiel intrusif.
 - L'adresse de pied de page Klaviyo correspond à celle des mentions légales (vérifié).
 - Impact économique si toutes les commandes utilisent MURELLE10 (commande type de 470 €) : marge nette avant pub de 289,05 € à 249,24 €, ROAS de rentabilité de 1,63 à 1,70.
+
+## 9. Passage de la remise de bienvenue de -10 % à -5 % (4 décembre 2026, contrôlé par API et capture mobile)
+
+- Code Shopify **MURELLE5** créé et vérifié par l'API : -5 % sur tout, tous les clients, 1 utilisation par client, non cumulable, du 04/12/2026 au 31/03/2027, 0 utilisation. **MURELLE10** est toujours actif (0 utilisation).
+- E-mail de bienvenue (Klaviyo) : « -5 % » et MURELLE5. Aucun destinataire depuis le 3 décembre.
+- Formulaire UYvbNb : pop-up plein écran remplacé par un flyout compact, publié. Capture sur murelle.fr (mobile 390 px) : flyout en bas, titre « -5 % sur votre première commande », champ et bouton sur une ligne, mention de consentement, croix ; hauteur du formulaire 153 px sur 664, 185 px avec marges et badge Klaviyo (27,9 %).
+- Police du titre : Georgia (Playfair Display indisponible dans Klaviyo sans appel à Google Fonts).
+- Nom interne du formulaire et champ caché « Source » : encore « Pop-up -10 % ». Laissés tels quels pour ne pas casser une segmentation.
+- Impact économique à -5 % (commande type de 470 €, hypothèse : coût proportionnel à celui calculé à -10 %) : marge nette avant pub ≈ 269,15 € (289,05 € sans code, 249,24 € à -10 %), ROAS de rentabilité ≈ 1,66 (1,63 sans code, 1,70 à -10 %). Confiance moyenne.
+- À faire : désactiver MURELLE10 une fois confirmé qu'aucun inscrit réel ne l'a reçu ; vérifier que l'ancien « Welcome Flow » reste en manuel.
