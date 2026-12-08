@@ -23,6 +23,7 @@ C'est l'utilisateur qui publie. Claude prépare et vérifie, et ne publie jamais
 - [ ] Commande d'échantillon test n° 1 juste après la publication (paiement en mode test) : e-mail 1 reçu en moins de 5 min ; puis la marquer expédiée (crée l'événement « Fulfilled Order » dans Klaviyo)
 - [ ] Klaviyo, flow B « Échantillon – 2 à 4. Expédié » : ajouter le filtre du déclencheur « Items contient Échantillon MURELLE » (en plus de « $value < 40 ») dès que le champ Items apparaît, PUIS seulement passer le flow B en Live
 - [ ] Commande d'échantillon test n° 2, marquée expédiée : e-mail 2 reçu avec le code MONECHANTILLON ; une commande de papier peint test ne doit déclencher aucun e-mail échantillon
+- [ ] E-mail Shopify « Confirmation d'expédition » (encadré ajouté le 8 déc., ligne 250, sauvegarde du code d'origine dans la note de l'utilisateur) : l'encadré « VOTRE CODE : MONECHANTILLON » apparaît pour la commande d'échantillon test, et PAS pour une commande de papier peint
 
 ## 3. Cohérence des délais
 - [ ] Les délais sont identiques partout : bandeau du panier (5 à 15 jours), réassurance de la fiche (« Livré en 5 à 15 jours »), page Livraison, CGV, récapitulatif du panier
