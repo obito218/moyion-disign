@@ -1,0 +1,27 @@
+# Checklist du jour de mise en ligne — MURELLE
+
+Thème à publier : « MURELLE – copie réassurance (non publiée) 7 déc » (211012649300).
+Thème en ligne actuel : « MURELLE – 27 nov » (210120212820), à garder comme sauvegarde.
+C'est l'utilisateur qui publie. Claude prépare et vérifie, et ne publie jamais.
+
+## 1. Livraison offerte pour tout (AVANT de publier)
+- [ ] Shopify > Livraison : dans le profil général, tarif Standard à 0 € sans minimum, et suppression du tarif à 4,90 €
+- [ ] Bandeau vert du haut : remplacer « Livraison offerte dès 50 € d'achat » par « Livraison offerte »
+- [ ] Page Livraison et CGV (article 7) : livraison offerte, sans seuil
+- [ ] Réglages du thème > Panier MURELLE : textes de livraison du panier (cart_shipping_*)
+- [ ] Merchant Center : vérifier les frais de livraison 24 à 48 h après la mise en ligne
+- [ ] Profil de livraison « Échantillons » : à supprimer s'il ne sert plus
+
+## 2. Offre échantillon
+- [ ] Produit échantillon : passer de Brouillon à Actif, sur la Boutique en ligne seulement (pas sur Google & YouTube)
+- [ ] Le masquer des collections, de la recherche et des recommandations (à faire sur la copie avant)
+- [ ] Tester un panier avec seulement un échantillon, un panier mixte, le tiroir panier, sur ordinateur et sur mobile
+
+## 3. Cohérence des délais
+- [ ] Les délais sont identiques partout : bandeau du panier (5 à 15 jours), réassurance de la fiche (« Livré en 5 à 15 jours »), page Livraison, CGV, récapitulatif du panier
+
+## 4. Contrôles finaux
+- [ ] Comparer le thème en ligne avec la copie (aucune régression)
+- [ ] Contrôle des règles Google Merchant Center et de la liste noire GMC
+- [ ] Popup Klaviyo -5 % : vérifier qu'elle est active sur le nouveau thème si on la veut en ligne
+- [ ] Après publication : une fiche produit, le panier et le tiroir sur iPhone, et aucune erreur dans Clarity
