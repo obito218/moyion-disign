@@ -33,3 +33,11 @@ C'est l'utilisateur qui publie. Claude prépare et vérifie, et ne publie jamais
 - [ ] Contrôle des règles Google Merchant Center et de la liste noire GMC
 - [ ] Popup Klaviyo -5 % : vérifier qu'elle est active sur le nouveau thème si on la veut en ligne
 - [ ] Après publication : une fiche produit, le panier et le tiroir sur iPhone, et aucune erreur dans Clarity
+
+## 5. Google Ads (avant de passer à 30 €/jour le 13 déc.)
+- [ ] Google Ads > Objectifs > Conversions > « Google Shopping App Purchase » : recopier le message exact de « Mauvaise configuration » (état au 9 déc. : Purchase, Begin Checkout et Add Payment Info en « Mauvaise configuration »)
+- [ ] Shopify > Paramètres > Événements clients : « Google & YouTube » est « Connecté »
+- [ ] Achat réel de petit montant (puis remboursement), fait par l'utilisateur depuis un clic sur l'annonce ou une URL avec ?gclid : la conversion « Achat » apparaît dans Google Ads sous 24 h. Sans ça, pas de passage à 30 €/jour
+- [ ] Flux supplémentaire Merchant Center (titres avec « panoramique » pour Jardin des Brumes, Jungle Nocturne, Clairière d'Automne, L'Écho des Bois) : 0 refus, nouveaux titres visibles sous 1 à 3 jours
+- [ ] Validation en deux étapes activée sur le compte Google
+- [ ] Mots-clés négatifs : 17 ajoutés le 9 déc. (liste « MURELLE – négatifs sûrs » : 48 → 65) ; vérifier dans Termes de recherche qu'il n'y a plus de clics sur leroy merlin, 4 murs, challans
