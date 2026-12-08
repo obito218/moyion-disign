@@ -17,6 +17,10 @@ C'est l'utilisateur qui publie. Claude prépare et vérifie, et ne publie jamais
 - [ ] Produit échantillon : passer de Brouillon à Actif, sur la Boutique en ligne seulement (pas sur Google & YouTube)
 - [ ] Le masquer des collections, de la recherche et des recommandations (à faire sur la copie avant)
 - [ ] Tester un panier avec seulement un échantillon, un panier mixte, le tiroir panier, sur ordinateur et sur mobile
+- [ ] Code `MONECHANTILLON` (créé le 8 déc., 9,90 €, 3 collections papier peint, 1 fois par client) : vérifier qu'il est toujours actif
+- [ ] Klaviyo : passer les 2 flows « Échantillon – 1. Validé » et « Échantillon – 2 à 4. Expédié » de Brouillon à Live (chaque e-mail ET le flow)
+- [ ] Klaviyo : vérifier que l'e-mail 2 (code) part aussi aux clients non inscrits à la newsletter (statut transactionnel)
+- [ ] Commande d'échantillon test juste après la publication : e-mail 1 reçu en moins de 5 min ; puis marquer expédiée : e-mail 2 reçu avec le code
 
 ## 3. Cohérence des délais
 - [ ] Les délais sont identiques partout : bandeau du panier (5 à 15 jours), réassurance de la fiche (« Livré en 5 à 15 jours »), page Livraison, CGV, récapitulatif du panier
