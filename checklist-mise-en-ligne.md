@@ -13,6 +13,7 @@ C'est l'utilisateur qui publie. Claude prépare et vérifie, et ne publie jamais
 - [ ] Profil de livraison « Échantillons » : à supprimer s'il ne sert plus
 
 ## 2. Offre échantillon
+- [ ] Bloc échantillon de la fiche produit : décocher « Aperçu sans produit échantillon »
 - [ ] Produit échantillon : passer de Brouillon à Actif, sur la Boutique en ligne seulement (pas sur Google & YouTube)
 - [ ] Le masquer des collections, de la recherche et des recommandations (à faire sur la copie avant)
 - [ ] Tester un panier avec seulement un échantillon, un panier mixte, le tiroir panier, sur ordinateur et sur mobile
