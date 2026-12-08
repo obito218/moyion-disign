@@ -20,7 +20,9 @@ C'est l'utilisateur qui publie. Claude prépare et vérifie, et ne publie jamais
 - [ ] Code `MONECHANTILLON` (créé le 8 déc., 9,90 €, 3 collections papier peint, 1 fois par client) : vérifier qu'il est toujours actif
 - [ ] Klaviyo : passer les 2 flows « Échantillon – 1. Validé » et « Échantillon – 2 à 4. Expédié » de Brouillon à Live (chaque e-mail ET le flow)
 - [ ] Klaviyo : vérifier que l'e-mail 2 (code) part aussi aux clients non inscrits à la newsletter (statut transactionnel)
-- [ ] Commande d'échantillon test juste après la publication : e-mail 1 reçu en moins de 5 min ; puis marquer expédiée : e-mail 2 reçu avec le code
+- [ ] Commande d'échantillon test n° 1 juste après la publication (paiement en mode test) : e-mail 1 reçu en moins de 5 min ; puis la marquer expédiée (crée l'événement « Fulfilled Order » dans Klaviyo)
+- [ ] Klaviyo, flow B « Échantillon – 2 à 4. Expédié » : ajouter le filtre du déclencheur « Items contient Échantillon MURELLE » (en plus de « $value < 40 ») dès que le champ Items apparaît, PUIS seulement passer le flow B en Live
+- [ ] Commande d'échantillon test n° 2, marquée expédiée : e-mail 2 reçu avec le code MONECHANTILLON ; une commande de papier peint test ne doit déclencher aucun e-mail échantillon
 
 ## 3. Cohérence des délais
 - [ ] Les délais sont identiques partout : bandeau du panier (5 à 15 jours), réassurance de la fiche (« Livré en 5 à 15 jours »), page Livraison, CGV, récapitulatif du panier
