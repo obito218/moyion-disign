@@ -5,19 +5,19 @@ Thème en ligne actuel : « MURELLE – 27 nov » (210120212820), à garder comm
 C'est l'utilisateur qui publie. Claude prépare et vérifie, et ne publie jamais.
 
 ## 1. Livraison offerte pour tout (AVANT de publier)
-- [ ] Shopify > Livraison : dans le profil général, tarif Standard à 0 € sans minimum, et suppression du tarif à 4,90 €
-- [ ] Bandeau vert du haut : remplacer « Livraison offerte dès 50 € d'achat » par « Livraison offerte »
-- [ ] Page Livraison et CGV (article 7) : livraison offerte, sans seuil
-- [ ] Réglages du thème > Panier MURELLE : textes de livraison du panier (cart_shipping_*)
+- [x] Shopify > Livraison : dans le profil général, tarif Standard à 0 € sans minimum, et suppression du tarif à 4,90 €
+- [x] Bandeau vert du haut : remplacer « Livraison offerte dès 50 € d'achat » par « Livraison offerte »
+- [x] Page Livraison et CGV (article 7) : livraison offerte, sans seuil
+- [x] Réglages du thème > Panier MURELLE : textes de livraison du panier (cart_shipping_*)
 - [ ] Merchant Center : vérifier les frais de livraison 24 à 48 h après la mise en ligne
 - [ ] Profil de livraison « Échantillons » : à supprimer s'il ne sert plus
 
 ## 2. Offre échantillon
-- [ ] Bloc échantillon de la fiche produit : décocher « Aperçu sans produit échantillon »
-- [ ] Produit échantillon : passer de Brouillon à Actif, sur la Boutique en ligne seulement (pas sur Google & YouTube)
-- [ ] Le masquer des collections, de la recherche et des recommandations (à faire sur la copie avant)
+- [x] Bloc échantillon de la fiche produit : décocher « Aperçu sans produit échantillon »
+- [x] Produit échantillon : passer de Brouillon à Actif, sur la Boutique en ligne seulement (pas sur Google & YouTube) — fait le 10 déc. ~1 h
+- [x] Le masquer des collections, de la recherche et des recommandations (10 déc. : seo.hidden + filtre dans les 4 listes de produits de la copie ; vérifié, 13 motifs dans « Tous les produits »)
 - [ ] Tester un panier avec seulement un échantillon, un panier mixte, le tiroir panier, sur ordinateur et sur mobile
-- [ ] Code `MONECHANTILLON` (créé le 8 déc., 9,90 €, 3 collections papier peint, 1 fois par client) : vérifier qu'il est toujours actif
+- [x] Code `MONECHANTILLON` (créé le 8 déc., 9,90 €, 3 collections papier peint, 1 fois par client) : vérifier qu'il est toujours actif
 - [ ] Klaviyo : passer les 2 flows « Échantillon – 1. Validé » et « Échantillon – 2 à 4. Expédié » de Brouillon à Live (chaque e-mail ET le flow)
 - [ ] Klaviyo : vérifier que l'e-mail 2 (code) part aussi aux clients non inscrits à la newsletter (statut transactionnel)
 - [ ] Commande d'échantillon test n° 1 juste après la publication (paiement en mode test) : e-mail 1 reçu en moins de 5 min ; puis la marquer expédiée (crée l'événement « Fulfilled Order » dans Klaviyo)
