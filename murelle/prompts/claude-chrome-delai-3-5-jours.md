@@ -1,6 +1,6 @@
 # Prompt Claude Chrome : délai 3 à 5 jours ouvrés (politiques Shopify + Merchant Center)
 
-À lancer le jour où le nouveau thème « MURELLE – 17 déc livraison 3-5 j ouvrés » est publié, pas avant.
+À lancer tout de suite : le thème « MURELLE – 17 déc livraison 3-5 j ouvrés » est en ligne depuis le 18 déc. 2026 vers 1 h, avec les pages FAQ et Livraison et la description du tarif de livraison au paiement déjà modifiées.
 
 ---
 
@@ -16,7 +16,8 @@ PARTIE 1 – SHOPIFY (admin cdskau-zu) > Paramètres > Politiques
    « Le délai de livraison est de 5 à 15 jours à compter de la commande, fabrication comprise. »
    par :
    « Le délai de livraison est de 3 à 5 jours ouvrés à compter de la commande, fabrication comprise. »
-3. Enregistrer chaque politique. Vérifier sur murelle.fr/policies/shipping-policy et murelle.fr/policies/terms-of-service que « 5 à 15 » n'apparaît plus (Ctrl+F).
+3. Dans les deux politiques, remplacer aussi la ligne « Dernière mise à jour : 9 décembre 2026 » par « Dernière mise à jour : 18 décembre 2026 ».
+4. Enregistrer chaque politique. Vérifier sur murelle.fr/policies/shipping-policy et murelle.fr/policies/terms-of-service que « 5 à 15 » n'apparaît plus (Ctrl+F).
 
 PARTIE 2 – GOOGLE MERCHANT CENTER (compte 5920956633)
 Paramètres > Expédition et retours > Livraison (le service France qui s'applique à tous les produits).

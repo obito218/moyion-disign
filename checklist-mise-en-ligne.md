@@ -26,7 +26,7 @@ C'est l'utilisateur qui publie. Claude prépare et vérifie, et ne publie jamais
 - [ ] E-mail Shopify « Confirmation d'expédition » (encadré ajouté le 8 déc., ligne 250, sauvegarde du code d'origine dans la note de l'utilisateur) : l'encadré « VOTRE CODE : MONECHANTILLON » apparaît pour la commande d'échantillon test, et PAS pour une commande de papier peint
 
 ## 3. Cohérence des délais
-- [ ] Les délais sont identiques partout : bandeau du panier (5 à 15 jours), réassurance de la fiche (« Livré en 5 à 15 jours »), page Livraison, CGV, récapitulatif du panier
+- [ ] Les délais sont identiques partout : bandeau du panier (3 à 5 jours ouvrés depuis le 18 déc.), réassurance de la fiche (« Livré en 3 à 5 jours ouvrés »), page Livraison, CGV, récapitulatif du panier
 
 ## 4. Contrôles finaux
 - [ ] Comparer le thème en ligne avec la copie (aucune régression)

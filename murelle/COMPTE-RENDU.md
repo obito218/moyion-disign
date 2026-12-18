@@ -621,3 +621,10 @@ Décisions de l'utilisateur : collection « Chambre enfant et bébé » laissée
 - Style : enregistré dans le thème (commit), publication refusée par l'outil (« changed_on_shopify », comme le 01/12 matin) ; texte à coller par l'extension Claude : `murelle/descriptions/m-desc-a-coller.css`.
 - Style collé par l'extension Claude (1er décembre, 14 h 42 UTC) et vérifié : `assets/murelle.css` = version précédente + le bloc fourni, identique octet pour octet, une seule fois, accolades équilibrées (722/722) ; `sections/header.liquid` inchangé. Copie de travail du thème alignée (empreinte 382c3067…) et enregistrée.
 - Test final en ligne : 13 fiches × ordinateur et mobile, style appliqué partout, 0 échec (structure, liens, H1, ajout au panier, FAQ, configurateur 320 × 250 → 360 €, pas de défilement horizontal).
+
+## Délai de livraison : 3 à 5 jours ouvrés, fabrication comprise (18 décembre 2026)
+- Délai donné par l'utilisateur (nouvel agent) : 3 à 5 jours ouvrés de la commande à la livraison. Remplace « 5 à 15 jours ». À confirmer sur une commande test réelle.
+- Thème : la copie inutilisée « 16 déc arrondi total » (211762381140) a été remise à l'identique du thème en ligne (fichiers comparés par empreinte md5), renommée « MURELLE – 17 déc livraison 3-5 j ouvrés », modifiée puis publiée (~1 h le 18 déc.). Modifié : puce « Livré en 3 à 5 jours ouvrés », note du configurateur, bloc livraison, FAQ produit, FAQ accueil, défaut de murelle-checks, `cart_shipping_delay`, estimation du panier (`delivery_wallpaper_min` 3, `max` 5, mode jours ouvrés). Échantillons inchangés (5 à 10 jours).
+- Pages FAQ et Livraison (pageUpdate) : « Comptez 3 à 5 jours ouvrés… » ; date de la page Livraison au 17 déc.
+- Tarifs de livraison (Profil général, France, 2 méthodes « Standard » à 0 €) : description affichée au paiement « Livraison en 3 à 5 jours ouvrés, fabrication comprise ». Prix et conditions inchangés.
+- À faire par Claude Chrome (`write_legal_policies` absent) : politique d'expédition, CGV article 7, Merchant Center (traitement 1–2 j + transit 2–3 j ouvrés). Prompt : `murelle/prompts/claude-chrome-delai-3-5-jours.md`.
