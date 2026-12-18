@@ -1,0 +1,37 @@
+{%- doc -%}
+  Encadré « Plan de pose personnalisé offert » sous le bouton Ajouter au panier.
+{%- enddoc -%}
+{%- assign bs = block.settings -%}
+<div class="m-pp" {{ block.shopify_attributes }}>
+  <span class="m-pp__ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg></span>
+  <div>
+    {%- if bs.eyebrow != blank -%}<p class="m-pp__eyebrow">{{ bs.eyebrow | escape }}</p>{%- endif -%}
+    <p class="m-pp__title">{{ bs.title | escape }}</p>
+    <p class="m-pp__text">{{ bs.text | escape }}</p>
+    {%- if bs.link_label != blank and bs.link_url != blank -%}<a class="m-pp__link" href="{{ bs.link_url }}">{{ bs.link_label | escape }}</a>{%- endif -%}
+  </div>
+</div>
+
+{% stylesheet %}
+  .m-pp { display: flex; gap: 14px; align-items: flex-start; margin: 16px 0 4px; padding: 16px 18px; background: #F4EFE5; border: 1px solid #DCCFBA; border-radius: 14px; color: #343C32; }
+  .m-pp__ico { flex: 0 0 40px; height: 40px; border-radius: 50%; background: #343C32; color: #F4EFE5; display: flex; align-items: center; justify-content: center; }
+  .m-pp p { margin: 0; }
+  .m-pp__eyebrow { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #6b7363; margin-bottom: 2px !important; }
+  .m-pp__title { font-family: 'Playfair Display', serif; font-size: 18px; line-height: 1.25; font-weight: 500; margin-bottom: 4px !important; }
+  .m-pp__text { font-size: 13.5px; line-height: 1.5; margin-bottom: 6px !important; }
+  .m-pp__link { font-size: 13px; color: #343C32; text-decoration: underline; text-underline-offset: 3px; }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Plan de pose offert",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "Offert avec votre commande" },
+    { "type": "text", "id": "title", "label": "Titre", "default": "Votre plan de pose personnalisé" },
+    { "type": "textarea", "id": "text", "label": "Texte", "default": "Après votre commande, envoyez-nous une photo de votre mur : vous recevez sous 24 h un plan adapté à vos dimensions, lé par lé." },
+    { "type": "text", "id": "link_label", "label": "Texte du lien", "default": "Voir le guide de pose" },
+    { "type": "url", "id": "link_url", "label": "Lien" }
+  ],
+  "presets": [{ "name": "Plan de pose offert" }]
+}
+{% endschema %}
