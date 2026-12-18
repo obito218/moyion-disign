@@ -37,7 +37,7 @@ DIRECTION ARTISTIQUE (n'invente aucune autre couleur ni police)
 RÈGLES TECHNIQUES OBLIGATOIRES
 1. Garde le préfixe .mgp sur toutes les classes CSS et le <div class="mgp"> qui enveloppe tout.
 2. Aucune librairie externe, aucun JavaScript, pas de Tailwind ni Bootstrap.
-3. Les commentaires <!--SVG1--> à <!--SVG6--> remplacent des illustrations : garde-les exactement, chacun dans son élément class="ill" (tu peux changer la taille ou la place de cet élément). Garde aussi les deux petites icônes <svg> déjà écrites.
+3. Les commentaires <!--SVG1--> à <!--SVG6--> remplacent des illustrations : garde-les exactement, chacun dans son élément class="ill" (tu peux changer la taille ou la place de cet élément). Garde aussi les petites icônes <svg> déjà écrites (coches et WhatsApp).
 4. Garde les adresses d'images et les liens exactement (APERCU_PLAN.jpg sera remplacée plus tard).
 5. Mobile d'abord : à 390 px de large, rien ne déborde ; textes de 14 px minimum.
 6. Ne change pas le sens des textes et n'ajoute aucune promesse : aucun délai, garantie, chiffre, avis client, « valeur X € », compte à rebours ou largeur de lé qui ne soit pas déjà dans la page.
