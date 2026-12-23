@@ -407,5 +407,29 @@ if __name__ == "__main__":
         (ROOT / "templates" / f"{name}.html").write_text(html, encoding="utf-8")
         (ROOT / "preview" / f"{name}.html").write_text(preview(html), encoding="utf-8")
         lines.append(f"| templates/{name}.html | {subject} |")
+    # E-mail 7 (avis) : envoyé par Judge.me. Aperçu indicatif seulement, aucun modèle Klaviyo.
+    stars = f'''<tr><td class="px" style="padding:8px 40px 8px 40px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{BEIGE}" style="background:{BEIGE};">
+    <tr><td align="center" style="padding:26px 20px;">
+      <p style="margin:0 0 8px 0;font-family:{SERIF};font-size:18px;color:{FORET};">Jungle Nocturne</p>
+      <p style="margin:0;font-size:34px;line-height:1;letter-spacing:6px;color:#BD6E4F;">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      <p style="margin:10px 0 0 0;font-family:{SANS};font-size:12px;color:{TAUPE};">Touchez une étoile pour noter</p>
+    </td></tr>
+  </table>
+</td></tr>'''
+    avis = email(
+        title="Alors, votre panoramique MURELLE vous plaît ?",
+        preheader="Votre avis, même en une phrase, aide les prochains clients à choisir.",
+        img=IMG["01"], img_alt="Salon lumineux en tons crème, table basse en travertin, branches d'olivier dans un vase en céramique",
+        eyebrow="VOTRE AVIS",
+        heading="Alors, votre panoramique vous plaît ?",
+        body=[GREETING,
+              "Cela fait quelques jours que vous avez reçu votre papier peint panoramique. Alors, qu'en pensez-vous ?",
+              "Votre avis, même en une phrase, aide les prochains clients à choisir. Si votre mur est posé, ajoutez une photo : c'est elle qui parle le mieux."],
+        extra_rows=stars,
+        cta=("DONNER MON AVIS", "#"),
+        after_cta=note("Un souci avec votre commande ? Répondez à cet e-mail avant de laisser votre avis : nous trouvons une solution avec vous."),
+        reassure=REASSURANCE_ORDER, marketing=False)
+    (ROOT / "preview" / "11-avis-judge-me-indicatif.html").write_text(preview(avis), encoding="utf-8")
     (ROOT / "objets.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
