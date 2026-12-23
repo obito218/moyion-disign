@@ -135,3 +135,13 @@ Les images sont hébergées sur le CDN Shopify (Contenu > Fichiers), en JPEG de 
 - « Commande expédiée » (papier peint) reste en brouillon : l'e-mail d'expédition Shopify doit rester actif (les e-mails échantillon y renvoient pour le suivi), donc l'activer ferait deux e-mails d'expédition pour le papier peint. Phrase EcomLife sur le suivi ajoutée au modèle 06.
 - Méthode EcomLife (7 e-mails post-achat) appliquée au papier peint : seuls les e-mails 1 (confirmée) et 3 (expédiée) existent. Restent à écrire si voulu : préparation à J+1, colis livré, demande d'avis.
 - Inventaire du 23 décembre (dépôt toutes branches + tests reçus dans la boîte de la boutique les 3 et 8 décembre) : 10 e-mails écrits, soit panier 3, bienvenue 1, commande 2, échantillon 4. Aucune séquence de 7 e-mails trouvée. Le chiffre 7 est celui de la méthode EcomLife (skill `ecomlife-emails-post-achat`). L'état réel de Klaviyo reste à relire (étape 1 du prompt, version 3).
+
+## 12. Emailing restructuré (23 décembre 2026, soir)
+
+- Choix de l'utilisateur : séquence post-achat de 7 e-mails pour le papier peint, méthode EcomLife exacte ; suivi fourni pour chaque colis ; départ 1 à 2 jours après la commande ; avis par Judge.me.
+- Structure complète (15 e-mails, 4 séries) : `murelle/emails/STRUCTURE-EMAILING.md`.
+- 4 nouveaux modèles : `07-commande-preparation`, `08-colis-en-route`, `09-colis-bientot-la`, `10-colis-arrive`. Modèles 05 et 06 renommés dans leurs objets (« bien reçue », « expédiée »). Maquettes : `preview/captures/maquette-sequence-papier-peint-1-3.jpg` et `-4-6.jpg`.
+- E-mail 7 (avis) : texte dans `murelle/emails/judge-me-demande-avis.md`, réglé par `PROMPT-claude-chrome-judge-me-2026-12-23.md`.
+- Le prompt Klaviyo est en version 4 (2 flows papier peint : « 1. Commande » avec les e-mails 1 et 2, « 2. Expédition » avec les e-mails 3 à 6).
+- Rien n'est modifié dans Klaviyo ni dans Judge.me tant que les prompts ne sont pas lancés.
+
