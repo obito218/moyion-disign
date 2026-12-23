@@ -265,7 +265,7 @@ EMAILS = {
         heading="Votre commande est en route",
         body=[GREETING,
               "Votre papier peint panoramique a été expédié.",
-              "{% if event.extra.fulfillments.0.tracking_number %}Transporteur : {{ event.extra.fulfillments.0.tracking_company|default:'—' }}<br>Numéro de suivi : <strong>{{ event.extra.fulfillments.0.tracking_number }}</strong>{% else %}Le numéro de suivi n'est pas encore disponible : nous vous l'enverrons dès que le transporteur l'aura communiqué.{% endif %}"],
+              "{% if event.extra.fulfillments.0.tracking_number %}Transporteur : {{ event.extra.fulfillments.0.tracking_company|default:'—' }}<br>Numéro de suivi : <strong>{{ event.extra.fulfillments.0.tracking_number }}</strong><br><br>Votre suivi ne s'affiche pas encore ? Pas d'inquiétude : les premières mises à jour du transporteur peuvent mettre 2 à 3 jours à apparaître. Votre colis est bien en route et nous gardons un œil dessus pour vous.{% else %}Le numéro de suivi n'est pas encore disponible : nous vous l'enverrons dès que le transporteur l'aura communiqué.{% endif %}"],
         cta=None,
         after_cta=(
             "{% if event.extra.fulfillments.0.tracking_url %}"
