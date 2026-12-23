@@ -85,6 +85,18 @@ REASSURANCE_SHOP = [
     ("Prix clair au m²", "Le total s'affiche sur la fiche, avant l'ajout au panier."),
     ("Paiement sécurisé", "Le paiement se fait sur la page sécurisée de Shopify."),
 ]
+def note(html, top=20):
+    return f'<p style="margin:{top}px 0 0 0;font-family:{SANS};font-size:13px;line-height:1.6;color:{TAUPE};">{html}</p>'
+
+
+TRACK_BUTTON = (
+    "{% if event.extra.fulfillments.0.tracking_url %}"
+    + button("SUIVRE MON COLIS", "{{ event.extra.fulfillments.0.tracking_url }}")
+    + "{% endif %}"
+)
+MAIL = f'<a href="mailto:contact@murelle.fr" style="color:{FORET};">contact@murelle.fr</a>'
+GUIDE = f'<a href="{SITE}/pages/guide-de-pose" style="color:{FORET};">guide de pose</a>'
+
 REASSURANCE_ORDER = [
     ("Fabriqué pour vous", "Votre panoramique est imprimé à vos dimensions."),
     ("Une question ?", 'Écrivez-nous à <a href="mailto:contact@murelle.fr" style="color:{F};">contact@murelle.fr</a>.'.replace("{F}", FORET)),
@@ -241,12 +253,12 @@ EMAILS = {
         nav=True,
     ),
     "05-commande-confirmee": dict(
-        subject="Votre commande MURELLE est confirmée.",
-        title="Votre commande MURELLE est confirmée",
+        subject="Votre commande MURELLE est bien reçue",
+        title="Votre commande MURELLE est bien reçue",
         preheader="Merci. Envoyez-nous une photo de votre mur pour recevoir votre plan de pose offert.",
         img=IMG["05"], img_alt="Colis en carton kraft noué d'un ruban crème sur un plan en travertin",
         eyebrow="COMMANDE {{ event.extra.name|default:'' }}",
-        heading="Merci, votre commande est confirmée",
+        heading="Merci, votre commande est bien reçue",
         body=[GREETING,
               "Nous avons bien reçu votre commande. Votre papier peint panoramique va être imprimé à la commande, aux dimensions que vous avez indiquées.",
               "La livraison est offerte et prend 3 à 5 jours ouvrés. Vous recevrez un e-mail avec le suivi dès que votre colis sera expédié."],
@@ -257,12 +269,12 @@ EMAILS = {
         marketing=False,
     ),
     "06-commande-expediee": dict(
-        subject="Votre commande MURELLE est en route !",
-        title="Votre commande MURELLE est en route",
+        subject="Votre commande MURELLE est expédiée",
+        title="Votre commande MURELLE est expédiée",
         preheader="Votre colis a été expédié. Suivez sa livraison.",
         img=IMG["06"], img_alt="Chambre en lin crème et vert olive baignée de lumière naturelle",
-        eyebrow="EXPÉDITION",
-        heading="Votre commande est en route",
+        eyebrow="EXPÉDITION · COMMANDE {{ event.extra.name|default:'' }}",
+        heading="Votre commande est expédiée",
         body=[GREETING,
               "Votre papier peint panoramique a été expédié.",
               "{% if event.extra.fulfillments.0.tracking_number %}Transporteur : {{ event.extra.fulfillments.0.tracking_company|default:'—' }}<br>Numéro de suivi : <strong>{{ event.extra.fulfillments.0.tracking_number }}</strong><br><br>Votre suivi ne s'affiche pas encore ? Pas d'inquiétude : les premières mises à jour du transporteur peuvent mettre 2 à 3 jours à apparaître. Votre colis est bien en route et nous gardons un œil dessus pour vous.{% else %}Le numéro de suivi n'est pas encore disponible : nous vous l'enverrons dès que le transporteur l'aura communiqué.{% endif %}"],
@@ -273,6 +285,70 @@ EMAILS = {
             + "{% endif %}"
             + f'<p style="margin:20px 0 0 0;font-family:{SANS};font-size:13px;line-height:1.6;color:{TAUPE};">Avant la pose, gardez sous la main votre plan de pose et notre <a href="{SITE}/pages/guide-de-pose" style="color:{FORET};">guide de pose</a>. Une question ? <a href="mailto:contact@murelle.fr" style="color:{FORET};">contact@murelle.fr</a></p>'
         ),
+        reassure=REASSURANCE_ORDER,
+        marketing=False,
+    ),
+    "07-commande-preparation": dict(
+        subject="Votre commande MURELLE est en préparation",
+        title="Votre commande MURELLE est en préparation",
+        preheader="Votre panoramique est en cours d'impression, à vos dimensions.",
+        img=IMG["04"], img_alt="Bougie vert olive sur une table en travertin, ombres de feuillage sur un mur crème",
+        eyebrow="EN PRÉPARATION · COMMANDE {{ event.extra.name|default:''}}",
+        heading="Votre panoramique est en préparation",
+        body=[GREETING,
+              "Votre commande est en cours de préparation : votre papier peint panoramique est imprimé aux dimensions que vous avez indiquées.",
+              "<strong>Prochaine étape : l'expédition.</strong> Vous recevrez votre lien de suivi par e-mail à ce moment-là. La livraison est offerte et prend 3 à 5 jours ouvrés.",
+              "Pas encore envoyé la photo de votre mur ? Il est encore temps : nous préparons votre plan de pose personnalisé dès sa réception."],
+        extra_rows=ORDER_BLOCK,
+        cta=("ENVOYER MA PHOTO SUR WHATSAPP", WHATSAPP_PLAN),
+        after_cta=note("Vous pouvez aussi répondre à cet e-mail en joignant la photo. Sans photo, le plan est établi à partir des dimensions de votre commande."),
+        reassure=REASSURANCE_ORDER,
+        marketing=False,
+    ),
+    "08-colis-en-route": dict(
+        subject="Votre colis MURELLE est en route",
+        title="Votre colis MURELLE est en route",
+        preheader="Petit point sur votre commande : votre colis poursuit son trajet.",
+        img=IMG["02"], img_alt="Salon aux tons crème, canapé bouclette et table basse en travertin",
+        eyebrow="EN ROUTE · COMMANDE {{ event.extra.name|default:''}}",
+        heading="Votre colis est en route",
+        body=[GREETING,
+              "Petit point sur votre commande : votre colis poursuit son trajet vers chez vous.",
+              "En attendant, vous pouvez préparer votre mur : il doit être propre, sec et lisse. Notre " + GUIDE + " détaille chaque étape."],
+        cta=None,
+        after_cta=TRACK_BUTTON + note("La moindre question ? Répondez simplement à cet e-mail, ou écrivez-nous à " + MAIL + "."),
+        reassure=REASSURANCE_ORDER,
+        marketing=False,
+    ),
+    "09-colis-bientot-la": dict(
+        subject="Votre colis MURELLE arrive bientôt",
+        title="Votre colis MURELLE arrive bientôt",
+        preheader="Nous suivons sa livraison de près.",
+        img=IMG["01"], img_alt="Salon lumineux en tons crème, table basse en travertin, branches d'olivier dans un vase en céramique",
+        eyebrow="BIENTÔT CHEZ VOUS · COMMANDE {{ event.extra.name|default:''}}",
+        heading="Votre colis arrive bientôt",
+        body=[GREETING,
+              "Votre colis approche. Nous suivons sa livraison de près pour qu'il arrive dans les meilleures conditions.",
+              "<strong>À la réception :</strong> déballez, comptez vos lés et contrôlez le motif. Un défaut ? Envoyez-nous une photo avant de poser.",
+              "Une question, un doute ? Répondez directement à cet e-mail : une vraie personne vous répond."],
+        cta=None,
+        after_cta=TRACK_BUTTON + note("Votre colis est déjà arrivé ? Parfait : vous pouvez passer à la pose avec votre plan et notre " + GUIDE + "."),
+        reassure=REASSURANCE_ORDER,
+        marketing=False,
+    ),
+    "10-colis-arrive": dict(
+        subject="Votre colis MURELLE est-il bien arrivé ?",
+        title="Votre colis MURELLE est-il bien arrivé ?",
+        preheader="Merci pour votre confiance. Tout ce qu'il faut pour la pose est ici.",
+        img=IMG["06"], img_alt="Chambre en lin crème et vert olive baignée de lumière naturelle",
+        eyebrow="LIVRAISON · COMMANDE {{ event.extra.name|default:''}}",
+        heading="Votre panoramique est-il bien arrivé ?",
+        body=[GREETING,
+              "D'après nos délais, votre colis doit maintenant être chez vous. Merci encore pour votre confiance.",
+              "<strong>Pas encore reçu ?</strong> Répondez à cet e-mail : nous vérifions son trajet avec vous.",
+              "<strong>Prêt à poser ?</strong> Gardez votre plan de pose sous la main et suivez notre guide, étape par étape."],
+        cta=("VOIR LE GUIDE DE POSE", f"{SITE}/pages/guide-de-pose"),
+        after_cta=note("Besoin d'aide pendant la pose ? Écrivez-nous sur <a href=\"https://wa.me/33757834124\" style=\"color:" + FORET + ";\">WhatsApp</a> avec une photo, ou à " + MAIL + "."),
         reassure=REASSURANCE_ORDER,
         marketing=False,
     ),
@@ -304,6 +380,7 @@ def preview(html):
         "{% unsubscribe 'Se désinscrire' %}": '<a href="#" style="color:#DCCFBA;">Se désinscrire</a>',
         "{% unsubscribe 'Se désinscrire des e-mails MURELLE' %}": '<a href="#" style="color:#DCCFBA;">Se désinscrire des e-mails MURELLE</a>',
         "{{ event.extra.name|default:'' }}": "#1001",
+        "{{ event.extra.name|default:''}}": "#1001",
         "{% if event.extra.fulfillments.0.tracking_number %}": "",
         "{{ event.extra.fulfillments.0.tracking_company|default:'—' }}": "Colissimo (exemple)",
         "{{ event.extra.fulfillments.0.tracking_number }}": "EXEMPLE-0000",

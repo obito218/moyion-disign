@@ -6,7 +6,7 @@
 <meta name="x-apple-disable-message-reformatting">
 <meta name="color-scheme" content="light">
 <meta name="supported-color-schemes" content="light">
-<title>Votre commande MURELLE est en route</title>
+<title>Votre commande MURELLE est expédiée</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
 <style>
   body { margin:0; padding:0; background:#F4EFE5; }
@@ -31,8 +31,8 @@
   
   <tr><td><img src="https://cdn.shopify.com/s/files/1/0997/5863/7396/files/murelle-email-06-livraison-suivi.jpg?v=1796331994" width="600" alt="Chambre en lin crème et vert olive baignée de lumière naturelle" style="display:block;width:100%;max-width:600px;height:auto;"></td></tr>
   <tr><td class="px" style="padding:40px 40px 8px 40px;">
-    <p style="margin:0 0 14px 0;font-family:Montserrat, 'Helvetica Neue', Arial, sans-serif;font-size:11px;letter-spacing:0.08em;color:#6B6357;">EXPÉDITION</p>
-    <h1 class="h1" style="margin:0 0 22px 0;font-family:'Playfair Display', Georgia, 'Times New Roman', serif;font-weight:400;font-size:32px;line-height:1.12;letter-spacing:-0.02em;color:#343C32;">Votre commande est en route</h1>
+    <p style="margin:0 0 14px 0;font-family:Montserrat, 'Helvetica Neue', Arial, sans-serif;font-size:11px;letter-spacing:0.08em;color:#6B6357;">EXPÉDITION · COMMANDE {{ event.extra.name|default:'' }}</p>
+    <h1 class="h1" style="margin:0 0 22px 0;font-family:'Playfair Display', Georgia, 'Times New Roman', serif;font-weight:400;font-size:32px;line-height:1.12;letter-spacing:-0.02em;color:#343C32;">Votre commande est expédiée</h1>
     <p style="margin:0 0 16px 0;font-family:Montserrat, 'Helvetica Neue', Arial, sans-serif;font-size:15px;line-height:1.65;color:#343C32;">{% if person.first_name %}Bonjour {{ person.first_name }},{% else %}Bonjour,{% endif %}</p><p style="margin:0 0 16px 0;font-family:Montserrat, 'Helvetica Neue', Arial, sans-serif;font-size:15px;line-height:1.65;color:#343C32;">Votre papier peint panoramique a été expédié.</p><p style="margin:0 0 16px 0;font-family:Montserrat, 'Helvetica Neue', Arial, sans-serif;font-size:15px;line-height:1.65;color:#343C32;">{% if event.extra.fulfillments.0.tracking_number %}Transporteur : {{ event.extra.fulfillments.0.tracking_company|default:'—' }}<br>Numéro de suivi : <strong>{{ event.extra.fulfillments.0.tracking_number }}</strong><br><br>Votre suivi ne s'affiche pas encore ? Pas d'inquiétude : les premières mises à jour du transporteur peuvent mettre 2 à 3 jours à apparaître. Votre colis est bien en route et nous gardons un œil dessus pour vous.{% else %}Le numéro de suivi n'est pas encore disponible : nous vous l'enverrons dès que le transporteur l'aura communiqué.{% endif %}</p>
   </td></tr>
   
