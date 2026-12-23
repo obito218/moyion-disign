@@ -20,7 +20,7 @@ Limites : ce sont des vidéos YouTube, pas les publicités Meta en cours. Le son
 | MuralConcept | Des créations exclusives de papiers peints sur mesure | 20 s | 32 044 | Une pièce par plan, caméra fixe, une phrase en lettres à empattements : « L'évasion commence chez vous », « Créé sur mesure, fabriqué à Annecy rien que pour vous ». |
 | Bien Fait | What if we re-decorated Paris ? (format vertical) | 23 s | 5 012 | La fondatrice dans Paris, un panier plein de rouleaux. |
 | Bien Fait | The New Stripes (format vertical) | 21 s | 2 721 | Gros titre typographique, une chambre, une personne qui touche le mur. |
-| Katie's Wallpaper Installation | Amazing Wallpaper Installation | 28 s | 929 (le titre annonce 5,5 millions sur Instagram, non vérifié) | Un seul plan : une poseuse marouffle un lé, raccord parfait. |
+| Katie's Wallpaper Installation | Amazing Wallpaper Installation | 28 s | 929 (le titre annonce 5,5 millions sur Instagram, non vérifié) | Un seul plan : une poseuse maroufle un lé, raccord parfait. |
 | MuralConcept | Transformez votre chambre… | 9 s | 436 | Même chambre, caméra fixe, le mur change de motif 6 fois. Bandeau « Édition limitée, commandez dès maintenant ». |
 
 ## Les 5 constantes
