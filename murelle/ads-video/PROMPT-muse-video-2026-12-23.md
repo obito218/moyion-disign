@@ -2,54 +2,54 @@
 
 Principe : Muse anime une **vraie photo de salon** (motif réel déjà sur le mur). Il ne dessine pas le papier peint. Une génération par clip, avec la photo indiquée en image de départ. Photos : `ads-video/images-depart/`.
 
-Les prompts sont en anglais : les générateurs vidéo suivent mieux les consignes dans cette langue.
+Les prompts sont en français, à la demande. Si Muse suit mal une consigne (mur qui bouge, oiseau animé), la version anglaise est dans l'historique du dépôt (commit e7ed8a1).
 
 ## Clip 1 — photo `clip-1-lecho-des-forets.jpg`
 
 ```
-Image-to-video. Use the attached photo as the exact first frame. Duration 6 seconds, same aspect ratio as the photo, photorealistic, 24 fps, one continuous shot with no cut.
+Image vers vidéo. Utilise la photo jointe comme première image exacte. Durée 6 secondes, même format que la photo, rendu photoréaliste, 24 images par seconde, un seul plan continu, sans coupe.
 
-Camera: very slow, steady push-in toward the sofa, about 5% closer by the end. Tripod-smooth. No shake, no rotation, no tilt.
+Caméra : avancée très lente et régulière vers le canapé, environ 5 % plus près à la fin. Stable comme sur un trépied. Aucun tremblement, aucune rotation, aucune inclinaison.
 
-Motion in the scene: only the light and the air. The soft patches of sunlight on the rug and the sofa drift slightly. The sheer curtain on the left sways gently. The leaves outside the window move a little.
+Mouvement dans la scène : seulement la lumière et l'air. Les taches de soleil sur le tapis et le canapé se déplacent légèrement. Le voilage à gauche ondule doucement. Les feuilles derrière la fenêtre bougent un peu.
 
-Hard rule: the forest on the back wall is a printed wallpaper, a flat still image glued to the wall. It must stay exactly identical to the photo in every frame: same trees, same colours, same position, same sharpness. Nothing on the wall moves, grows, fades or morphs. Do not add or remove any tree, branch, bird or object. The furniture, the lamp and the vase stay exactly in place.
+Règle absolue : la forêt sur le mur du fond est un papier peint imprimé, une image fixe et plate collée au mur. Elle reste strictement identique à la photo sur toutes les images : mêmes arbres, mêmes couleurs, même position, même netteté. Rien ne bouge, ne pousse, ne s'efface ni ne se transforme sur le mur. N'ajoute et ne retire aucun arbre, aucune branche, aucun oiseau, aucun objet. Les meubles, le lampadaire et le vase restent exactement à leur place.
 
-No people, no animals, no text, no logo, no subtitles, no watermark.
+Aucune personne, aucun animal, aucun texte, aucun logo, aucun sous-titre, aucun filigrane.
 
-Sound: quiet room tone and soft birdsong from outside. No music, no voice.
+Son : ambiance calme d'une pièce et léger chant d'oiseaux venant de l'extérieur. Pas de musique, pas de voix.
 ```
 
 ## Clip 2 — photo `clip-2-jardin-des-brumes.jpg`
 
 ```
-Image-to-video. Use the attached photo as the exact first frame. Duration 6 seconds, same aspect ratio as the photo, photorealistic, 24 fps, one continuous shot with no cut.
+Image vers vidéo. Utilise la photo jointe comme première image exacte. Durée 6 secondes, même format que la photo, rendu photoréaliste, 24 images par seconde, un seul plan continu, sans coupe.
 
-Camera: very slow, steady slide to the right, about 20 centimetres in total, staying parallel to the back wall. Tripod-smooth. No shake, no rotation, no zoom.
+Caméra : glissement très lent et régulier vers la droite, environ 20 centimètres au total, en restant parallèle au mur du fond. Stable comme sur un trépied. Aucun tremblement, aucune rotation, aucun zoom.
 
-Motion in the scene: only the light and the air. The sunlight on the sofa and the rug shifts slightly. The sheer curtain on the left sways gently. The small branches in the glass vase barely tremble.
+Mouvement dans la scène : seulement la lumière et l'air. La lumière du soleil sur le canapé et le tapis se déplace légèrement. Le voilage à gauche ondule doucement. Les petites branches dans le vase en verre frémissent à peine.
 
-Hard rule: the tropical garden on the back wall is a printed wallpaper, a flat still image glued to the wall. It must stay exactly identical to the photo in every frame: same palm trees, same flowers, same colours, same position. The two birds are part of the print: they are painted, they never move, never fly, never blink. Nothing on the wall moves, grows, fades or morphs. Do not add or remove any plant, bird or object. The sofa, the table and the bookshelf stay exactly in place.
+Règle absolue : le jardin tropical sur le mur du fond est un papier peint imprimé, une image fixe et plate collée au mur. Il reste strictement identique à la photo sur toutes les images : mêmes palmiers, mêmes fleurs, mêmes couleurs, même position. Les deux oiseaux font partie de l'impression : ils sont peints, ils ne bougent jamais, ne volent jamais, ne clignent jamais des yeux. Rien ne bouge, ne pousse, ne s'efface ni ne se transforme sur le mur. N'ajoute et ne retire aucune plante, aucun oiseau, aucun objet. Le canapé, la table et la bibliothèque restent exactement à leur place.
 
-No people, no animals, no text, no logo, no subtitles, no watermark.
+Aucune personne, aucun animal, aucun texte, aucun logo, aucun sous-titre, aucun filigrane.
 
-Sound: quiet room tone and soft birdsong from outside. No music, no voice.
+Son : ambiance calme d'une pièce et léger chant d'oiseaux venant de l'extérieur. Pas de musique, pas de voix.
 ```
 
 ## Clip 3 — photo `clip-3-jungle-nocturne.jpg`
 
 ```
-Image-to-video. Use the attached photo as the exact first frame. Duration 6 seconds, same aspect ratio as the photo, photorealistic, 24 fps, one continuous shot with no cut.
+Image vers vidéo. Utilise la photo jointe comme première image exacte. Durée 6 secondes, même format que la photo, rendu photoréaliste, 24 images par seconde, un seul plan continu, sans coupe.
 
-Camera: very slow, steady pull-back, about 5% wider by the end, revealing a little more of the room. Tripod-smooth. No shake, no rotation, no tilt.
+Caméra : recul très lent et régulier, environ 5 % plus large à la fin, pour dévoiler un peu plus la pièce. Stable comme sur un trépied. Aucun tremblement, aucune rotation, aucune inclinaison.
 
-Motion in the scene: only the light and the air. The blurred plant leaves in the left foreground sway slightly. The warm glow of the floor lamp stays steady. The sunlight on the rug shifts slightly.
+Mouvement dans la scène : seulement la lumière et l'air. Les feuilles floues de la plante au premier plan à gauche se balancent légèrement. La lueur chaude du lampadaire reste constante. La lumière du soleil sur le tapis se déplace légèrement.
 
-Hard rule: the dark green jungle on the back wall is a printed wallpaper, a flat still image glued to the wall. It must stay exactly identical to the photo in every frame: same leaves, same flowers, same colours, same position. Nothing on the wall moves, grows, fades or morphs. Do not add or remove any leaf, flower, insect or object. The sofa, the armchair and the table stay exactly in place.
+Règle absolue : la jungle vert sombre sur le mur du fond est un papier peint imprimé, une image fixe et plate collée au mur. Elle reste strictement identique à la photo sur toutes les images : mêmes feuilles, mêmes fleurs, mêmes couleurs, même position. Rien ne bouge, ne pousse, ne s'efface ni ne se transforme sur le mur. N'ajoute et ne retire aucune feuille, aucune fleur, aucun insecte, aucun objet. Le canapé, le fauteuil et la table restent exactement à leur place.
 
-No people, no animals, no text, no logo, no subtitles, no watermark.
+Aucune personne, aucun animal, aucun texte, aucun logo, aucun sous-titre, aucun filigrane.
 
-Sound: quiet room tone, very soft evening ambience. No music, no voice.
+Son : ambiance calme d'une pièce, très légère atmosphère de fin de journée. Pas de musique, pas de voix.
 ```
 
 ## Contrôle de chaque clip avant de le garder
