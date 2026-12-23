@@ -1,0 +1,57 @@
+{%- doc -%}
+  Bandeau vert forêt « Plan de pose personnalisé offert », sous les boutons d'achat :
+  surtitre, titre, trois étapes numérotées et lien vers le guide de pose.
+  Une étape vide n'est pas affichée. Le texte d'accompagnement est facultatif.
+{%- enddoc -%}
+{%- assign bs = block.settings -%}
+<div class="m-pp" {{ block.shopify_attributes }}>
+  {%- if bs.eyebrow != blank -%}<p class="m-pp__eyebrow">{{ bs.eyebrow | escape }}</p>{%- endif -%}
+  <h2 class="m-pp__title">{{ bs.title | escape }}</h2>
+  {%- if bs.text != blank -%}<p class="m-pp__text">{{ bs.text | escape }}</p>{%- endif -%}
+  {%- if bs.step_1 != blank or bs.step_2 != blank or bs.step_3 != blank -%}
+    <ol class="m-pp__steps">
+      {%- assign n = 0 -%}
+      {%- for i in (1..3) -%}
+        {%- assign key = 'step_' | append: i -%}
+        {%- if bs[key] == blank -%}{%- continue -%}{%- endif -%}
+        {%- assign n = n | plus: 1 -%}
+        <li class="m-pp__step"><span class="m-pp__num" aria-hidden="true">{{ n }}</span><span>{{ bs[key] | escape }}</span></li>
+      {%- endfor -%}
+    </ol>
+  {%- endif -%}
+  {%- if bs.link_label != blank and bs.link_url != blank -%}<a class="m-pp__link" href="{{ bs.link_url }}">{{ bs.link_label | escape }} <span aria-hidden="true">→</span></a>{%- endif -%}
+</div>
+
+{% stylesheet %}
+  .m-pp { width: 100%; margin: 4px 0; padding: 26px 20px 28px; background: #343C32; color: #F4EFE5; border-radius: 16px; text-align: center; }
+  .m-pp p { margin: 0; }
+  .m-pp .m-pp__eyebrow { font: 500 11px/1.4 var(--font-body--family); letter-spacing: .16em; text-transform: uppercase; color: #E3A487; }
+  .m-pp .m-pp__title { margin: 6px 0 0; font-family: var(--font-heading--family); font-size: 24px; line-height: 1.2; font-weight: 400; color: #F4EFE5; }
+  .m-pp .m-pp__text { margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: #E6E0D3; }
+  .m-pp__steps { display: flex; gap: 8px; list-style: none; margin: 16px 0 0; padding: 0; }
+  .m-pp__step { flex: 1 1 0; min-width: 0; display: grid; justify-items: center; align-content: start; gap: 6px; font-size: 12px; line-height: 1.35; color: #E6E0D3; }
+  .m-pp__num { display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid #E3A487; border-radius: 50%; color: #E3A487; font-family: var(--font-heading--family); font-size: 17px; line-height: 1; }
+  .m-pp__link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; color: #E3A487; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
+  .m-pp__link:hover { color: #F4EFE5; }
+  .m-pp__link:focus-visible { outline: 2px solid #E3A487; outline-offset: 2px; }
+  @media screen and (max-width: 749px) {
+    .m-pp { width: auto; margin-inline: -16px; border-radius: 0; align-self: stretch; }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Plan de pose offert",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Surtitre", "default": "Offert avec votre commande" },
+    { "type": "text", "id": "title", "label": "Titre", "default": "Votre plan de pose personnalisé" },
+    { "type": "textarea", "id": "text", "label": "Texte d'accompagnement (facultatif)" },
+    { "type": "text", "id": "step_1", "label": "Étape 1", "default": "Vous commandez" },
+    { "type": "text", "id": "step_2", "label": "Étape 2", "default": "Vous envoyez une photo de votre mur" },
+    { "type": "text", "id": "step_3", "label": "Étape 3", "default": "Plan lé par lé sous 24 h" },
+    { "type": "text", "id": "link_label", "label": "Texte du lien", "default": "Voir le guide de pose" },
+    { "type": "url", "id": "link_url", "label": "Lien" }
+  ],
+  "presets": [{ "name": "Plan de pose offert" }]
+}
+{% endschema %}

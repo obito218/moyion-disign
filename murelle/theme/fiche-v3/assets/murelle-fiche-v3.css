@@ -1,0 +1,72 @@
+/* MURELLE : fiche produit v3 (23 déc. 2026). Calculateur compact « Votre mur », bandeau de garanties,
+   bouton d'achat terre cuite avec le total, aide avec sceau. Le bandeau « Plan de pose » a ses styles dans son bloc. */
+.m-config.m-config--v3 { gap: 8px !important; padding: 12px 14px 14px !important; border-radius: 16px !important; }
+.m-config--v3 .m-cfg__title { margin: 0; font: 600 13px/1.3 var(--font-body--family); letter-spacing: 0; text-transform: none; color: #263021; }
+.m-config--v3 .m-config__fields { gap: 6px !important; align-items: center; }
+.m-config--v3 .m-config__field { gap: 0; }
+.m-config--v3 .m-config__times { padding-top: 0; font-size: 16px; line-height: 1; }
+.m-config--v3 .m-config__input input { height: 48px !important; min-height: 48px !important; padding: 0 40px 0 12px !important; border: 1.5px solid #4E6342 !important; }
+.m-config--v3 .m-config__input input:focus { border-width: 2px !important; }
+.m-config--v3 .m-config__input input:user-invalid { border-color: #9A4A2E !important; }
+.m-config--v3 .m-config__input input::placeholder { color: #6B7266; font-size: 15px; opacity: 1; }
+.m-config--v3 .m-config__unit { right: 12px; font-size: 14px; color: #5E6759; }
+.m-cfg__gammes { display: flex; gap: 6px; }
+.m-cfg__gamme { flex: 1 1 0; min-width: 0; display: grid; align-content: center; gap: 1px; min-height: 48px; margin: 0; padding: 6px 9px; text-align: left; border: 1.5px solid #D2D9C8; border-radius: 10px; background: #FAF7F1; color: #343C32; font: 400 12.5px/1.3 var(--font-body--family); cursor: pointer; -webkit-appearance: none; appearance: none; transition: border-color .2s, background-color .2s, opacity .2s; }
+.m-cfg__gamme b { font-size: 13.5px; font-weight: 700; color: #263021; }
+.m-cfg__gamme-sub { font-size: 11.5px; color: #5E6759; }
+.m-cfg__gamme:hover { border-color: #8FA37F; }
+.m-cfg__gamme[aria-pressed="true"] { border-color: #4E6342; background: #E3E9DA; box-shadow: inset 0 0 0 .5px #4E6342; }
+.m-cfg__gamme:focus-visible { outline: 2px solid #4E6342; outline-offset: 2px; }
+.m-cfg__gamme.is-pending { opacity: .6; }
+.m-cfg__res { display: grid; align-content: center; gap: 2px; min-height: 34px; }
+.m-cfg__res p { margin: 0; }
+.m-cfg__res-off { font-size: 13px; line-height: 1.4; color: #4E5A49; }
+.m-cfg__res-off b { font-weight: 600; color: #263021; }
+.m-cfg__res-on { display: none; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+.m-config.is-valid .m-cfg__res-on { display: flex; }
+.m-config.is-valid .m-cfg__res-off { display: none; }
+.m-cfg__big { font: 700 24px/1.15 var(--font-body--family); color: #2F4A2C; white-space: nowrap; }
+.m-cfg__sub { font-size: 12px; line-height: 1.4; color: #4E5A49; }
+.m-cfg__round { font-size: 11.5px; line-height: 1.4; color: #4E5A49; }
+.m-cfg__range { font-size: 12px; line-height: 1.4; color: #9A4A2E; }
+.m-config--v3 .m-config__verify { font-size: 12.5px !important; }
+.m-config--v3 .m-config__help-toggle { min-height: 32px !important; }
+.m-cfg__visu { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 12px; border: 1.5px solid #4E6342; border-radius: 22px; background: #FAF7F1; color: #2F4A2C; font: 600 13px/1.25 var(--font-body--family); text-align: center; text-decoration: none; }
+.m-cfg__visu svg { flex: none; }
+.m-cfg__visu:hover { background: #F4EFE5; }
+.m-cfg__visu:focus-visible { outline: 2px solid #4E6342; outline-offset: 2px; }
+/* Le choix de gamme se fait dans le calculateur : le sélecteur du thème reste dans la page (il porte la variante), masqué. */
+.product-details:has(.m-config--v3 .m-cfg__gammes) variant-picker:has(.m-gammes) { display: none !important; }
+/* Bandeau de garanties */
+.m-badges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; margin: 0; padding: 10px 6px; list-style: none; background: #A0B292; border-radius: 14px; color: #24301F; }
+.m-badges__item { display: grid; justify-items: center; align-content: start; gap: 1px; padding: 0 4px; text-align: center; border-right: 1px solid rgb(52 60 50 / .25); font: 400 11px/1.25 var(--font-body--family); }
+.m-badges__item:last-child { border-right: 0; }
+.m-badges__title { margin-top: 3px; font: 400 13.5px/1.2 var(--font-heading--family); }
+/* Bouton d'achat de la fiche : terre cuite, arrondi, total dans le libellé (texte en 19 px gras pour rester lisible sur ce fond) */
+.product-details .product-form-buttons .add-to-cart-button { min-height: 56px; border-radius: 28px !important; background: #BD6E4F !important; border-color: #BD6E4F !important; color: #FFF8F0 !important; font: 700 19px/1.2 var(--font-body--family) !important; letter-spacing: .01em !important; text-transform: none !important; }
+.product-details .product-form-buttons .add-to-cart-button:hover { background: #A9603F !important; border-color: #A9603F !important; }
+.product-details .product-form-buttons .add-to-cart-button:focus-visible { outline: 2px solid #343C32; outline-offset: 3px; }
+.product-details .product-form-buttons .add-to-cart-button .add-to-cart-icon { display: none !important; }
+.m-atc__price { white-space: nowrap; }
+/* Barre fixe : une fois le prix calculé, le total est dans le bouton */
+.sticky-add-to-cart__bar.m-sticky--ready .m-sticky__sub { font-size: 12px; }
+@media (max-width: 400px) { .sticky-add-to-cart__bar.m-sticky--ready .sticky-add-to-cart__button { padding: 0 10px !important; letter-spacing: .04em !important; } }
+/* Aide avant commande, avec le sceau MURELLE */
+.m-aide { display: grid; gap: 12px; width: 100%; color: #343C32; }
+.m-aide__row { display: flex; align-items: center; gap: 14px; }
+.m-aide__seal { position: relative; flex: none; width: 112px; height: 112px; }
+.m-aide__seal svg { display: block; width: 100%; height: 100%; }
+.m-aide__seal-text { font: 500 8.4px var(--font-body--family); letter-spacing: .2em; }
+.m-aide__emblem { position: absolute; inset: 0; margin: auto; width: 42px; height: 42px; background: url("data:image/webp;base64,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") center / contain no-repeat; }
+.m-aide__title { margin: 0 0 4px; font: 400 20px/1.2 var(--font-heading--family); color: #343C32; }
+.m-aide__text { margin: 0; font-size: 13px; line-height: 1.45; color: #4A5246; }
+.m-aide__btns { display: flex; gap: 8px; }
+.m-aide__btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 12px; border: 1.5px solid #343C32; border-radius: 24px; background: transparent; color: #343C32; font: 500 14px/1.2 var(--font-body--family); text-align: center; text-decoration: none; }
+.m-aide__btn--wa { background: #A0B292; border-color: #A0B292; color: #24301F; font-weight: 600; }
+.m-aide__btn:hover { background: #343C32; border-color: #343C32; color: #F4EFE5; }
+.m-aide__btn:focus-visible { outline: 2px solid #4E6342; outline-offset: 2px; }
+/* Mobile : photo en 5:3 et haut de fiche resserré pour que les dimensions tiennent sur le premier écran */
+@media screen and (max-width: 749px) {
+  .media-gallery--murelle { --gallery-aspect-ratio: 5 / 3; }
+}
+@media (prefers-reduced-motion: reduce) { .m-cfg__gamme { transition: none; } }

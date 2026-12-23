@@ -1,0 +1,63 @@
+{%- doc -%}
+  Aide avant commande : sceau MURELLE, titre, texte et deux boutons (e-mail, WhatsApp).
+  Placé sous le bandeau « Plan de pose offert » de la fiche produit.
+  Un bouton sans adresse ou sans numéro n'est pas affiché.
+{%- enddoc -%}
+{%- liquid
+  assign bs = block.settings
+  assign product = closest.product
+  assign wa_num = bs.whatsapp | remove: ' ' | remove: '+'
+  assign seal_id = 'MAideSeal-' | append: block.id
+-%}
+{%- if bs.title != blank or bs.text != blank -%}
+  <div class="m-aide" {{ block.shopify_attributes }}>
+    <div class="m-aide__row">
+      {%- if bs.show_seal -%}
+        <span class="m-aide__seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="112" height="112" focusable="false">
+            <defs><path id="{{ seal_id }}" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+            <circle cx="60" cy="60" r="57" fill="#F4EFE5" stroke="#343C32" stroke-width="1"/>
+            <circle cx="60" cy="60" r="35" fill="none" stroke="#BD6E4F" stroke-width=".8"/>
+            {%- if bs.seal_text != blank -%}
+              <text class="m-aide__seal-text" fill="#343C32"><textPath href="#{{ seal_id }}" textLength="282" lengthAdjust="spacing">{{ bs.seal_text | escape }}</textPath></text>
+            {%- endif -%}
+          </svg>
+          <span class="m-aide__emblem"></span>
+        </span>
+      {%- endif -%}
+      <div class="m-aide__body">
+        {%- if bs.title != blank -%}<h2 class="m-aide__title">{{ bs.title | escape }}</h2>{%- endif -%}
+        {%- if bs.text != blank -%}<p class="m-aide__text">{{ bs.text | escape }}</p>{%- endif -%}
+      </div>
+    </div>
+    {%- if bs.email != blank or wa_num != blank -%}
+      <div class="m-aide__btns">
+        {%- if bs.email != blank -%}
+          {%- assign contact_subject = 'Question avant commande : ' | append: product.title | url_encode | replace: '+', '%20' -%}
+          <a class="m-aide__btn" href="mailto:{{ bs.email | escape }}?subject={{ contact_subject }}">{{ bs.email_label | escape }}</a>
+        {%- endif -%}
+        {%- if wa_num != blank -%}
+          <a class="m-aide__btn m-aide__btn--wa" href="https://wa.me/{{ wa_num | escape }}" target="_blank" rel="noopener">{{ bs.whatsapp_label | escape }}<span class="visually-hidden"> (nouvelle fenêtre)</span></a>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Aide avant commande",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Titre", "default": "Un doute sur vos dimensions ?" },
+    { "type": "textarea", "id": "text", "label": "Texte", "default": "Notre équipe vous accompagne avant votre commande. Imprimé à vos dimensions, livré en 3 à 5 jours ouvrés." },
+    { "type": "checkbox", "id": "show_seal", "label": "Afficher le sceau MURELLE", "default": true },
+    { "type": "text", "id": "seal_text", "label": "Texte du sceau", "default": "MURELLE · L'ART DE TRANSFORMER VOS MURS ·" },
+    { "type": "header", "content": "Boutons" },
+    { "type": "text", "id": "email", "label": "E-mail de contact", "default": "contact@murelle.fr" },
+    { "type": "text", "id": "email_label", "label": "Texte du bouton e-mail", "default": "Écrire un e-mail" },
+    { "type": "text", "id": "whatsapp", "label": "Numéro WhatsApp (format international, sans + ni espaces)", "info": "Exemple : 33612345678. Vide : pas de bouton WhatsApp.", "default": "33757834124" },
+    { "type": "text", "id": "whatsapp_label", "label": "Texte du bouton WhatsApp", "default": "WhatsApp" }
+  ],
+  "presets": [{ "name": "Aide avant commande" }]
+}
+{% endschema %}

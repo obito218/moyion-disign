@@ -1,0 +1,43 @@
+{%- doc -%}
+  Bandeau vert sauge de 3 garanties, placé juste avant le bouton d'achat de la fiche produit.
+  Chaque garantie a un titre et une ligne de détail, modifiables dans l'éditeur ;
+  une garantie sans titre n'est pas affichée. N'y écrire que des engagements réellement tenus.
+{%- enddoc -%}
+{%- assign bs = block.settings -%}
+{%- if bs.title_1 != blank or bs.title_2 != blank or bs.title_3 != blank -%}
+  <ul class="m-badges" {{ block.shopify_attributes }}>
+    {%- for i in (1..3) -%}
+      {%- assign tkey = 'title_' | append: i -%}
+      {%- assign xkey = 'text_' | append: i -%}
+      {%- if bs[tkey] == blank -%}{%- continue -%}{%- endif -%}
+      <li class="m-badges__item">
+        {%- case i -%}
+          {%- when 1 -%}
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.7"/><circle cx="17" cy="17.5" r="1.7"/></svg>
+          {%- when 2 -%}
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2z"/><path d="M9 4v14M15 6v14"/></svg>
+          {%- else -%}
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+        {%- endcase -%}
+        <strong class="m-badges__title">{{ bs[tkey] | escape }}</strong>
+        {%- if bs[xkey] != blank -%}<span class="m-badges__text">{{ bs[xkey] | escape }}</span>{%- endif -%}
+      </li>
+    {%- endfor -%}
+  </ul>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Bandeau de garanties",
+  "settings": [
+    { "type": "paragraph", "content": "N'écrivez ici que des engagements réellement tenus (livraison, plan de pose, vérification)." },
+    { "type": "text", "id": "title_1", "label": "Garantie 1 : titre", "default": "Livraison offerte" },
+    { "type": "text", "id": "text_1", "label": "Garantie 1 : détail", "default": "3 à 5 jours ouvrés" },
+    { "type": "text", "id": "title_2", "label": "Garantie 2 : titre", "default": "Plan de pose" },
+    { "type": "text", "id": "text_2", "label": "Garantie 2 : détail", "default": "offert" },
+    { "type": "text", "id": "title_3", "label": "Garantie 3 : titre", "default": "Vérifié" },
+    { "type": "text", "id": "text_3", "label": "Garantie 3 : détail", "default": "avant impression" }
+  ],
+  "presets": [{ "name": "Bandeau de garanties" }]
+}
+{% endschema %}
