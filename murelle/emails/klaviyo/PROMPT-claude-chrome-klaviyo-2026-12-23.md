@@ -1,6 +1,6 @@
 # Prompt Claude Chrome : tous les e-mails Klaviyo en ligne avant le lancement des pubs
 
-Version 2 (23 déc. 2026, soir) : inclut les 2 flows échantillon du 8 décembre (méthode EcomLife).
+Version 3 (23 déc. 2026, soir) : inclut les 2 flows échantillon du 8 décembre (méthode EcomLife), le décompte de tous les e-mails et un garde-fou si un flow post-achat existe déjà.
 À lancer dans Chrome, connecté à Klaviyo (compte MURELLE).
 
 ```
@@ -22,6 +22,8 @@ a) Flows : pour chaque flow, relève nom, statut (Live, Manual, Draft), déclenc
 b) Intégrations > Shopify : statut et date de la dernière synchronisation.
 c) Analytics > Metrics : date du dernier événement « Placed Order », « Started Checkout » et « Fulfilled Order ». Confirme que la commande #1002 y est.
 d) Ouvre l'événement « Fulfilled Order » de #1002 et relève les noms exacts des champs disponibles : « Items », « $value », et dans les données détaillées de l'expédition (fulfillments) les champs de suivi (tracking_number, tracking_url, tracking_company), même vides.
+e) Compte tous les e-mails de tous les flows et donne le total. Cherche en particulier une séquence « post-achat » de 7 e-mails (commande reçue, en préparation, expédiée, en route, arrive bientôt, livrée, avis), dans les flows ET dans Contenu > Modèles.
+f) GARDE-FOU : s'il existe déjà un flow pour les commandes de papier peint (déclencheur « Placed Order » ou « Fulfilled Order », autre que les 2 flows « Échantillon »), ne fais PAS les étapes 4 et 5. Décris ce flow en détail (e-mails, objets, délais, statuts) et continue avec les étapes 2, 3, 6 et 7.
 
 ÉTAPE 2 – Flows échantillon (déjà construits, à mettre en ligne)
 A) Flow « Échantillon – 1. Validé »
@@ -76,7 +78,7 @@ Relève : statut, déclencheur, code affiché dans l'e-mail (attendu : MURELLE5,
 
 COMPTE RENDU, en français
 COMPTE RENDU – Klaviyo MURELLE – date et heure
-1) Tableau des flows après ton passage : nom | statut | déclencheur | filtres | e-mails | délais | destinataires 30 j
+1) Tableau des flows après ton passage : nom | statut | déclencheur | filtres | e-mails | délais | destinataires 30 j, puis le nombre total d'e-mails et la liste des modèles
 2) Intégration Shopify, derniers événements, champs relevés dans « Fulfilled Order » de #1002
 3) Échantillon – 1. Validé : aperçu, test envoyé, statut final
 4) Échantillon – 2 à 4. Expédié : filtre ajouté oui / non, aperçus, délais, filtre marketing, statut final

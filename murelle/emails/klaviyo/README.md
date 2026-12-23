@@ -134,4 +134,4 @@ Les images sont hébergées sur le CDN Shopify (Contenu > Fichiers), en JPEG de 
 - Le prompt Claude Chrome (version 2) met en ligne les 2 flows échantillon et le flow « Commande confirmée » (papier peint), et prépare « Commande expédiée » en brouillon.
 - « Commande expédiée » (papier peint) reste en brouillon : l'e-mail d'expédition Shopify doit rester actif (les e-mails échantillon y renvoient pour le suivi), donc l'activer ferait deux e-mails d'expédition pour le papier peint. Phrase EcomLife sur le suivi ajoutée au modèle 06.
 - Méthode EcomLife (7 e-mails post-achat) appliquée au papier peint : seuls les e-mails 1 (confirmée) et 3 (expédiée) existent. Restent à écrire si voulu : préparation à J+1, colis livré, demande d'avis.
-
+- Inventaire du 23 décembre (dépôt toutes branches + tests reçus dans la boîte de la boutique les 3 et 8 décembre) : 10 e-mails écrits, soit panier 3, bienvenue 1, commande 2, échantillon 4. Aucune séquence de 7 e-mails trouvée. Le chiffre 7 est celui de la méthode EcomLife (skill `ecomlife-emails-post-achat`). L'état réel de Klaviyo reste à relire (étape 1 du prompt, version 3).
