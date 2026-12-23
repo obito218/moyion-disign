@@ -114,3 +114,14 @@ Les images sont hébergées sur le CDN Shopify (Contenu > Fichiers), en JPEG de 
 - Nom interne du formulaire et champ caché « Source » : encore « Pop-up -10 % ». Laissés tels quels pour ne pas casser une segmentation.
 - Impact économique à -5 % (commande type de 470 €, hypothèse : coût proportionnel à celui calculé à -10 %) : marge nette avant pub ≈ 269,15 € (289,05 € sans code, 249,24 € à -10 %), ROAS de rentabilité ≈ 1,66 (1,63 sans code, 1,70 à -10 %). Confiance moyenne.
 - À faire : désactiver MURELLE10 une fois confirmé qu'aucun inscrit réel ne l'a reçu ; vérifier que l'ancien « Welcome Flow » reste en manuel.
+
+## 10. E-mails de commande et d'expédition activés pour le lancement des pubs (23 décembre 2026)
+
+- Demande de l'utilisateur : les 6 e-mails Klaviyo doivent tourner au lancement des pubs (prévu le 30 décembre). La recommandation du § 4.C (ne pas activer 5 et 6) ne tient plus : depuis le 18 décembre le site promet un plan de pose personnalisé et la page « Guide de pose » dit d'envoyer la photo du mur « en répondant à l'e-mail de confirmation ». L'e-mail 5 porte désormais cette demande de photo.
+- Modèles 5 et 6 mis à jour dans `build.py` : bloc « Votre plan de pose personnalisé » (bouton WhatsApp, réponse à l'e-mail possible), « livraison offerte, 3 à 5 jours ouvrés », lien vers `/pages/guide-de-pose` à la place du blog. Les modèles 1 à 4 n'ont pas changé.
+- Maquette : `preview/captures/maquette-emails-commande-2026-12-23.jpg`.
+- Mise en place dans Klaviyo : `PROMPT-claude-chrome-klaviyo-2026-12-23.md` (crée les flows « Commande confirmée » et « Commande expédiée », exclut les commandes d'échantillon, contrôle les flows panier et bienvenue).
+- La confirmation de commande Shopify continue de partir (elle ne se désactive pas) : le client reçoit le reçu Shopify et l'e-mail MURELLE.
+- L'e-mail d'expédition Klaviyo ne passe en « Live » qu'après contrôle du suivi sur un vrai événement « Fulfilled Order ». Tant que ce n'est pas fait, garder l'e-mail d'expédition Shopify. Une fois Klaviyo validé, désactiver celui de Shopify pour éviter le doublon.
+- Commande test #1002 (23 décembre, échantillon, 9,90 €) : sert d'événement réel pour les aperçus Klaviyo.
+
