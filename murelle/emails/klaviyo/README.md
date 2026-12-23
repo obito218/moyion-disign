@@ -125,3 +125,13 @@ Les images sont hébergées sur le CDN Shopify (Contenu > Fichiers), en JPEG de 
 - L'e-mail d'expédition Klaviyo ne passe en « Live » qu'après contrôle du suivi sur un vrai événement « Fulfilled Order ». Tant que ce n'est pas fait, garder l'e-mail d'expédition Shopify. Une fois Klaviyo validé, désactiver celui de Shopify pour éviter le doublon.
 - Commande test #1002 (23 décembre, échantillon, 9,90 €) : sert d'événement réel pour les aperçus Klaviyo.
 
+## 11. Correction du même jour : les flows échantillon existent déjà (23 décembre 2026, soir)
+
+- Les 4 e-mails du flow échantillon (méthode EcomLife : validé, expédié + code, bientôt là, avis avec photo) ont été écrits le 8 décembre. Sources : `emails/echantillon/` à la racine du dépôt. Dans Klaviyo : flows « Échantillon – 1. Validé » et « Échantillon – 2 à 4. Expédié », en brouillon d'après `checklist-mise-en-ligne.md` (état non relu dans Klaviyo le 23 décembre).
+- La commande #1002 est une commande d'échantillon : l'e-mail attendu était « Votre échantillon MURELLE est validé », non parti car le flow est en brouillon.
+- #1002 marquée expédiée le 23 décembre à 18 h 48 (sans numéro de suivi, notification Shopify envoyée à l'acheteur) : crée l'événement « Fulfilled Order » nécessaire au filtre « Items » du flow B.
+- Codes vérifiés par l'API le 23 décembre : MONECHANTILLON, MURELLE5 et MURELLE10 actifs, 0 utilisation.
+- Le prompt Claude Chrome (version 2) met en ligne les 2 flows échantillon et le flow « Commande confirmée » (papier peint), et prépare « Commande expédiée » en brouillon.
+- « Commande expédiée » (papier peint) reste en brouillon : l'e-mail d'expédition Shopify doit rester actif (les e-mails échantillon y renvoient pour le suivi), donc l'activer ferait deux e-mails d'expédition pour le papier peint. Phrase EcomLife sur le suivi ajoutée au modèle 06.
+- Méthode EcomLife (7 e-mails post-achat) appliquée au papier peint : seuls les e-mails 1 (confirmée) et 3 (expédiée) existent. Restent à écrire si voulu : préparation à J+1, colis livré, demande d'avis.
+
