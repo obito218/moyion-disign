@@ -66,6 +66,20 @@ CART_BLOCK = f'''<tr><td class="px" style="padding:8px 40px 8px 40px;">
 
 ORDER_BLOCK = CART_BLOCK  # même structure pour les lignes de commande Shopify
 
+# Plan de pose personnalisé offert : mêmes mots que la page /pages/guide-de-pose du site.
+WHATSAPP_PLAN = "https://wa.me/33757834124?text=Bonjour%2C%20voici%20la%20photo%20de%20mon%20mur%20pour%20mon%20plan%20de%20pose."
+PLAN_BLOCK = f'''<tr><td class="px" style="padding:24px 40px 8px 40px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{BEIGE}" style="background:{BEIGE};">
+    <tr><td style="padding:28px 24px 28px 24px;">
+      <p style="margin:0 0 10px 0;font-family:{SANS};font-size:11px;letter-spacing:0.08em;color:{TAUPE};">OFFERT AVEC VOTRE COMMANDE</p>
+      <p style="margin:0 0 14px 0;font-family:{SERIF};font-size:24px;line-height:1.2;color:{FORET};">Votre plan de pose personnalisé</p>
+      <p style="margin:0 0 6px 0;font-family:{SANS};font-size:15px;line-height:1.65;color:{FORET};">Envoyez-nous une photo de votre mur, prise de face, en montrant les prises, les fenêtres et les angles. Sous 24 h, vous recevez votre plan de pose, lé par lé, calculé pour vos dimensions.</p>
+      {button("ENVOYER MA PHOTO SUR WHATSAPP", WHATSAPP_PLAN)}
+      <p style="margin:16px 0 0 0;font-family:{SANS};font-size:13px;line-height:1.6;color:{TAUPE};">Vous pouvez aussi répondre à cet e-mail en joignant la photo. Sans photo, le plan est établi à partir des dimensions de votre commande.</p>
+    </td></tr>
+  </table>
+</td></tr>'''
+
 REASSURANCE_SHOP = [
     ("Imprimé à vos dimensions", "Chaque panoramique est fabriqué à la commande, à la largeur et à la hauteur saisies."),
     ("Prix clair au m²", "Le total s'affiche sur la fiche, avant l'ajout au panier."),
@@ -74,7 +88,7 @@ REASSURANCE_SHOP = [
 REASSURANCE_ORDER = [
     ("Fabriqué pour vous", "Votre panoramique est imprimé à vos dimensions."),
     ("Une question ?", 'Écrivez-nous à <a href="mailto:contact@murelle.fr" style="color:{F};">contact@murelle.fr</a>.'.replace("{F}", FORET)),
-    ("Bien poser", f'Nos conseils sont sur <a href="{SITE}/blogs/actualites" style="color:{FORET};">le blog MURELLE</a>.'),
+    ("Bien poser", f'Notre <a href="{SITE}/pages/guide-de-pose" style="color:{FORET};">guide de pose</a> vous accompagne étape par étape.'),
 ]
 
 
@@ -229,14 +243,14 @@ EMAILS = {
     "05-commande-confirmee": dict(
         subject="Votre commande MURELLE est confirmée.",
         title="Votre commande MURELLE est confirmée",
-        preheader="Merci. Votre panoramique va être imprimé à vos dimensions.",
+        preheader="Merci. Envoyez-nous une photo de votre mur pour recevoir votre plan de pose offert.",
         img=IMG["05"], img_alt="Colis en carton kraft noué d'un ruban crème sur un plan en travertin",
         eyebrow="COMMANDE {{ event.extra.name|default:'' }}",
         heading="Merci, votre commande est confirmée",
         body=[GREETING,
               "Nous avons bien reçu votre commande. Votre papier peint panoramique va être imprimé à la commande, aux dimensions que vous avez indiquées.",
-              "Vous recevrez un nouvel e-mail avec le suivi dès que votre colis sera expédié."],
-        extra_rows=ORDER_BLOCK.replace("event.extra.line_items", "event.extra.line_items"),
+              "La livraison est offerte et prend 3 à 5 jours ouvrés. Vous recevrez un e-mail avec le suivi dès que votre colis sera expédié."],
+        extra_rows=ORDER_BLOCK + PLAN_BLOCK,
         cta=None,
         after_cta=f'<p style="margin:0;font-family:{SANS};font-size:13px;line-height:1.6;color:{TAUPE};">Une question sur votre commande ? Écrivez-nous à <a href="mailto:contact@murelle.fr" style="color:{FORET};">contact@murelle.fr</a> en indiquant son numéro.</p>',
         reassure=REASSURANCE_ORDER,
@@ -257,7 +271,7 @@ EMAILS = {
             "{% if event.extra.fulfillments.0.tracking_url %}"
             + button("SUIVRE MON COLIS", "{{ event.extra.fulfillments.0.tracking_url }}")
             + "{% endif %}"
-            + f'<p style="margin:20px 0 0 0;font-family:{SANS};font-size:13px;line-height:1.6;color:{TAUPE};">Avant la pose, consultez nos conseils sur <a href="{SITE}/blogs/actualites" style="color:{FORET};">le blog MURELLE</a>. Une question ? <a href="mailto:contact@murelle.fr" style="color:{FORET};">contact@murelle.fr</a></p>'
+            + f'<p style="margin:20px 0 0 0;font-family:{SANS};font-size:13px;line-height:1.6;color:{TAUPE};">Avant la pose, gardez sous la main votre plan de pose et notre <a href="{SITE}/pages/guide-de-pose" style="color:{FORET};">guide de pose</a>. Une question ? <a href="mailto:contact@murelle.fr" style="color:{FORET};">contact@murelle.fr</a></p>'
         ),
         reassure=REASSURANCE_ORDER,
         marketing=False,
