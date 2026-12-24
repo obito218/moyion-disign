@@ -157,3 +157,11 @@ Tests reçus dans la boîte de la boutique : 4 Échantillon, PP1, PP2 (23 déc.)
 Test réel : expédition de #1002 annulée puis recréée le 24 déc. à 15 h 20 (heure de Paris) pour déclencher le flow Échantillon – 2 à 4. L'e-mail part à l'adresse personnelle de l'acheteur : réception non vérifiée d'ici.
 
 Reste : Judge.me (e-mail 7) ; lien de suivi non testé avec un vrai numéro ; métrique « Delivered Shipment » non relevée.
+
+## 14. Second test réel, commande #1003 (24 décembre 2026)
+
+Le test sur #1002 n'a rien déclenché dans Klaviyo : l'acheteur a reçu l'e-mail d'expédition de Shopify (15 h 21, boîte principale, avec le code), aucun e-mail Klaviyo. Hypothèse : un seul événement « Fulfilled Order » par commande, et #1002 avait été expédiée avant la mise en ligne des flows.
+
+Commande #1003 : échantillon 9,90 €, payée le 24 déc. à 15 h 59 (heure de Paris), fenêtre de navigation privée Chrome, cookies acceptés, Apple Pay. Expédiée le 24 déc. à 16 h 04 avec notification au client.
+
+Attendu dans la boîte de l'acheteur, envoyé par contact@murelle.fr : « Votre échantillon MURELLE est validé » (vers 16 h 00), puis « Votre échantillon est en route, et voici vos 9,90 € » (vers 16 h 05). Réception à confirmer par l'utilisateur.

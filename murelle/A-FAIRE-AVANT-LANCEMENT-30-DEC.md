@@ -6,9 +6,9 @@
 
 | # | Quoi | Qui | Quand | Réussi si |
 |---|---|---|---|---|
-| 1 | **Mesure des ventes dans Google Ads** : la balise envoie bien page vue, fiche, panier et début de paiement (testé le 24 déc.). L'achat n'est pas prouvé : « Purchase » reste en « Mauvaise configuration ». Faire un achat test propre (cookies acceptés, sans bloqueur, page Merci affichée 10 s), puis relire les statuts. Détail : `DIAGNOSTIC-CONVERSIONS-2026-12-24.md` | toi, puis Claude Chrome | achat le 24, relecture le 26 déc. | « Purchase » n'est plus en « Mauvaise configuration » |
+| 1 | **Mesure des ventes dans Google Ads** : achat test propre fait le 24 déc. à 15 h 59 (commande #1003, cookies acceptés). Relire les statuts avec `PROMPT-claude-chrome-verif-conversion-2026-12-26.md`. Détail : `DIAGNOSTIC-CONVERSIONS-2026-12-24.md` | Claude Chrome | 26 déc. | « Purchase » n'est plus en « Mauvaise configuration » |
 | 2 | ~~E-mails Klaviyo~~ **FAIT le 24 déc.** : 6 flows en « Live » (Échantillon 1 et 2 à 4, Papier peint 1 et 2, Abandon de panier, Bienvenue), 10 tests reçus et relus | Claude Chrome | fait | — |
-| 3 | **Test réel des e-mails** : expédition de #1002 relancée le 24 déc. à 15 h 20 (heure de Paris). Vérifier dans ta boîte personnelle | toi | 24 déc. | tu as reçu « Votre échantillon est en route, et voici vos 9,90 € » envoyé par MURELLE, en plus de l'e-mail d'expédition Shopify |
+| 3 | **Test réel des e-mails** : commande #1003 payée à 15 h 59 et expédiée à 16 h 04 le 24 déc. Le test sur #1002 n'avait rien déclenché dans Klaviyo | toi | 24 déc. | tu as reçu de MURELLE, sans action manuelle, « Votre échantillon MURELLE est validé » puis « Votre échantillon est en route, et voici vos 9,90 € » |
 | 4 | **E-mails Shopify de #1002** : regarder ta boîte personnelle (reçu de 18 h 21, expédition de 18 h 48) | toi | 24 déc. | ils sont en boîte principale, pas en spam |
 | 5 | **Ton agent, par écrit** : délais entre le 30 déc. et le 3 janv. (fermeture, jours fériés), numéro de suivi à chaque colis | toi | avant le 28 déc. | il confirme impression + livraison en 3 à 5 jours ouvrés sur cette période. Sinon : lancer le 2 janvier |
 | 6 | **Coût réel par m²** livré (Signature et Adhésive) | toi | avant le 28 déc. | je recalcule le seuil de rentabilité et le plafond d'enchère |
