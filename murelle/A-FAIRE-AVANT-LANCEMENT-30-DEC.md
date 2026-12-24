@@ -17,7 +17,7 @@
 | 9 | **Structure de la campagne** : groupes A (0,50 €), B (0,35 €), C (0,20 €), CPC manuel, 30 €/jour | toi + Claude Chrome (je fais le prompt) | 29 déc. | campagne prête, en pause, vérifiée par moi sur le compte rendu |
 | 10 | **Parcours d'achat sur téléphone** : fiche, dimensions, panier, paiement (sans payer) | toi | 29 déc. | aucune erreur, prix correct, délai 3 à 5 jours affiché partout |
 | 11 | **Nouvelle fiche produit dans Clarity** | moi (prompt) | 29-30 déc. | au moins 8 % des visiteurs touchent Largeur ou Hauteur (4 % avant) |
-| 13 | **Versements Shopify** : e-mail reçu le 23 déc., « 30 jours restants — mettez à jour les informations sur votre entreprise pour continuer à percevoir des versements ». Passer par l'admin Shopify > Paramètres > Paiements, pas par le lien de l'e-mail | toi | cette semaine | plus aucune alerte dans Paramètres > Paiements |
+| 13 | **Versements Shopify** : e-mail du 23 déc., « 30 jours restants — mettez à jour les informations sur votre entreprise ». Audit en lecture seule : `PROMPT-claude-chrome-shopify-paiements-audit-2026-12-24.md`. Toujours passer par l'admin, pas par le lien de l'e-mail | toi + Claude Chrome | 24-26 déc. | plus aucune alerte dans Paramètres > Paiements |
 | 12 | **Ta marche à suivre pour la 1re commande** : transmettre à l'agent, marquer « traité » avec le numéro de suivi, envoyer le plan de pose sous 24 h | toi | avant le 30 déc. | tu sais faire les 3 étapes sans chercher |
 
 ## Le jour du lancement (30 déc.)
