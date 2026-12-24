@@ -6,7 +6,8 @@
 Tu es dans l'admin Shopify de la boutique MURELLE (cdskau-zu), application Judge.me Reviews. Objectif : régler la demande d'avis automatique, qui est le 7e e-mail après une commande de papier peint.
 
 RÈGLES
-- Ne change rien d'autre dans Shopify. Ne passe à aucune offre payante. N'active aucun coupon ni aucune récompense.
+- Ne change rien d'autre dans Shopify. Ne passe à aucune offre payante et n'accepte aucun essai gratuit de l'offre payante. N'active aucun coupon ni aucune récompense.
+- Si une page demande un paiement, un captcha ou une connexion, arrête-toi et dis-le.
 - N'envoie aucune demande d'avis à des clients : le seul envoi autorisé est un e-mail de test à l'adresse du propriétaire.
 - Si une option demandée n'existe pas dans l'offre actuelle, ne cherche pas à la contourner : note-le.
 
@@ -28,7 +29,7 @@ L'équipe MURELLE
 - Demande de photo : activée si l'option existe.
 - Nom d'expéditeur : MURELLE. Adresse de réponse : contact@murelle.fr, si le réglage existe.
 - Produit « Échantillon MURELLE » : exclus-le des demandes d'avis si l'option existe. Sinon, dis-le.
-- S'il existe une demande déjà programmée pour la commande test #1002, annule-la si c'est possible. Sinon, dis-le.
+- S'il existe des demandes déjà programmées pour les commandes test #1001, #1002 et #1003, annule-les si c'est possible. Sinon, dis-le.
 
 ÉTAPE 3 – Test
 Envoie un e-mail de test au propriétaire et décris ce qu'il affiche : objet, texte, bouton, logo.
