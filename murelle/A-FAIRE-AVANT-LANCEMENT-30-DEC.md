@@ -50,7 +50,7 @@ Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancem
 
 ## Après le contrôle du 24 décembre (`CONTROLE-GOOGLE-ADS-2026-12-24.md`)
 
-- Mots-clés négatifs : lancer `PROMPT-claude-chrome-google-ads-negatifs-2026-12-24.md` (50 ajouts, applicable tout de suite). Réussi si la liste passe de 65 à 115.
+- ~~Mots-clés négatifs~~ **FAIT le 24 déc.** : liste « MURELLE – négatifs sûrs » passée de 65 à 115 mots, Shopping 1 toujours « Éligible ».
 - Jour du lancement : `PROMPT-claude-chrome-google-ads-lancement-2026-12-30.md` (CPC manuel, groupes A/B/C, 30 €/jour).
 - Avoir Google Ads « 400 € dépensés, 400 € offerts » : relever la date limite et la dépense déjà comptée (Facturation > Promotions).
 - Ajouter un moyen de paiement de secours (Facturation > Modes de paiement).
