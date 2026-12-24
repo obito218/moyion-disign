@@ -169,3 +169,13 @@ Attendu dans la boîte de l'acheteur, envoyé par contact@murelle.fr : « Votre 
 Résultat du test #1003 (captures de l'utilisateur, 16 h 09) : reçus en boîte principale la confirmation Shopify, l'e-mail d'expédition Shopify (16 h 04) et l'e-mail Klaviyo automatique « Votre échantillon est en route » avec le code. Le flow « Échantillon – 2 à 4. Expédié » est donc prouvé de bout en bout. Non reçu à 16 h 09 : « Votre échantillon MURELLE est validé » (flow « Échantillon – 1. Validé »). Diagnostic : `PROMPT-claude-chrome-klaviyo-diagnostic-1003-2026-12-24.md`.
 
 Remarques : l'e-mail Shopify d'expédition et l'e-mail Klaviyo « en route » arrivent à quelques minutes d'écart et portent tous deux le code (doublon à trancher). Le produit « Échantillon MURELLE » n'a pas d'image : la confirmation Shopify affiche une vignette vide.
+
+## 15. Diagnostic Klaviyo de #1003 et authentification du domaine (24 décembre 2026)
+
+Compte rendu Claude Chrome (lecture seule) : pour #1003, Klaviyo a envoyé « Votre échantillon MURELLE est validé » à 16 h 00 (livré, non ouvert) et « Votre échantillon est en route » à 16 h 06 (ouvert à 16 h 11). Aucun envoi ignoré. Smart Sending désactivé sur les 10 e-mails de commande. Le flow « Échantillon – 1. Validé » avait déjà envoyé le même e-mail le 23 déc. à 18 h 23 pour #1002 : 2 envois, 0 ouverture. Les deux flows Échantillon sont donc prouvés de bout en bout côté Klaviyo.
+
+Reste : où Gmail range l'e-mail « validé » (pas en boîte de réception d'après les captures).
+
+DNS de murelle.fr relevé le 24 déc. : SPF `v=spf1 include:mx.ovh.com -all` (OVH seul), aucun enregistrement DMARC, aucune clé DKIM Klaviyo trouvée sur les sélecteurs courants (kl, kl2) ni sur les sous-domaines courants (send, em, mail, email, klaviyo, news, kl). Shopify envoie depuis store+…@t.shopifyemail.com, signe que le domaine n'est pas authentifié non plus côté Shopify. Lecture : Klaviyo envoie « de la part de » contact@murelle.fr sans alignement du domaine, ce qui fragilise le placement en boîte de réception. À confirmer par « mailed-by / signed-by » dans Gmail.
+
+À faire : domaine d'envoi dédié dans Klaviyo, authentification de l'expéditeur dans Shopify, enregistrement DMARC en p=none.
