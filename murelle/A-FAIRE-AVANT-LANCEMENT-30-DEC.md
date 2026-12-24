@@ -7,8 +7,8 @@
 | # | Quoi | Qui | Quand | Réussi si |
 |---|---|---|---|---|
 | 1 | **Mesure des ventes dans Google Ads** : lancer le prompt `PROMPT-claude-chrome-verif-conversion-2026-12-24.md` | toi + Claude Chrome | 24 déc. | la conversion « Achat » est en statut Actif et la commande #1002 y apparaît |
-| 2 | **E-mails Klaviyo** : lancer la suite `emails/klaviyo/PROMPT-claude-chrome-klaviyo-suite-2026-12-24.md`, puis me coller son compte rendu. Fait le 23 déc. : tests reçus pour les 4 e-mails Échantillon et les e-mails Papier peint 1 et 2. Manque : e-mails 3 à 6 (expédition) et statuts « Live » | toi + Claude Chrome | 24 déc. | 2 flows Échantillon et 2 flows Papier peint en « Live », tests des e-mails 3 à 6 reçus |
-| 3 | **Test réel des e-mails** : je relance l'expédition de la commande #1002 | moi, après le point 2 | 24-26 déc. | tu reçois « Votre échantillon est expédié » avec le code MONECHANTILLON |
+| 2 | ~~E-mails Klaviyo~~ **FAIT le 24 déc.** : 6 flows en « Live » (Échantillon 1 et 2 à 4, Papier peint 1 et 2, Abandon de panier, Bienvenue), 10 tests reçus et relus | Claude Chrome | fait | — |
+| 3 | **Test réel des e-mails** : expédition de #1002 relancée le 24 déc. à 15 h 20 (heure de Paris). Vérifier dans ta boîte personnelle | toi | 24 déc. | tu as reçu « Votre échantillon est en route, et voici vos 9,90 € » envoyé par MURELLE, en plus de l'e-mail d'expédition Shopify |
 | 4 | **E-mails Shopify de #1002** : regarder ta boîte personnelle (reçu de 18 h 21, expédition de 18 h 48) | toi | 24 déc. | ils sont en boîte principale, pas en spam |
 | 5 | **Ton agent, par écrit** : délais entre le 30 déc. et le 3 janv. (fermeture, jours fériés), numéro de suivi à chaque colis | toi | avant le 28 déc. | il confirme impression + livraison en 3 à 5 jours ouvrés sur cette période. Sinon : lancer le 2 janvier |
 | 6 | **Coût réel par m²** livré (Signature et Adhésive) | toi | avant le 28 déc. | je recalcule le seuil de rentabilité et le plafond d'enchère |

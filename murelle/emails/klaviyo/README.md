@@ -145,3 +145,15 @@ Les images sont hébergées sur le CDN Shopify (Contenu > Fichiers), en JPEG de 
 - Le prompt Klaviyo est en version 4 (2 flows papier peint : « 1. Commande » avec les e-mails 1 et 2, « 2. Expédition » avec les e-mails 3 à 6).
 - Rien n'est modifié dans Klaviyo ni dans Judge.me tant que les prompts ne sont pas lancés.
 
+
+## 13. État au 24 décembre 2026
+
+Compte rendu Claude Chrome du 24 déc. : 6 flows en « Live » (Échantillon – 1. Validé, Échantillon – 2 à 4. Expédié, MURELLE – Papier peint 1. Commande, MURELLE – Papier peint 2. Expédition, MURELLE – Abandon de panier, MURELLE – Bienvenue). L'ancien « Welcome Flow » anglais reste en Manual. Modèles PP1 à PP6 présents. L'e-mail 3 est en Live : les champs tracking_number et tracking_url existent dans l'événement (vides pour #1002).
+
+Filtres relevés : Échantillon = Items contient « Échantillon MURELLE » ET < 40 € ; Papier peint = Items ne contient pas « Échantillon MURELLE » ; Panier = Placed Order zéro fois depuis le début du flow ET abonné marketing.
+
+Tests reçus dans la boîte de la boutique : 4 Échantillon, PP1, PP2 (23 déc.), PP3 à PP6 (24 déc. à 15 h 10). Relus : aucun code visible.
+
+Test réel : expédition de #1002 annulée puis recréée le 24 déc. à 15 h 20 (heure de Paris) pour déclencher le flow Échantillon – 2 à 4. L'e-mail part à l'adresse personnelle de l'acheteur : réception non vérifiée d'ici.
+
+Reste : Judge.me (e-mail 7) ; lien de suivi non testé avec un vrai numéro ; métrique « Delivered Shipment » non relevée.
