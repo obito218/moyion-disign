@@ -6,7 +6,7 @@
 
 | # | Quoi | Qui | Quand | Réussi si |
 |---|---|---|---|---|
-| 1 | **Mesure des ventes dans Google Ads** : achat test propre fait le 24 déc. à 15 h 59 (commande #1003, cookies acceptés). Relire les statuts avec `PROMPT-claude-chrome-verif-conversion-2026-12-26.md`. Détail : `DIAGNOSTIC-CONVERSIONS-2026-12-24.md` | Claude Chrome | 26 déc. | « Purchase » n'est plus en « Mauvaise configuration » |
+| 1 | ~~Mesure des ventes dans Google Ads~~ **Signal reçu le 24 déc.** : « Purchase » est passé de « Mauvaise configuration » à « En attente de conversions » après la commande #1003. Preuve complète à la première vente venue d'une annonce | — | fait | — |
 | 2 | ~~E-mails Klaviyo~~ **FAIT le 24 déc.** : 6 flows en « Live » (Échantillon 1 et 2 à 4, Papier peint 1 et 2, Abandon de panier, Bienvenue), 10 tests reçus et relus | Claude Chrome | fait | — |
 | 3 | **Test réel des e-mails** : commande #1003 payée à 15 h 59 et expédiée à 16 h 04 le 24 déc. Le test sur #1002 n'avait rien déclenché dans Klaviyo | toi | 24 déc. | tu as reçu de MURELLE, sans action manuelle, « Votre échantillon MURELLE est validé » puis « Votre échantillon est en route, et voici vos 9,90 € » |
 | 4 | **E-mails Shopify de #1002** : regarder ta boîte personnelle (reçu de 18 h 21, expédition de 18 h 48) | toi | 24 déc. | ils sont en boîte principale, pas en spam |
@@ -47,3 +47,11 @@
 ## Contrôle Google Ads avant lancement
 
 Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancement-2026-12-24.md` (santé du compte, conversions, réglages de la campagne, produits, termes de recherche, mots-clés négatifs). Son compte rendu sert à écrire les deux prompts du 30 : structure A/B/C en CPC manuel et liste de mots-clés négatifs.
+
+## Après le contrôle du 24 décembre (`CONTROLE-GOOGLE-ADS-2026-12-24.md`)
+
+- Mots-clés négatifs : lancer `PROMPT-claude-chrome-google-ads-negatifs-2026-12-24.md` (50 ajouts, applicable tout de suite). Réussi si la liste passe de 65 à 115.
+- Jour du lancement : `PROMPT-claude-chrome-google-ads-lancement-2026-12-30.md` (CPC manuel, groupes A/B/C, 30 €/jour).
+- Avoir Google Ads « 400 € dépensés, 400 € offerts » : relever la date limite et la dépense déjà comptée (Facturation > Promotions).
+- Ajouter un moyen de paiement de secours (Facturation > Modes de paiement).
+- Le 29 déc. : mesurer le taux d'ajout au panier du 25 au 29 (hors tests) avant de passer à 30 €/jour.
