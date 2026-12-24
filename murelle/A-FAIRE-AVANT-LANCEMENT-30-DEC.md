@@ -6,7 +6,7 @@
 
 | # | Quoi | Qui | Quand | Réussi si |
 |---|---|---|---|---|
-| 1 | **Mesure des ventes dans Google Ads** : lancer le prompt `PROMPT-claude-chrome-verif-conversion-2026-12-24.md` | toi + Claude Chrome | 24 déc. | la conversion « Achat » est en statut Actif et la commande #1002 y apparaît |
+| 1 | **Mesure des ventes dans Google Ads** : la balise envoie bien page vue, fiche, panier et début de paiement (testé le 24 déc.). L'achat n'est pas prouvé : « Purchase » reste en « Mauvaise configuration ». Faire un achat test propre (cookies acceptés, sans bloqueur, page Merci affichée 10 s), puis relire les statuts. Détail : `DIAGNOSTIC-CONVERSIONS-2026-12-24.md` | toi, puis Claude Chrome | achat le 24, relecture le 26 déc. | « Purchase » n'est plus en « Mauvaise configuration » |
 | 2 | ~~E-mails Klaviyo~~ **FAIT le 24 déc.** : 6 flows en « Live » (Échantillon 1 et 2 à 4, Papier peint 1 et 2, Abandon de panier, Bienvenue), 10 tests reçus et relus | Claude Chrome | fait | — |
 | 3 | **Test réel des e-mails** : expédition de #1002 relancée le 24 déc. à 15 h 20 (heure de Paris). Vérifier dans ta boîte personnelle | toi | 24 déc. | tu as reçu « Votre échantillon est en route, et voici vos 9,90 € » envoyé par MURELLE, en plus de l'e-mail d'expédition Shopify |
 | 4 | **E-mails Shopify de #1002** : regarder ta boîte personnelle (reçu de 18 h 21, expédition de 18 h 48) | toi | 24 déc. | ils sont en boîte principale, pas en spam |
