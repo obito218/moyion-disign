@@ -43,3 +43,7 @@
 - État réel de Klaviyo : inconnu tant que le compte rendu du prompt n'est pas revenu.
 - La conversion Google Ads était en « Mauvaise configuration » le 9 déc. : c'est le point le plus risqué. Sans mesure des ventes, impossible de piloter les enchères.
 - Lancer le 30 déc. tombe sur la semaine du Nouvel An : si l'agent ferme, la promesse « 3 à 5 jours ouvrés » devient fausse (risque Merchant Center). Le point 5 tranche.
+
+## Contrôle Google Ads avant lancement
+
+Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancement-2026-12-24.md` (santé du compte, conversions, réglages de la campagne, produits, termes de recherche, mots-clés négatifs). Son compte rendu sert à écrire les deux prompts du 30 : structure A/B/C en CPC manuel et liste de mots-clés négatifs.
