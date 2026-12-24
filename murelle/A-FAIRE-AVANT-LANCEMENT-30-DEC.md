@@ -55,3 +55,11 @@ Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancem
 - Avoir Google Ads « 400 € dépensés, 400 € offerts » : relever la date limite et la dépense déjà comptée (Facturation > Promotions).
 - Ajouter un moyen de paiement de secours (Facturation > Modes de paiement).
 - Le 29 déc. : mesurer le taux d'ajout au panier du 25 au 29 (hors tests) avant de passer à 30 €/jour.
+
+## Emailing au 24 décembre au soir
+
+- 15 e-mails automatiques sur 15 en place (14 Klaviyo en « Live », 1 Judge.me).
+- Prouvés sur une vraie commande : Échantillon 1 et 2 (#1003).
+- À corriger : authentification du domaine murelle.fr pour l'envoi (Klaviyo, Shopify, DMARC chez OVH) ; l'e-mail « validé » n'arrive pas en boîte de réception Gmail.
+- À trancher : demande d'avis Judge.me envoyée aussi aux acheteurs d'échantillon (exclusion réservée à l'offre payante) ; doublon du code entre l'e-mail d'expédition Shopify et l'e-mail Klaviyo « en route ».
+- Rembourser les commandes test #1002 et #1003 dans l'admin Shopify.

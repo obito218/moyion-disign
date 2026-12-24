@@ -179,3 +179,13 @@ Reste : où Gmail range l'e-mail « validé » (pas en boîte de réception d'ap
 DNS de murelle.fr relevé le 24 déc. : SPF `v=spf1 include:mx.ovh.com -all` (OVH seul), aucun enregistrement DMARC, aucune clé DKIM Klaviyo trouvée sur les sélecteurs courants (kl, kl2) ni sur les sous-domaines courants (send, em, mail, email, klaviyo, news, kl). Shopify envoie depuis store+…@t.shopifyemail.com, signe que le domaine n'est pas authentifié non plus côté Shopify. Lecture : Klaviyo envoie « de la part de » contact@murelle.fr sans alignement du domaine, ce qui fragilise le placement en boîte de réception. À confirmer par « mailed-by / signed-by » dans Gmail.
 
 À faire : domaine d'envoi dédié dans Klaviyo, authentification de l'expéditeur dans Shopify, enregistrement DMARC en p=none.
+
+## 16. Judge.me, e-mail 7 (24 décembre 2026)
+
+Compte rendu Claude Chrome : offre gratuite ; demandes d'avis automatiques activées, 11 jours après l'expédition, en français ; objet et texte conformes à `emails/judge-me-demande-avis.md` ; photos et vidéos demandées ; aucun rappel. Tout était déjà en place avant ce passage. Demandes des commandes test #1001, #1002 et #1003 ignorées : 0 programmée.
+
+Limite de l'offre gratuite : impossible d'exclure le produit « Échantillon MURELLE ». Un acheteur d'échantillon recevra donc, 11 jours après l'expédition, la demande d'avis rédigée pour un panoramique.
+
+E-mail de test : Judge.me indique l'avoir envoyé, sans afficher l'adresse. Il n'est pas arrivé dans la boîte de la boutique lue par le connecteur ; réception à confirmer. Adresse d'envoi : requests+murelle.fr@judge.me. Mise en page : logo MURELLE, titre « Dites-nous ce que vous pensez », 5 étoiles cliquables au lieu d'un bouton.
+
+Les 15 e-mails de `STRUCTURE-EMAILING.md` sont en place.
