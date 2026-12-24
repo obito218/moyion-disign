@@ -165,3 +165,7 @@ Le test sur #1002 n'a rien déclenché dans Klaviyo : l'acheteur a reçu l'e-mai
 Commande #1003 : échantillon 9,90 €, payée le 24 déc. à 15 h 59 (heure de Paris), fenêtre de navigation privée Chrome, cookies acceptés, Apple Pay. Expédiée le 24 déc. à 16 h 04 avec notification au client.
 
 Attendu dans la boîte de l'acheteur, envoyé par contact@murelle.fr : « Votre échantillon MURELLE est validé » (vers 16 h 00), puis « Votre échantillon est en route, et voici vos 9,90 € » (vers 16 h 05). Réception à confirmer par l'utilisateur.
+
+Résultat du test #1003 (captures de l'utilisateur, 16 h 09) : reçus en boîte principale la confirmation Shopify, l'e-mail d'expédition Shopify (16 h 04) et l'e-mail Klaviyo automatique « Votre échantillon est en route » avec le code. Le flow « Échantillon – 2 à 4. Expédié » est donc prouvé de bout en bout. Non reçu à 16 h 09 : « Votre échantillon MURELLE est validé » (flow « Échantillon – 1. Validé »). Diagnostic : `PROMPT-claude-chrome-klaviyo-diagnostic-1003-2026-12-24.md`.
+
+Remarques : l'e-mail Shopify d'expédition et l'e-mail Klaviyo « en route » arrivent à quelques minutes d'écart et portent tous deux le code (doublon à trancher). Le produit « Échantillon MURELLE » n'a pas d'image : la confirmation Shopify affiche une vignette vide.
