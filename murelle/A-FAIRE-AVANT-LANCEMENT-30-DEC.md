@@ -33,7 +33,7 @@
 - Réponses rapides et relances WhatsApp : `whatsapp/`.
 - Vidéo Muse : `ads-video/`. Inutile pour Google Shopping.
 - Annuler et rembourser la commande #1002, une fois les tests d'e-mails finis.
-- Désactiver le code MURELLE10 s'il ne sert pas.
+- Remise de bienvenue remise à -10 % (MURELLE10) à la demande de l'utilisateur le 25 déc. : ne pas désactiver ce code. Appliquer le prompt `emails/klaviyo/PROMPT-claude-chrome-klaviyo-remise-10-2026-12-25.md`.
 - Décider du code -20 % en cas de retard de livraison.
 - Hervé (pièce humide), la cliente Composition : relances.
 - Remplacer l'image de Composition, retirer « Accueil » du menu, PayPal 4x.

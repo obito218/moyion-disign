@@ -189,3 +189,9 @@ Limite de l'offre gratuite : impossible d'exclure le produit « Échantillon MUR
 E-mail de test : Judge.me indique l'avoir envoyé, sans afficher l'adresse. Il n'est pas arrivé dans la boîte de la boutique lue par le connecteur ; réception à confirmer. Adresse d'envoi : requests+murelle.fr@judge.me. Mise en page : logo MURELLE, titre « Dites-nous ce que vous pensez », 5 étoiles cliquables au lieu d'un bouton.
 
 Les 15 e-mails de `STRUCTURE-EMAILING.md` sont en place.
+
+## 17. Retour de la remise de bienvenue à -10 % (25 décembre 2026)
+
+Demandé par l'utilisateur. Code Shopify MURELLE10 déjà actif. À appliquer dans Klaviyo (fenêtre UYvbNb et e-mail de bienvenue) avec `PROMPT-claude-chrome-klaviyo-remise-10-2026-12-25.md`. **Pas encore appliqué** tant que le compte rendu n'est pas revenu. MURELLE5 reste actif pour les personnes qui l'auraient reçu.
+
+Constat du 25 décembre : la fenêtre ne s'affiche pas sur la fiche produit (test mobile, une quarantaine de secondes) et la configuration publique de Klaviyo renvoie 0 formulaire publié. Elle est probablement dépubliée ; à confirmer dans Klaviyo.
