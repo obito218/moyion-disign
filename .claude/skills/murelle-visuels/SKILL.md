@@ -71,7 +71,7 @@ Il faut : une photo de pièce où le mur est plat et visible, le fichier motif l
 - **Contrôle** : zoomer ×2–3 sur chaque bord d'objet avant de livrer ; les défauts typiques sont des liserés de l'ancien motif.
 
 ## Simulation pour un client (WhatsApp) — méthode validée par l'utilisateur le 25/12/2026
-L'utilisateur a dit : « J'aime bcp l'incrustation que tu a faite fais toujours la même chose pour les prochain ». Pour toute simulation sur la photo d'un client, refaire exactement ceci. Modèle :  (à copier dans le scratchpad et adapter).
+L'utilisateur a dit : « J'aime bcp l'incrustation que tu a faite fais toujours la même chose pour les prochain ». Pour toute simulation sur la photo d'un client, refaire exactement ceci. Modèle : `scripts/simulation_client_modele.py` (à copier dans le scratchpad et adapter).
 
 1. **Message d'attente d'abord** : donner tout de suite le texte à envoyer au client (photo bien reçue, simulation en préparation, question sur le mur concerné et ses dimensions), puis faire l'image.
 2. **Photo** : extraire la photo de la capture, retirer coins arrondis, badge et heure, agrandir ×2 si elle est petite. Demander la photo HD si seule une capture est disponible. La photo reste dans le scratchpad, jamais dans le dépôt.
