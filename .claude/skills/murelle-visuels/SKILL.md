@@ -70,6 +70,20 @@ Il faut : une photo de pièce où le mur est plat et visible, le fichier motif l
   - `--adoucir 0.7` pour lisser les bords ; `--ombre 0.5` avec l'éclairage lu sur les seuls pixels clairs du mur.
 - **Contrôle** : zoomer ×2–3 sur chaque bord d'objet avant de livrer ; les défauts typiques sont des liserés de l'ancien motif.
 
+## Simulation pour un client (WhatsApp) — méthode validée par l'utilisateur le 25/12/2026
+L'utilisateur a dit : « J'aime bcp l'incrustation que tu a faite fais toujours la même chose pour les prochain ». Pour toute simulation sur la photo d'un client, refaire exactement ceci. Modèle :  (à copier dans le scratchpad et adapter).
+
+1. **Message d'attente d'abord** : donner tout de suite le texte à envoyer au client (photo bien reçue, simulation en préparation, question sur le mur concerné et ses dimensions), puis faire l'image.
+2. **Photo** : extraire la photo de la capture, retirer coins arrondis, badge et heure, agrandir ×2 si elle est petite. Demander la photo HD si seule une capture est disponible. La photo reste dans le scratchpad, jamais dans le dépôt.
+3. **Bords du mur au pixel** : profils de luminosité pour le plafond (droite ajustée), le bord latéral (boiserie, relevé par points) et l'angle (colonne la plus sombre). Le bas, caché par les meubles, se déduit de la hauteur d'un meuble connu (dossier de canapé ≈ 85 cm) ; vérifier que la hauteur de prise de vue obtenue est plausible (1,30 à 1,60 m).
+4. **Dimensions** : hauteur supposée 250 cm, largeur estimée par la perspective ; l'annoncer comme estimation à ± 15 cm.
+5. **Motif** : plus grand fichier du motif, mode couvrir (échelle uniforme, recadrage centré), projection en perspective. Jamais redessiné.
+6. **Objets** : polygone relevé au zoom pour chaque meuble, intérieur plein, et dans une bande de 9 px autour du contour décision par couleur (plus rouge ou plus sombre que le mur local). Plantes : fermeture morphologique 41 px moins l'image. Bord adouci 0,7 px.
+7. **Lumière réelle** : le mur d'origine étant uni, toute variation est de la lumière. Lumière = mur flouté (σ 3, flou normalisé hors objets ; σ 30 là où le mur est caché), 70 % luminance + 30 % couleur, divisée par 204. Elle garde l'ombre des angles et le dégradé vers la fenêtre.
+8. **Netteté** : flou σ 1,1 et bruit σ 1,6 sur le motif pour égaler la photo ; sans cela le papier a l'air collé.
+9. **Contrôles avant envoi** : fidélité ≥ 0,98, 0 pixel modifié hors du mur, zoom ×2–3 sur chaque bord (haut, côté, canapé, plante, bas).
+10. **Livrable** : image seule + avant/après, bandeau vert forêt sous l'image « M U R E L L E » et « <Motif> · simulation indicative sur votre mur ». Donner le message d'accompagnement (simulation indicative, demande des mesures, livraison offerte 3 à 5 jours ouvrés, plan de pose offert, échantillon 9,90 € déduit) et ne pas annoncer de prix avant les vraies mesures.
+
 ## Limites connues
 - Un seul plan par passage : un mur qui fait un angle se traite en deux passages (une face chacun) ; l'alignement du motif entre les deux faces n'est pas automatique.
 - Les ombres portées précises (plinthes, cadres) ne sont pas recréées ; seules les variations lentes de lumière le sont.
