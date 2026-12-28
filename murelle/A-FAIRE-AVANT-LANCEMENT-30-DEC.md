@@ -72,3 +72,5 @@ Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancem
 - Contrôle Merchant Center, termes de recherche et Clarity : `PROMPT-claude-chrome-audit-complet-2026-12-28.md`.
 - Mesure du 25 au 27 déc. (hors tests) : 77 visites, 1 ajout au panier (1,3 %), 0 paiement commencé. Du 17 au 22 : 0 sur 192. Échantillon trop petit pour conclure.
 - #1002 remboursée. #1003 (9,90 €) reste à rembourser.
+- Déjà vérifié par Claude le 28 déc. : thème en ligne correct, fiche Jardin des Brumes sur mobile (320 × 250 = 360 € Signature, 424 € Adhésive, photo qui s'ouvre et se ferme, 0 erreur JavaScript), livraison France 0 € en 3 à 5 jours ouvrés, 0 paiement abandonné depuis le 24. Fenêtre cookies non affichée dans le navigateur de test : à voir dans Chrome.
+- Visites venues de Google : du 7 au 22 déc., 310 visites et 2 ajouts au panier ; du 24 au 28, 90 visites et 1 ajout. Sur mobile seul : 2 sur 271, puis 0 sur 83.
