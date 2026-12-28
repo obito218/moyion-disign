@@ -63,3 +63,12 @@ Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancem
 - À corriger : authentification du domaine murelle.fr pour l'envoi (Klaviyo, Shopify, DMARC chez OVH) ; l'e-mail « validé » n'arrive pas en boîte de réception Gmail.
 - À trancher : demande d'avis Judge.me envoyée aussi aux acheteurs d'échantillon (exclusion réservée à l'offre payante) ; doublon du code entre l'e-mail d'expédition Shopify et l'e-mail Klaviyo « en route ».
 - Rembourser les commandes test #1002 et #1003 dans l'admin Shopify.
+
+## État au 28 décembre (matin)
+
+- **Nouveau, bloquant : nom de domaine murelle.fr.** OVH demande de valider l'adresse e-mail du titulaire (règle NIS2) **avant le jeudi 31 décembre 2026**, sinon le domaine est suspendu : site et e-mails coupés. E-mail reçu le 27 déc. à 9 h 07 dans la boîte de la boutique, « Action requise | Validation de votre e-mail ». À faire par l'utilisateur.
+- Agent : aucune confirmation écrite connue pour le 30 déc. au 3 janv. Sans confirmation le 29 au soir, lancer le lundi 4 janvier.
+- Fenêtre -10 % : toujours 0 formulaire publié dans Klaviyo. Prompt prêt.
+- Contrôle Merchant Center, termes de recherche et Clarity : `PROMPT-claude-chrome-merchant-center-et-termes-2026-12-28.md`.
+- Mesure du 25 au 27 déc. (hors tests) : 77 visites, 1 ajout au panier (1,3 %), 0 paiement commencé. Du 17 au 22 : 0 sur 192. Échantillon trop petit pour conclure.
+- #1002 remboursée. #1003 (9,90 €) reste à rembourser.
