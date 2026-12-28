@@ -66,7 +66,7 @@ Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancem
 
 ## État au 28 décembre (matin)
 
-- **Nouveau, bloquant : nom de domaine murelle.fr.** OVH demande de valider l'adresse e-mail du titulaire (règle NIS2) **avant le jeudi 31 décembre 2026**, sinon le domaine est suspendu : site et e-mails coupés. E-mail reçu le 27 déc. à 9 h 07 dans la boîte de la boutique, « Action requise | Validation de votre e-mail ». À faire par l'utilisateur.
+- **Domaine murelle.fr : validé selon toute vraisemblance le 28 déc.** (l'opération « ContactControlCorrect », en erreur le 27, n'apparaît plus dans les opérations en cours OVH ; pas d'e-mail de confirmation reçu). Rappel du problème : OVH demande de valider l'adresse e-mail du titulaire (règle NIS2) **avant le jeudi 31 décembre 2026**, sinon le domaine est suspendu : site et e-mails coupés. E-mail reçu le 27 déc. à 9 h 07 dans la boîte de la boutique, « Action requise | Validation de votre e-mail ». À faire par l'utilisateur.
 - Agent : aucune confirmation écrite connue pour le 30 déc. au 3 janv. Sans confirmation le 29 au soir, lancer le lundi 4 janvier.
 - Fenêtre -10 % : toujours 0 formulaire publié dans Klaviyo. Prompt prêt.
 - Contrôle Merchant Center, termes de recherche et Clarity : `PROMPT-claude-chrome-merchant-center-et-termes-2026-12-28.md`.
