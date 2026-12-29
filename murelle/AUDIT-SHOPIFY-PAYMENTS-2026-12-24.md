@@ -44,3 +44,13 @@ Page Versements (soldes, historique), taxes (TVA, collecte), facturation Shopify
 2. Paramètres > Paiements > Shopify Payments > bloc Représentant : saisir le SPI ; vérifier que prénom(s), nom, date de naissance et adresse sont écrits exactement comme sur la pièce d'identité et le justificatif de domicile.
 3. Si l'adresse ou le nom du justificatif ne correspond pas : importer un justificatif à son nom, de moins de 3 mois (relevé bancaire, facture d'énergie ou d'internet fixe, avis d'impôt).
 4. Soumettre. Réussi si le bloc Représentant passe à « Terminé » et si le bandeau du 22 janvier disparaît (délai de vérification : quelques heures à quelques jours).
+
+## Relecture du 29 décembre 2026 (Claude Chrome, lecture seule)
+
+- Bandeau inchangé : Cartes Bancaires et PayPal suspendus le 22 janvier 2027.
+- Entreprise « Terminé », banque « Connecté », versements en vert. Aucun versement bloqué.
+- Dirigeant « Action requise » : prénom, nom, date de naissance, adresse « Impossible de vérifier ». Shopify précise : si tout est exact et conforme aux pièces, enregistrer sans rien modifier.
+- SPI vide, mais sans message d'erreur : il n'est peut-être pas la cause du blocage.
+- « Soumettre les informations » grisé, sans raison affichée. Cause probable : cadre « Vérification » pas encore enregistré.
+- Pièce d'identité : JPG ou PNG seulement (pas de PDF). Domicile : relevé bancaire ou facture de services publics, JPG, PNG ou PDF.
+- Ordre pour l'utilisateur : comparer, saisir le SPI, Enregistrer, contrôler les fichiers, Soumettre.
