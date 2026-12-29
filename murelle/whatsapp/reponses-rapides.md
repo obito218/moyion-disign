@@ -80,8 +80,15 @@ Les premières mises à jour du transporteur peuvent mettre 2 à 3 jours à appa
 Bonjour [prénom], votre colis est-il bien arrivé ? Si vous avez une question avant ou pendant la pose, je suis là.
 
 ### /avis — après la pose
-Votre mur est posé ? J'adorerais voir le résultat 😊 Si vous êtes d'accord, envoyez-moi une photo.
-Et si le cœur vous en dit, votre avis aide beaucoup les prochains clients : [lien d'avis]
+Bonjour [Prénom] 🌿
+Votre panoramique est-il posé ? Nous serions ravis de voir le résultat chez vous.
+
+Si vous avez deux minutes, votre avis sincère aiderait les prochains clients, avec une photo du mur si vous le souhaitez :
+[lien d'avis]
+
+Par exemple : le rendu en vrai, la qualité du papier, la pose, la livraison. Dites aussi ce qui pourrait être mieux 🤎
+
+MURELLE
 
 ## En cas de souci
 
