@@ -23,4 +23,6 @@
 
 - **Date conseillée pour 30 €/jour (29 déc.)** : décision le lundi 11 janvier 2027, repoussée au 18 si les signaux manquent. Conditions : au moins 1 vraie vente (site ou WhatsApp), environ 7 ajouts au panier depuis le 24 déc. (1 % des clics), délais confirmés par écrit par l'agent, coût au m² connu. Palier à 15 €/jour pendant 7 jours, puis 30 €. L'avoir de 400 € n'est plus une condition : il s'obtient aussi après la hausse, avant le 2 févr.
 
+- **Décision de l'utilisateur (29 déc.)** : attendre le 11 janvier est trop long, lancement à 30 €/jour le 1er janvier ou le 30 déc. Date conseillée entre les deux : vendredi 1er janvier. Prompt : `PROMPT-claude-chrome-google-ads-lancement-2027-01-01.md`. Arrêt si 0 vente après 300 € dépensés depuis le 1er janvier (vers le 11 janvier).
+
 ## Parties 3 à 5 : en attente
