@@ -25,4 +25,13 @@
 
 - **Décision de l'utilisateur (29 déc.)** : attendre le 11 janvier est trop long, lancement à 30 €/jour le 1er janvier ou le 30 déc. Date conseillée entre les deux : vendredi 1er janvier. Prompt : `PROMPT-claude-chrome-google-ads-lancement-2027-01-01.md`. Arrêt si 0 vente après 300 € dépensés depuis le 1er janvier (vers le 11 janvier).
 
-## Parties 3 à 5 : en attente
+## Partie 3 : Shopify (reçue)
+
+- **Urgent, à la main :** Cartes Bancaires et PayPal toujours suspendus le 22 janvier 2027 (informations de l'entreprise à mettre à jour).
+- **E-mails non authentifiés** : ni DMARC, ni enregistrement Shopify ou Klaviyo dans la zone DNS OVH (vérifié). Shopify peut envoyer depuis une adresse de secours. Prompt : `PROMPT-claude-chrome-authentification-emails-2026-12-29.md`.
+- Versements : 9,10 € en attente, aucun échec. TVA non collectée : conforme (article 293 B), ne pas activer « Percevoir TVA ».
+- Forfait Basic à 1 €/mois jusqu'au 17 février 2027, puis 36 €/mois. 0 facture impayée.
+- Applications : ConvertX charge un script sur les fiches ; Trustap Reviews n'en charge aucun et fait doublon avec Judge.me. Utilité à confirmer par l'utilisateur avant toute désinstallation.
+- #1003 (9,90 €) toujours à rembourser.
+
+## Parties 4 et 5 : en attente
