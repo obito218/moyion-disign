@@ -42,3 +42,7 @@
 - La fenêtre cookies centrale cache le titre et le prix, assombrit la page et ne permet pas de refuser en un clic (la CNIL demande que refuser soit aussi simple qu'accepter).
 - Erreurs JavaScript : scripts externes, le thème a déjà sa solution de repli. À laisser.
 - Proposition : bandeau en bas, sans fond assombri, « Refuser » et « Accepter » identiques. Maquette : `maquettes/cookies-bandeau-bas-2026-12-29.png`. Version 2 demandée par l'utilisateur : « Personnaliser » et « Accepter » seulement, maquette `maquettes/cookies-bandeau-bas-v2-2026-12-29.png`. **En ligne depuis le 29 déc. 2026** (thème 212776649044), accord de l'utilisateur donné sur la maquette. Vérifié sur mobile et ordinateur : Accepter ferme le bandeau et enregistre l'accord, Personnaliser ouvre « Accepter tout / Refuser tout / Enregistrer mes choix », 0 erreur JavaScript. Capture : `maquettes/cookies-bandeau-bas-en-ligne-2026-12-29.png`. Repère pour comparer dans Clarity : moins de 4,7 % des vues touchent aux dimensions avant ce changement.
+
+## Authentification des e-mails (faite le 29 déc.)
+
+12 enregistrements ajoutés chez OVH, tous relus depuis deux résolveurs publics (Cloudflare et Google) : 6 CNAME Shopify, DMARC `p=none`, vérification Klaviyo, sous-domaine `send` confié à Klaviyo. Les anciens (A, www, MX, SPF, Google) sont intacts, site 200. Klaviyo : actif. Shopify : « Propagation en cours », à relire le 30 ou le 31 déc. Reste à contrôler sur un vrai e-mail reçu (SPF, DKIM, DMARC).
