@@ -9,4 +9,16 @@
 - Thème en ligne : bien « 23 déc fiche calculateur » (212343095636), rôle MAIN confirmé.
 - Relevé au passage : aucun médiateur de la consommation dans les CGV.
 
-## Parties 2 à 5 : en attente
+## Partie 2 : Google Ads (reçue)
+
+- Du 7 au 29 déc. : 924 clics, 185,12 €, CPC 0,20 €, 0 vente. Avec 0 vente sur 924 clics, le vrai taux de vente est très probablement sous 0,33 % (borne à 95 %).
+- Les 2 « Add To Cart » de la période B sont très probablement de vrais visiteurs : Shopify montre 2 ajouts venus de Google, le 27 déc. (ordinateur, Jungle Nocturne) et le 28 déc. (mobile, Élégance des Brumes). Les commandes test #1002 et #1003 sont en trafic direct, donc non attribuables à une annonce.
+- Ajouts au panier selon Google Ads : 1 sur 714 clics avant la nouvelle fiche, 2 sur 210 après. Encourageant, trop peu pour conclure.
+- Shopify compte environ une visite Google pour deux clics, avant comme après le 23 déc. Google Ads compte 233 pages vues en B : les pages se chargent. Calculer les taux sur les clics Google Ads.
+- Termes de recherche visibles en B : 110 clics sur 130 dans le sujet (12,66 € sur 15,10 €). À exclure : centrakor, koziel, ikea, pinterest, paille japonaise.
+- Éden Signature : CTR 1,56 % puis 0,59 % (environ 7 clics). Baisse réelle, cause inconnue. À surveiller.
+- Avoir de 400 € : 190,56 € comptés, 209,44 € à dépenser avant le 2 févr. 2027, soit 5,98 €/jour. Au rythme actuel (4,04 €/jour), il est perdu.
+- Pas de moyen de paiement de secours.
+- Avis : ne pas passer à 30 €/jour le 4 janvier. Proposition : 8 €/jour dès maintenant, puis CPC manuel et hausse quand l'avoir est acquis et que les ajouts au panier atteignent 1 % des clics avec au moins un paiement commencé. **Budget non modifié, accord à obtenir.**
+
+## Parties 3 à 5 : en attente
