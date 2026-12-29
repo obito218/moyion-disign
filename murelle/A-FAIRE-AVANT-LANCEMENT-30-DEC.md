@@ -74,3 +74,11 @@ Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancem
 - #1002 remboursée. #1003 (9,90 €) reste à rembourser.
 - Déjà vérifié par Claude le 28 déc. : thème en ligne correct, fiche Jardin des Brumes sur mobile (320 × 250 = 360 € Signature, 424 € Adhésive, photo qui s'ouvre et se ferme, 0 erreur JavaScript), livraison France 0 € en 3 à 5 jours ouvrés, 0 paiement abandonné depuis le 24. Fenêtre cookies non affichée dans le navigateur de test : à voir dans Chrome.
 - Visites venues de Google : du 7 au 22 déc., 310 visites et 2 ajouts au panier ; du 24 au 28, 90 visites et 1 ajout. Sur mobile seul : 2 sur 271, puis 0 sur 83.
+
+## État au 29 décembre (soir), lancement le vendredi 1er janvier
+
+- Bloquant : réponse écrite de l'agent (travail du 1er au 8 janvier, 3 à 5 jours ouvrés, prix livré au m²) ; contrôle OVH avant le 31 (aucun e-mail de confirmation reçu) ; essai réel de la bulle -10 % sur téléphone.
+- À faire cette semaine : Shopify Payments (suspension le 22 janvier) ; moyen de paiement de secours Google Ads.
+- Trouvé : la date de livraison du panier compte les jours fériés comme ouvrés (`assets/murelle-delivery-estimate.js`). Le 29 déc., elle annonce « entre le 1er et le 5 janvier » au lieu du 4 au 6. Correction proposée à l'utilisateur.
+- Vérifié : site en ligne, domaine enregistré jusqu'en nov. 2029, MURELLE10 actif jusqu'au 31 mars 2027, aucune commande depuis #1003.
+- Vendredi matin : `PROMPT-claude-chrome-google-ads-lancement-2027-01-01.md`.
