@@ -1,0 +1,6 @@
+/* MURELLE : bulle Klaviyo « -10 % » (formulaire UYvbNb) : ronde de 58 px, texte sur une ligne ; à droite au-dessus de la barre d'achat sur mobile, à gauche sur ordinateur pour ne pas couvrir le bouton d'achat */
+.kl-teaser-UYvbNb { width: 58px !important; height: 58px !important; }
+.kl-teaser-UYvbNb [role="button"] { padding: 0 !important; align-items: center !important; }
+.kl-teaser-UYvbNb [role="button"] * { white-space: nowrap !important; margin: 0 !important; line-height: 1 !important; text-align: center !important; }
+.kl-teaser-UYvbNb [role="button"] p, .kl-teaser-UYvbNb [role="button"] p * { font-family: var(--font-body--family) !important; font-size: 15px !important; }
+@media (min-width: 750px) { .kl-teaser-UYvbNb { left: 0 !important; right: auto !important; margin: 24px !important; } }
