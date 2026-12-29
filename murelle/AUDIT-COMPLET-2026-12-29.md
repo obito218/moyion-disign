@@ -34,4 +34,11 @@
 - Applications : ConvertX charge un script sur les fiches ; Trustap Reviews n'en charge aucun et fait doublon avec Judge.me. Utilité à confirmer par l'utilisateur avant toute désinstallation.
 - #1003 (9,90 €) toujours à rembourser.
 
-## Parties 4 et 5 : en attente
+## Parties 4 et 5 : Clarity et fenêtre cookies (reçues)
+
+- Mobile, avant et après la nouvelle fiche : temps actif 20 s puis 19 s, défilement 18,7 % puis 17,4 %, 1,30 puis 1,22 page. **La nouvelle fiche n'a pas changé le comportement sur mobile.** Points en mieux : moins de retours rapides (5,6 % puis 2,4 %), trop peu de sessions pour conclure.
+- Jardin des Brumes + Élégance des Brumes, mobile, B : 107 vues, 151 clics, dont 63 sur les cookies (42 %), 47 sur les photos, 5 sur Largeur ou Hauteur (4,7 % des vues au plus, objectif 8 %), 1 sur « Ajouter au panier », 0 sur « Calculer mon prix ».
+- WhatsApp à 0 clic : douteux, une demande pour Jardin des Brumes est arrivée le 28 déc. Le clic est peut-être rangé dans « photos » ou « sans nom lisible ».
+- La fenêtre cookies centrale cache le titre et le prix, assombrit la page et ne permet pas de refuser en un clic (la CNIL demande que refuser soit aussi simple qu'accepter).
+- Erreurs JavaScript : scripts externes, le thème a déjà sa solution de repli. À laisser.
+- Proposition : bandeau en bas, sans fond assombri, « Refuser » et « Accepter » identiques. Maquette : `maquettes/cookies-bandeau-bas-2026-12-29.png`. **En attente d'accord.**
