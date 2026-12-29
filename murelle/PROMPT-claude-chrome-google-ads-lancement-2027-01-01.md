@@ -1,6 +1,6 @@
 # Prompt Claude Chrome : lancement du 1er janvier 2027 (CPC manuel, 30 €/jour)
 
-À lancer le vendredi 1er janvier au matin (décision de l'utilisateur, 29 déc.). Enchères revues après l'audit du 29 déc. : 0,40 / 0,30 / 0,20 € au lieu de 0,50 / 0,35 / 0,20 €, car le CPC réel est de 0,20 € et le taux de vente est inconnu. Élégance des Brumes Signature passe en groupe A (CTR 2,78 %, un vrai ajout au panier le 28 déc.). ID vérifiés dans Shopify le 29 déc.
+À lancer le vendredi 1er janvier au matin (décision de l'utilisateur, 29 déc.). Enchères et groupes du plan d'origine, gardés à la demande de l'utilisateur : 0,50 / 0,35 / 0,20 €. ID vérifiés dans Shopify le 29 déc.
 
 ```
 Tu es dans Google Ads, compte 643-614-7684 (Murelle), campagne « Shopping 1 ». Tu vas faire quatre modifications, dans cet ordre, et rien d'autre : mots clés à exclure, enchères, groupes de produits, budget. Ne touche ni aux conversions, ni aux zones, ni aux réseaux, ni à la facturation. N'accepte aucune recommandation ni aucune fenêtre de conditions. Si une page demande une connexion, un captcha ou un paiement, ou si ce que tu vois ne correspond pas à ce prompt, arrête-toi et dis-le avant de modifier quoi que ce soit.
@@ -23,18 +23,18 @@ Paramètres de « Shopping 1 » > Enchères : choisis « CPC manuel ». Si « Op
 ÉTAPE 3 – Groupes de produits
 Groupe d'annonces 1 > Groupes de produits. Subdivise « Tous les produits » par « ID d'article ». Ajoute ces 13 ID avec leur CPC max :
 
-CPC max 0,40 €
+CPC max 0,50 €
 shopify_zz_16030392451412_58648422318420 (L'Écho des Forêts Signature)
 shopify_zz_16030392451412_58648422351188 (L'Écho des Forêts Adhésive)
 shopify_zz_16027301609812_58637593608532 (Jardin des Brumes Signature)
 shopify_zz_16027301609812_58637593641300 (Jardin des Brumes Adhésive)
 shopify_zz_16033135493460_58656914932052 (Composition Signature)
-shopify_zz_16030813421908_58650100007252 (Élégance des Brumes Signature)
 
-CPC max 0,30 €
+CPC max 0,35 €
 shopify_zz_16033118585172_58656860176724 (Éden Signature)
 shopify_zz_16026595000660_58631898562900 (Brume d'autrefois Signature)
 shopify_zz_16030338482516_58648299602260 (Jungle Nocturne Signature)
+shopify_zz_16030813421908_58650100007252 (Élégance des Brumes Signature)
 
 CPC max 0,20 €
 shopify_zz_16033118585172_58656860209492 (Éden Adhésive)
