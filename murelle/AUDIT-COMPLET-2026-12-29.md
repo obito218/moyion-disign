@@ -21,4 +21,6 @@
 - Pas de moyen de paiement de secours.
 - Avis : ne pas passer à 30 €/jour le 4 janvier. Proposition : 8 €/jour dès maintenant, puis CPC manuel et hausse quand l'avoir est acquis et que les ajouts au panier atteignent 1 % des clics avec au moins un paiement commencé. **Budget non modifié, accord à obtenir.**
 
+- **Date conseillée pour 30 €/jour (29 déc.)** : décision le lundi 11 janvier 2027, repoussée au 18 si les signaux manquent. Conditions : au moins 1 vraie vente (site ou WhatsApp), environ 7 ajouts au panier depuis le 24 déc. (1 % des clics), délais confirmés par écrit par l'agent, coût au m² connu. Palier à 15 €/jour pendant 7 jours, puis 30 €. L'avoir de 400 € n'est plus une condition : il s'obtient aussi après la hausse, avant le 2 févr.
+
 ## Parties 3 à 5 : en attente
