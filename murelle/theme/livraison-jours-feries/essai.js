@@ -1,0 +1,12 @@
+const fs=require('fs'); const isHoliday=new Function(fs.readFileSync(__dirname+'/feries.js','utf8')+';return isHoliday;')();
+const add=(s,n)=>{const d=new Date(s+'T00:00:00Z');while(n>0){d.setUTCDate(d.getUTCDate()+1);const w=d.getUTCDay();if(w!==0&&w!==6&&!isHoliday(d))n--;}return d.toISOString().slice(0,10);};
+let ok=true; const t=(a,b,l)=>{const r=a===b; ok=ok&&r; console.log(r?'OK ':'KO ',l,a,r?'':'attendu '+b);};
+t(add('2026-12-29',3)+' '+add('2026-12-29',5),'2027-01-04 2027-01-06','commande 29 déc.');
+t(add('2026-12-31',3)+' '+add('2026-12-31',5),'2027-01-06 2027-01-08','commande 31 déc.');
+t(add('2027-01-01',3)+' '+add('2027-01-01',5),'2027-01-06 2027-01-08','commande 1er janv.');
+t(add('2027-03-26',3),'2027-04-01','veille du week-end de Pâques 2027');
+t(add('2027-02-09',3)+' '+add('2027-02-09',5),'2027-02-12 2027-02-16','semaine sans férié');
+const l=y=>{const o=[];for(let d=new Date(Date.UTC(y,0,1));d.getUTCFullYear()===y;d.setUTCDate(d.getUTCDate()+1))if(isHoliday(d))o.push(d.toISOString().slice(5,10));return o.join(' ');};
+t(l(2027),'01-01 03-29 05-01 05-06 05-08 05-17 07-14 08-15 11-01 11-11 12-25','fériés 2027');
+t(l(2028),'01-01 04-17 05-01 05-08 05-25 06-05 07-14 08-15 11-01 11-11 12-25','fériés 2028');
+process.exit(ok?0:1);

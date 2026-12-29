@@ -79,6 +79,6 @@ Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancem
 
 - Bloquant : réponse écrite de l'agent (travail du 1er au 8 janvier, 3 à 5 jours ouvrés, prix livré au m²) ; contrôle OVH avant le 31 (aucun e-mail de confirmation reçu) ; essai réel de la bulle -10 % sur téléphone.
 - À faire cette semaine : Shopify Payments (suspension le 22 janvier) ; moyen de paiement de secours Google Ads.
-- Trouvé : la date de livraison du panier compte les jours fériés comme ouvrés (`assets/murelle-delivery-estimate.js`). Le 29 déc., elle annonce « entre le 1er et le 5 janvier » au lieu du 4 au 6. Correction proposée à l'utilisateur.
+- Trouvé : la date de livraison du panier compte les jours fériés comme ouvrés (`assets/murelle-delivery-estimate.js`). Le 29 déc., elle annonce « entre le 1er et le 5 janvier » au lieu du 4 au 6. **Corrigé et en ligne le 29 déc.** (thème 212812104020, `theme/livraison-jours-feries/`).
 - Vérifié : site en ligne, domaine enregistré jusqu'en nov. 2029, MURELLE10 actif jusqu'au 31 mars 2027, aucune commande depuis #1003.
 - Vendredi matin : `PROMPT-claude-chrome-google-ads-lancement-2027-01-01.md`.
