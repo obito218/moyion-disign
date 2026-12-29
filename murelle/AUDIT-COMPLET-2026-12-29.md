@@ -45,4 +45,9 @@
 
 ## Authentification des e-mails (faite le 29 déc.)
 
-12 enregistrements ajoutés chez OVH, tous relus depuis deux résolveurs publics (Cloudflare et Google) : 6 CNAME Shopify, DMARC `p=none`, vérification Klaviyo, sous-domaine `send` confié à Klaviyo. Les anciens (A, www, MX, SPF, Google) sont intacts, site 200. Klaviyo : actif. Shopify : « Propagation en cours », à relire le 30 ou le 31 déc. Reste à contrôler sur un vrai e-mail reçu (SPF, DKIM, DMARC).
+12 enregistrements ajoutés chez OVH, tous relus depuis deux résolveurs publics (Cloudflare et Google) : 6 CNAME Shopify, DMARC `p=none`, vérification Klaviyo, sous-domaine `send` confié à Klaviyo. Les anciens (A, www, MX, SPF, Google) sont intacts, site 200. Klaviyo : actif. Shopify : « Propagation en cours », à relire le 30 ou le 31 déc. Contrôlé sur l'e-mail de test de 12 h 54 : SPF, DKIM (send.murelle.fr) et DMARC réussis chez Gmail, arrivé en boîte de réception.
+
+## Remise -10 % (29 déc.)
+
+- MURELLE10 actif dans Shopify (10 %, une fois par client, jusqu'au 31/03/2027, 0 utilisation). MURELLE5 est encore actif aussi : sans danger, plus affiché nulle part.
+- Fenêtre publiée et vue en ligne, mais elle s'ouvre seule et cache le calculateur et les boutons d'achat. Proposition : bulle à toucher, `emails/klaviyo/PROMPT-claude-chrome-klaviyo-bulle-10-2026-12-29.md`, **en attente de l'accord de l'utilisateur sur la maquette**.
