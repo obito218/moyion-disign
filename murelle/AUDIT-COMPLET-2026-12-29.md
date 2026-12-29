@@ -41,4 +41,4 @@
 - WhatsApp à 0 clic : douteux, une demande pour Jardin des Brumes est arrivée le 28 déc. Le clic est peut-être rangé dans « photos » ou « sans nom lisible ».
 - La fenêtre cookies centrale cache le titre et le prix, assombrit la page et ne permet pas de refuser en un clic (la CNIL demande que refuser soit aussi simple qu'accepter).
 - Erreurs JavaScript : scripts externes, le thème a déjà sa solution de repli. À laisser.
-- Proposition : bandeau en bas, sans fond assombri, « Refuser » et « Accepter » identiques. Maquette : `maquettes/cookies-bandeau-bas-2026-12-29.png`. **En attente d'accord.**
+- Proposition : bandeau en bas, sans fond assombri, « Refuser » et « Accepter » identiques. Maquette : `maquettes/cookies-bandeau-bas-2026-12-29.png`. Version 2 demandée par l'utilisateur : « Personnaliser » et « Accepter » seulement, maquette `maquettes/cookies-bandeau-bas-v2-2026-12-29.png`. **Mise en ligne en attente de son accord sur cette maquette.**
