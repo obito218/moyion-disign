@@ -83,3 +83,8 @@ Prompt en lecture seule : `PROMPT-claude-chrome-google-ads-controle-avant-lancem
 - Vérifié : site en ligne, domaine enregistré jusqu'en nov. 2029, MURELLE10 actif jusqu'au 31 mars 2027, aucune commande depuis #1003.
 - Vendredi matin : `PROMPT-claude-chrome-google-ads-lancement-2027-01-01.md`.
 - **Domaine murelle.fr : réglé, preuve officielle.** Registre AFNIC (RDAP, lu le 29 déc.) : contact titulaire « reachable : YES » par e-mail et « eligibility : OK », validés par OVH le 28 déc. à 8 h 12 UTC. Contrôle OVH du 29 déc. : aucune opération en cours, aucune alerte, expiration nov. 2029, facture payée. Reste : aucun moyen de paiement par défaut chez OVH (à ajouter avant l'échéance, non urgent).
+
+## Impôts (29 décembre)
+
+- **À envoyer avant le jeudi 31 décembre 2026 : déclaration initiale de CFE, formulaire 1447-C-SD**, au service des impôts des entreprises. Obligatoire pour une micro-entreprise créée en 2026, même à domicile ; 0 € à payer l'année de création. Sources : entreprendre.service-public.gouv.fr/vosdroits/F23999, impots.gouv.fr (échéance PRO 31/12/2026).
+- Pas encore de numéro fiscal (première déclaration jamais faite) : le demander au centre des finances publiques, au guichet ou par la rubrique Contact d'impots.gouv.fr. En attendant, essayer Shopify Payments sans remplir le SPI (champ vide non signalé en erreur).
