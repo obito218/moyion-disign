@@ -50,4 +50,5 @@
 ## Remise -10 % (29 déc.)
 
 - MURELLE10 actif dans Shopify (10 %, une fois par client, jusqu'au 31/03/2027, 0 utilisation). MURELLE5 est encore actif aussi : sans danger, plus affiché nulle part.
-- Fenêtre publiée et vue en ligne, mais elle s'ouvre seule et cache le calculateur et les boutons d'achat. Proposition : bulle à toucher, `emails/klaviyo/PROMPT-claude-chrome-klaviyo-bulle-10-2026-12-29.md`, **en attente de l'accord de l'utilisateur sur la maquette**.
+- Fenêtre publiée et vue en ligne, mais elle s'ouvre seule et cache le calculateur et les boutons d'achat. Proposition : bulle à toucher, `emails/klaviyo/PROMPT-claude-chrome-klaviyo-bulle-10-2026-12-29.md`, accord de l'utilisateur donné le 29 déc. sur le parcours complet (`maquettes/remise-10-parcours-2026-12-29.png`).
+- Remise automatique en ligne (thème 212779860308) : après l'inscription, MURELLE10 est appliqué au panier. Reste à faire dans Klaviyo par Claude Chrome : bulle et textes ; puis un vrai essai d'inscription par l'utilisateur.
