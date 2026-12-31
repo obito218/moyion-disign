@@ -1,6 +1,6 @@
 # Prompt Claude Chrome : lancement du 1er janvier 2027 (CPC manuel, 30 €/jour)
 
-À lancer le vendredi 1er janvier au matin (décision de l'utilisateur, 29 déc.). Enchères et groupes du plan d'origine, gardés à la demande de l'utilisateur : 0,50 / 0,35 / 0,20 €. ID vérifiés dans Shopify le 29 déc.
+Avancé au jeudi 31 décembre 2026 (décision de l'utilisateur, 31 déc. au matin) ; prévu d'abord le vendredi 1er janvier. Contrôle du 31 déc. à 10 h 32 : site en ligne, thème 212812104020, Jardin des Brumes 8 m² = 324 € avec MURELLE10. Enchères et groupes du plan d'origine, gardés à la demande de l'utilisateur : 0,50 / 0,35 / 0,20 €. ID vérifiés dans Shopify le 29 déc.
 
 ```
 Tu es dans Google Ads, compte 643-614-7684 (Murelle), campagne « Shopping 1 ». Tu vas faire quatre modifications, dans cet ordre, et rien d'autre : mots clés à exclure, enchères, groupes de produits, budget. Ne touche ni aux conversions, ni aux zones, ni aux réseaux, ni à la facturation. N'accepte aucune recommandation ni aucune fenêtre de conditions. Si une page demande une connexion, un captcha ou un paiement, ou si ce que tu vois ne correspond pas à ce prompt, arrête-toi et dis-le avant de modifier quoi que ce soit.
